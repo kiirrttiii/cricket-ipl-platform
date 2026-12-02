@@ -14,7 +14,9 @@ RAW = BASE / 'data' / 'raw'
 CHARTS = BASE / 'notebooks' / 'charts'
 
 F1 = ['runs_so_far', 'balls_left', 'wickets_left', 'crr']        # first-innings clues
-FC = ['runs_needed', 'balls_left', 'wickets_left', 'req_rate']   # chase clues
+FC_OLD = ['runs_needed', 'balls_left', 'wickets_left', 'req_rate']                  # chase scoreboard clues
+FC = FC_OLD + ['bowl_left_econ']                                                   # + bowling still to come
+F1P = F1 + ['bat_left_best', 'bat_left_sum', 'bowl_left_econ']                    # first innings + player clues
 PF = ['runs', 'balls', 'sixes', 'wickets', 'balls_bowled', 'conceded', 'won']   # scorecard clues
 
 # Auction rules and role limits, as in notebook 01
@@ -40,7 +42,7 @@ h1 {{ font-size: 3.2rem !important; font-weight: 700 !important; line-height: 1.
 h2 {{ font-size: 1.9rem !important; font-weight: 600 !important; }}
 h3 {{ font-size: 1.35rem !important; font-weight: 600 !important; }}
 .block-container {{ max-width: 1100px; padding-top: 4.5rem; }}
-/* app chrome: green top bar with the page links, no developer buttons */
+/* app chrome: teal top bar with the page links, no developer buttons */
 header[data-testid="stHeader"] {{ background: {PITCH}; height: 3.4rem; }}
 header[data-testid="stHeader"] a, header[data-testid="stHeader"] span, header[data-testid="stHeader"] p {{ color: {CHALK} !important; }}
 [data-testid="stToolbarActions"], [data-testid="stAppDeployButton"], [data-testid="stMainMenu"], .stDeployButton, #MainMenu, footer {{ display: none !important; }}
@@ -84,7 +86,7 @@ def short(team):
 
 
 def tug(team_a, p_a, team_b):
-    """Win-chance bar: team_a (green) against team_b."""
+    """Win-chance bar: team_a (teal) against team_b."""
     st.markdown(f'<div class="tug-labels"><span class="pa">{team_a} {p_a:.0f}%</span>'
                 f'<span>{100 - p_a:.0f}% {team_b}</span></div>'
                 f'<div class="tug"><div class="a" style="width:{p_a:.1f}%"></div><div class="b"></div></div>',
@@ -116,20 +118,23 @@ def load_match():
     first = pd.read_csv(CLEAN / 'first_innings_situations.csv', dtype={'match_id': str})
     first['crr'] = first['runs_so_far'] / ((120 - first['balls_left']).clip(lower=1) / 6)
     first['still_to_come'] = first['final_total'] - first['runs_so_far']
-    chase = pd.read_csv(CLEAN / 'chase_situations.csv', dtype={'match_id': str})
-    chase['req_rate'] = chase['runs_needed'] / (chase['balls_left'] / 6)
+    chase = pd.read_csv(CLEAN / 'chase_situations_players.csv', dtype={'match_id': str})   # notebook 02, P4
+    first_p = pd.read_csv(CLEAN / 'first_innings_players.csv', dtype={'match_id': str})   # notebook 02, P9
     card = pd.read_csv(CLEAN / 'scorecards.csv', dtype={'match_id': str, 'pid': str})
-    return m, b, first, chase, card
+    return m, b, first, chase, first_p, card
 
 
 @st.cache_resource
-def train(_first, _chase, y0, y1):
-    """Locked recipe: learn from five seasons (y0..y1)."""
+def train(_first, _chase, _first_p, y0, y1):
+    """Locked recipes, learned from five seasons (y0..y1)."""
     f = _first[_first['year'].between(y0, y1)]
     c = _chase[_chase['year'].between(y0, y1)]
-    return (LinearRegression().fit(f[F1], f['still_to_come']),
-            LogisticRegression(max_iter=1000).fit(f[F1], f['bat_first_won']),
-            LogisticRegression(max_iter=1000).fit(c[FC], c['chase_won']))
+    fp = _first_p[_first_p['year'].between(y0, y1)]
+    return {'score': LinearRegression().fit(f[F1], f['still_to_come']),               # projected score, scoreboard
+            'score_p': LinearRegression().fit(fp[F1P], fp['still_to_come']),         # projected score, + players
+            'win1': LogisticRegression(max_iter=1000).fit(f[F1], f['bat_first_won']),  # first-innings win %
+            'chase': LogisticRegression(max_iter=2000).fit(c[FC], c['chase_won']),     # chase win %, + bowling left
+            'chase_old': LogisticRegression(max_iter=2000).fit(c[FC_OLD], c['chase_won'])}  # for WPA
 
 
 @st.cache_resource
@@ -138,9 +143,9 @@ def train_potm(_card):
     return LogisticRegression(max_iter=2000).fit(past[PF], past['is_potm'])
 
 
-def match_balls(b, m, mid, win1, winc):
-    """Every ball of one match with the batting team's win chance before/after it (notebook 02, M2)."""
-    d = b[b['match_id'] == mid].merge(m[['match_id', 'winner']], on='match_id').copy()
+def match_balls(b, m, first_p, chase, mid, mods):
+    """Every ball of one match with the batting team's win chance before/after it (notebook 02, M2 + M4)."""
+    d = b[(b['match_id'] == mid) & (b['innings'] <= 2)].merge(m[['match_id', 'winner']], on='match_id').copy()
     g = d.groupby('innings')
     d['runs_so_far'] = g['runs_total'].cumsum()
     d['balls_so_far'] = g['legal'].cumsum()
@@ -151,19 +156,42 @@ def match_balls(b, m, mid, win1, winc):
     d['runs_needed'] = target - d['runs_so_far']
     d['req_rate'] = d['runs_needed'] / (d['balls_left'].clip(lower=1) / 6)
     d['last_ball'] = ~d.duplicated('innings', keep='last')
+    clues = pd.concat([
+        first_p[first_p['match_id'] == mid][['over', 'ball_in_over', 'bat_left_best', 'bat_left_sum', 'bowl_left_econ']].assign(innings=1),
+        chase[chase['match_id'] == mid][['over', 'ball_in_over', 'bowl_left_econ']].assign(innings=2)
+    ]).drop_duplicates(['innings', 'over', 'ball_in_over'], keep='last')
+    d = d.merge(clues, on=['innings', 'over', 'ball_in_over'], how='left')
+    for col in ['bat_left_best', 'bat_left_sum', 'bowl_left_econ']:
+        d[col] = d.groupby('innings')[col].transform(lambda s: s.ffill().bfill())
     i1, i2 = d['innings'] == 1, d['innings'] == 2
-    start = pd.DataFrame({'runs_needed': [target], 'balls_left': [120], 'wickets_left': [10], 'req_rate': [target / 20]})
-    p_start = winc.predict_proba(start[FC])[0, 1]
-    d['p_after'] = np.nan
-    d.loc[i1, 'p_after'] = win1.predict_proba(d.loc[i1, F1])[:, 1]
-    d.loc[i2, 'p_after'] = winc.predict_proba(d.loc[i2, FC])[:, 1]
-    d.loc[i1 & d['last_ball'], 'p_after'] = 1 - p_start
-    d.loc[i2 & d['last_ball'], 'p_after'] = (d['winner'] == d['batting_team']).astype(int)
-    d['p_before'] = d.groupby('innings')['p_after'].shift(1)
+    econ0 = d.loc[i2, 'bowl_left_econ'].dropna()
+    econ0 = econ0.iloc[0] if len(econ0) else chase['bowl_left_econ'].median()
+    d.loc[i2, 'bowl_left_econ'] = d.loc[i2, 'bowl_left_econ'].fillna(econ0)
+    win1 = mods['win1']
+    start = pd.DataFrame({'runs_needed': [target], 'balls_left': [120], 'wickets_left': [10], 'req_rate': [target / 20],
+                          'bowl_left_econ': [econ0]})
     opening = pd.DataFrame({'runs_so_far': [0], 'balls_left': [120], 'wickets_left': [10], 'crr': [0.0]})
-    d.loc[i1, 'p_before'] = d.loc[i1, 'p_before'].fillna(win1.predict_proba(opening[F1])[0, 1])
-    d.loc[i2, 'p_before'] = d.loc[i2, 'p_before'].fillna(p_start)
-    d['wpa'] = (d['p_after'] - d['p_before']) * 100
+
+    def path(chase_model, fc):
+        """Batting team's win chance after and before every ball, using the given chase model."""
+        p_start = chase_model.predict_proba(start[fc])[0, 1]
+        after = pd.Series(np.nan, index=d.index)
+        after[i1] = win1.predict_proba(d.loc[i1, F1])[:, 1]
+        after[i2] = chase_model.predict_proba(d.loc[i2, fc])[:, 1]
+        after[i1 & d['last_ball']] = 1 - p_start
+        after[i2 & d['last_ball']] = (d.loc[i2 & d['last_ball'], 'winner'] == d.loc[i2 & d['last_ball'], 'batting_team']).astype(int)
+        before = after.groupby(d['innings']).shift(1)
+        before[i1] = before[i1].fillna(win1.predict_proba(opening[F1])[0, 1])
+        before[i2] = before[i2].fillna(p_start)
+        return after, before
+
+    d['p_after'], d['p_before'] = path(mods['chase'], FC)           # the curve: chase model + bowling left
+    old_after, old_before = path(mods['chase_old'], FC_OLD)         # WPA: scoreboard-only model (fair to good bowlers)
+    d['wpa'] = (old_after - old_before) * 100
+    d['proj'] = np.nan                                              # first innings: projected total, + player clues
+    ok = i1 & d[F1P].notna().all(axis=1)
+    if ok.any():
+        d.loc[ok, 'proj'] = d.loc[ok, 'runs_so_far'] + mods['score_p'].predict(d.loc[ok, F1P])
     d['chaser_pct'] = np.where(i1, 1 - d['p_after'], d['p_after']) * 100
     d['x'] = np.where(i1, d['balls_so_far'], 120 + d['balls_so_far'])
     d['label'] = (d['innings'].map({1: '1st inns', 2: 'Chase'}) + ' ' + d['over'].astype(str) + '.'
@@ -216,7 +244,7 @@ def build_squad(pool, team, newcomer_value):
     return kept, (avail[res.x.round() == 1] if res.success else None), avail
 
 
-m, b, first, chase, card = load_match()
+m, b, first, chase, first_p, card = load_match()
 
 
 # ---------- home ----------
@@ -227,7 +255,7 @@ def home():
                 unsafe_allow_html=True)
     a, b_, c = st.columns(3)
     with a:
-        board('0.126', 'Chase model Brier score on the unseen 2026 season (run-rate rule: 0.144; lower is better)', small=True)
+        board('0.108', 'Chase model Brier score on the unseen 2026 season (run-rate rule: 0.144; lower is better)', small=True)
     with b_:
         board('18.5', 'Runs off, on average, when projecting a first-innings total in 2026 (rule of thumb: 29.3)', small=True)
     with c:
@@ -251,7 +279,7 @@ def home():
 # ---------- match centre ----------
 def live():
     st.title('Match centre')
-    score_m, win1, winc = train(first, chase, 2022, 2026)
+    mods = train(first, chase, first_p, 2022, 2026)
     t1, t2 = st.columns(2)
     bat = t1.selectbox('Batting now', TEAMS, index=TEAMS.index('RCB'))
     bowl = t2.selectbox('Bowling', [t for t in TEAMS if t != bat], index=0)
@@ -266,48 +294,62 @@ def live():
 
     if innings == 'Chase':
         target = st.number_input('Target', 1, 350, 181)
+        q25, q50, q75 = chase['bowl_left_econ'].quantile([0.25, 0.5, 0.75])
+        bowling = st.segmented_control(f'{bowl}\'s bowling still to come',
+                                       ['Strong: best bowlers have overs left', 'Average', 'Weak: best bowlers used up'],
+                                       default='Average')
+        bowl_econ = {'Strong: best bowlers have overs left': q25, 'Average': q50,
+                     'Weak: best bowlers used up': q75}.get(bowling, q50)
         need = target - runs
         scoreline(f'{bat} {runs}/{wkts}', f'{overs}.{balls} overs · target {target}')
         if need <= 0:
             st.success(f'Target reached: {bat} have won.')
             return
         x = pd.DataFrame({'runs_needed': [need], 'balls_left': [balls_left], 'wickets_left': [wickets_left],
-                          'req_rate': [need / (balls_left / 6)]})
-        p = winc.predict_proba(x[FC])[0, 1] * 100
+                          'req_rate': [need / (balls_left / 6)], 'bowl_left_econ': [bowl_econ]})
+        p = mods['chase'].predict_proba(x[FC])[0, 1] * 100
         tug(bat, p, bowl)
         st.caption(f'{need} needed off {balls_left} balls, required rate {need / (balls_left / 6):.1f} an over. '
-                   'This model beat a run-rate rule of thumb on the unseen 2026 season.')
+                   'The model uses the scoreboard plus how good the remaining bowling is; it beat a run-rate rule on the unseen 2026 season.')
     else:
         x = pd.DataFrame({'runs_so_far': [runs], 'balls_left': [balls_left], 'wickets_left': [wickets_left],
                           'crr': [runs / (bowled / 6)]})
-        proj = runs + score_m.predict(x[F1])[0]
-        p = win1.predict_proba(x[F1])[0, 1] * 100
-        scoreline(f'{bat} {runs}/{wkts}', f'{overs}.{balls} overs · run rate {runs / (bowled / 6):.1f} · '
-                                          f'on track for about {proj:.0f}')
+        proj = runs + mods['score'].predict(x[F1])[0]
+        p = mods['win1'].predict_proba(x[F1])[0, 1] * 100
+        scoreline(f'{bat} {runs}/{wkts}', f'{overs}.{balls} overs · run rate {runs / (bowled / 6):.1f}')
+        left, right = st.columns([3, 2])
+        with left:
+            board(f'{proj:.0f}', f'Projected total for {bat}. Usually lands between {proj - 18:.0f} and {proj + 18:.0f}: '
+                                 'in the unseen 2026 season it was about 18 runs off on average.')
+        with right:
+            board(f'{runs / (bowled / 6) * 20:.0f}', 'Simple rule of thumb: current run rate × 20 overs '
+                                                      '(about 29 runs off on average in 2026)', small=True)
         tug(bat, p, bowl)
         note('The projected total held up in the 2026 test (about 18 runs off on average). The first-innings win '
              'chance did not: in 2026 record totals stopped being enough, so treat it as a rough guide.')
-    st.caption('Models trained on the five latest seasons (2022–2026). They read the scoreboard only, not who is playing.')
+    st.caption('Models trained on the five latest seasons (2022–2026). The chase model also uses how good the remaining bowling is; '
+               'the first-innings models read the scoreboard only.')
 
 
 # ---------- replay ----------
 def replay():
     st.title('Replay a 2026 match')
-    _, win1, winc = train(first, chase, 2021, 2025)
+    mods = train(first, chase, first_p, 2021, 2025)
     ids = set(first['match_id']) & set(chase['match_id'])
     games = m[m['match_id'].isin(ids) & (m['year'] == 2026)].sort_values('date')
     labels = {r.match_id: f'{r.date}: {r.team1} vs {r.team2}' for r in games.itertuples()}
     default = next((i for i, r in enumerate(games.itertuples()) if r.date == '2026-05-10'
                     and {'Royal Challengers Bengaluru', 'Mumbai Indians'} == {r.team1, r.team2}), 0)
     mid = st.selectbox('Match', list(labels), index=default, format_func=labels.get)
-    d = match_balls(b, m, mid, win1, winc).reset_index(drop=True)
+    d = match_balls(b, m, first_p, chase, mid, mods).reset_index(drop=True)
     bat_first = d.loc[d['innings'] == 1, 'batting_team'].iloc[0]
     chaser = d.loc[d['innings'] == 2, 'batting_team'].iloc[0]
     winner = d['winner'].iloc[0]
     tot = d.groupby('innings').agg(r=('runs_total', 'sum'), w=('is_wicket', 'sum'))
     st.markdown(f'**{short(bat_first)} {tot.loc[1, "r"]}/{tot.loc[1, "w"]}** · '
                 f'**{short(chaser)} {tot.loc[2, "r"]}/{tot.loc[2, "w"]}** · {winner} won')
-    st.caption('Models trained on 2021–2025 only, so this match was never seen in training.')
+    st.caption('Models trained on 2021–2025 only, so this match was never seen in training. The win curve and the '
+               'projected total also know which batters and bowlers are still to come.')
 
     i = st.slider('Move through the match, ball by ball', 1, len(d), len(d)) - 1
     row = d.iloc[i]
@@ -320,6 +362,8 @@ def replay():
         side += f' · need {int(row["runs_needed"])} off {int(row["balls_left"])}'
     elif row['last_ball']:
         side += f' · target {int(tot.loc[1, "r"]) + 1}'
+    elif pd.notna(row.get('proj')):
+        side += f' · on track for about {row["proj"]:.0f}'
     scoreline(f'{short(team)} {int(row["runs_so_far"])}/{10 - int(row["wickets_left"])}', side)
     tug(short(chaser), row['chaser_pct'], short(bat_first))
     st.markdown(f'<p class="ball{" w" if row["is_wicket"] == 1 else ""}">This ball: {row["label"]}</p>',
@@ -347,8 +391,9 @@ def replay():
     swing = pd.concat([d.groupby('batter_id')['wpa'].sum(), -d.groupby('bowler_id')['wpa'].sum()]).groupby(level=0).sum()
     table = pd.DataFrame({'Player': swing.index.map(names), 'Win chance added (% points)': swing.round(1).values})
     st.markdown('### Who swung this match?')
-    st.caption('Each ball\'s change in win chance goes to the batter (+) and the bowler (−). '
-               'This raw version over-rewards whoever hits the winning runs and gives no credit for fielding.')
+    st.caption('Each ball\'s change in win chance goes to the batter (+) and the bowler (−), measured with the '
+               'scoreboard-only model so good bowlers get full credit. It over-rewards whoever hits the winning runs '
+               'and gives no credit for fielding.')
     left, right = st.columns(2)
     left.markdown('**Helped their team most**')
     left.dataframe(table.nlargest(5, 'Win chance added (% points)'), hide_index=True, width='stretch')
@@ -472,7 +517,7 @@ def found():
                 unsafe_allow_html=True)
     st.image(str(CHARTS / 'auction_ladder.png'), width='stretch')
     st.markdown('### Inside a match: the models read the game')
-    st.markdown('<p class="lede">The chase model beat a run-rate rule on the unseen 2026 season. Its percentages ran '
+    st.markdown('<p class="lede">The chase model, which also knows how good the remaining bowling is, beat a run-rate rule on the unseen 2026 season (Brier 0.108 vs 0.144). Its percentages ran '
                 'low in a season where chasing teams won 64% of matches.</p>', unsafe_allow_html=True)
     left, right = st.columns(2)
     left.image(str(CHARTS / 'calibration.png'), width='stretch')

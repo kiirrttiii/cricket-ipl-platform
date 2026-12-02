@@ -27,7 +27,8 @@ Why: across the whole player pool the predictions correlate with reality (0.23),
 |---|---|---|
 | Always say the average | 0.253 | 0.252 |
 | Rule of thumb: required run rate | 0.158 | 0.144 |
-| **Logistic regression** (runs needed, balls left, wickets left, required rate) | **0.143** | **0.126** |
+| Logistic regression on the scoreboard (runs needed, balls left, wickets left, required rate) | 0.143 | 0.126 |
+| **+ how good the bowling still to come is** | **0.140** | **0.108** |
 
 ![Calibration](notebooks/charts/calibration.png)
 
@@ -36,6 +37,22 @@ Why: across the whole player pool the predictions correlate with reality (0.23),
 - **First-innings win % did not:** Brier **0.252**, slightly *worse* than always guessing the average (0.246). In 2026 first-innings totals were the highest ever (196 on average, vs 180 in 2021–25), yet the team batting first won only **36%** of matches (48% before). The model had learned "a big first-innings total usually wins", and in 2026 it didn't.
 
 The chase model ranks situations well on an unseen season, but its exact percentages ran low in 2026, when chasing teams won 64% of matches compared with about 50% in the previous four seasons. Seasons swing by 10–15 points, and no model trained on the past can see that coming.
+
+### Does it help to know who is on the field?
+
+The basic win models only read the scoreboard. Each player was given a rating built only from matches **before** each game (career runs per innings; career economy), and three clues were added after every ball: the best batter still available, the total batting still available, and how good the remaining bowling overs are (each bowler can bowl at most four).
+
+| | Chase win % (Brier) | First-innings projected score (runs off) | First-innings win % (Brier) |
+|---|---|---|---|
+| Validation 2023–25: scoreboard only | 0.1427 | 18.5 | **0.219** |
+| Validation 2023–25: with player clues (best version) | **0.1403** (bowling left) | **17.9** (all three) | 0.220–0.228 (worse) |
+| 2026: scoreboard only | 0.1255 | 18.5 (bias −3.4) | — |
+| 2026: with player clues | **0.1084** | 18.5 (bias **−0.6**) | — |
+
+- **Bowling still to come helps the chase model**, most of all late in a chase (Brier in the last five overs of 2026: 0.073 → 0.060). The 2026 gain is much larger than on validation, probably partly because career economy also tracks how batting-friendly the era is, so it shouldn't be oversold.
+- **Batting still to come didn't help the chase model:** it overlaps almost completely with "wickets left" (correlation 0.95), and adding it made predictions worse and the weights flip to nonsensical signs (multicollinearity). It did help the **projected score** a little, and removed most of its 2026 under-estimate.
+- **First-innings win % got worse** with any player clue, so it stays scoreboard-only.
+- **Win probability added still uses the scoreboard-only model on purpose.** The player-aware model already "expects" a good bowler to bowl well, so he would get almost no credit for doing exactly that. A better predictor isn't always a better measuring stick.
 
 ### Who really swung the match, and does the award agree?
 
@@ -55,8 +72,8 @@ The chase model ranks situations well on an unseen season, but its exact percent
 | Auction squad builder | Predicts next-season impact and builds the best squad within IPL rules; replayed on the 2025 auction against real teams and random squads | Linear regression, mixed-integer optimisation |
 | Other leagues | Adds recent form from 9 T20 competitions (5,857 matches, 1.3M balls) | Feature engineering, leakage control |
 | Pre-auction guide | For a team: role gaps and a target list from the full auction list, with the model's score shown only as a low-confidence hint | — |
-| Chase win probability | Win chance after every ball of a chase | Logistic regression, Brier score, calibration |
-| First-innings models | Projected final score (works on 2026) and win chance while the first team bats (failed the 2026 test) | Linear and logistic regression |
+| Chase win probability | Win chance after every ball of a chase, including how good the bowling still to come is | Logistic regression, Brier score, calibration, leakage-safe player ratings |
+| First-innings models | Projected final score (works on 2026; the replay version also knows who is still to bat and bowl) and win chance while the first team bats (failed the 2026 test) | Linear and logistic regression |
 | Win probability added | Who moved the win chance most, per match and season | Built on the win models |
 | Player of the match | Predicts the award from the scorecard and compares it with WPA | Logistic regression |
 
@@ -81,13 +98,14 @@ The chase model ranks situations well on an unseen season, but its exact percent
 - The 2025 auction replay only uses players who were sold; the pre-auction guide uses the full list (sold and unsold).
 - Other-league form is measured against each league's own average; league strength isn't adjusted.
 - No retention lists or purses were available for 2026, so the 2026 auction test is a simpler picking test.
-- Win probabilities only see the scoreboard, not *who* is batting or bowling.
+- The batting rating (career runs per innings) is crude: it misses strike rate, finishing ability and how set a batter is in the current innings. Who is on strike isn't modelled. The match centre's projected score and first-innings win % use the scoreboard only, because the line-ups would have to be typed in; the replay's projected score uses the player clues.
+- Player ratings use IPL matches only; bowling economy partly reflects the scoring era.
 - WPA gives no credit for fielding and over-rewards finishers.
 
 ## Future work
 
 - Update win probabilities during a season as results come in.
-- Add "batting strength still to come" to the win models, so a top-order wicket counts for more.
+- A better batting clue: current-innings form (runs and balls faced so far) and strike-rate-based ratings.
 - A live auction-day tracker (money, slots, overseas spots, maximum safe bid).
 
 ---
@@ -103,12 +121,11 @@ python -m pip install -r requirements.txt
 Then run the notebooks in order:
 
 1. `notebooks/01_data_foundation.ipynb`: downloads and cleans the data, auction analysis, chase win probability, charts. The other-league download takes a few minutes. After the first run, use the "Run this instead" cell to load the saved data.
-2. `notebooks/02_match_models.ipynb`: first-innings models, whole-match curve, win probability added, player of the match.
+2. `notebooks/02_match_models.ipynb`: first-innings models, whole-match curve, win probability added, player of the match, and the player-aware models (M4), which save `chase_situations_players.csv` and `first_innings_players.csv` for the app.
 
 **The app** (after running both notebooks once, so `data/clean/` exists):
 
 ```bash
-python -m pip install streamlit plotly
 python -m streamlit run app.py
 ```
 
