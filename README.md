@@ -105,11 +105,21 @@ Then run the notebooks in order:
 1. `notebooks/01_data_foundation.ipynb`: downloads and cleans the data, auction analysis, chase win probability, charts. The other-league download takes a few minutes. After the first run, use the "Run this instead" cell to load the saved data.
 2. `notebooks/02_match_models.ipynb`: first-innings models, whole-match curve, win probability added, player of the match.
 
+**The app** (after running both notebooks once, so `data/clean/` exists):
+
+```bash
+python -m pip install streamlit
+python -m streamlit run app.py
+```
+
+Three pages: a live win-probability calculator (first innings or chase), a ball-by-ball replay of any 2026 match with who swung it, and the project findings.
+
 Downloaded and generated data goes to `data/` (not in the repository); charts are saved to `notebooks/charts/`.
 
 ```
 cricket-ipl-platform/
 ├── README.md
+├── app.py                 # Streamlit app
 ├── requirements.txt
 ├── .gitignore
 ├── data/                  # created by notebook 01, not in the repository
