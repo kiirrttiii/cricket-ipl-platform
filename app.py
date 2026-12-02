@@ -34,22 +34,66 @@ st.set_page_config(page_title='Outfield: IPL analytics', page_icon='🏏', layou
 st.markdown(f"""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap');
-html, body, [class*="css"], .stMarkdown, .stText, p, li, label, input, textarea, button {{ font-family: 'Barlow', sans-serif; }}
+html, body, [class*="css"], .stMarkdown, p, li, label, input, textarea, button {{ font-family: 'Barlow', sans-serif; }}
 h1, h2, h3 {{ font-family: 'Barlow Condensed', sans-serif !important; color: {PITCH} !important; letter-spacing: 0.01em; }}
-h1 {{ font-size: 3rem !important; font-weight: 700 !important; line-height: 1.05 !important; }}
+h1 {{ font-size: 3.2rem !important; font-weight: 700 !important; line-height: 1.02 !important; }}
 h2 {{ font-size: 1.9rem !important; font-weight: 600 !important; }}
 h3 {{ font-size: 1.35rem !important; font-weight: 600 !important; }}
-.block-container {{ max-width: 1150px; padding-top: 2.2rem; }}
-section[data-testid="stSidebar"] {{ background: {PITCH}; }}
-section[data-testid="stSidebar"] * {{ color: {CHALK} !important; }}
-.board {{ background: {PITCH}; color: {CHALK}; border-radius: 6px; padding: 18px 22px 14px; margin-bottom: 18px; min-height: 100%; }}
+.block-container {{ max-width: 1100px; padding-top: 4.5rem; }}
+/* app chrome: green top bar with the page links, no developer buttons */
+header[data-testid="stHeader"] {{ background: {PITCH}; height: 3.4rem; }}
+header[data-testid="stHeader"] a, header[data-testid="stHeader"] span, header[data-testid="stHeader"] p {{ color: {CHALK} !important; }}
+[data-testid="stToolbarActions"], [data-testid="stAppDeployButton"], [data-testid="stMainMenu"], .stDeployButton, #MainMenu, footer {{ display: none !important; }}
+/* home page links as tiles */
+[data-testid="stPageLink"] a {{ background: white; border: 1px solid {LINE}; border-radius: 6px; padding: 12px 16px; }}
+[data-testid="stPageLink"] a:hover {{ border-color: {PITCH}; }}
+[data-testid="stPageLink"] p {{ font-family: 'Barlow Condensed', sans-serif; font-size: 1.3rem; font-weight: 600; color: {PITCH}; }}
+/* scoreboard panels */
+.board {{ background: {PITCH}; color: {CHALK}; border-radius: 6px; padding: 18px 22px 14px; margin-bottom: 18px; }}
 .board .num {{ font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 4.6rem; line-height: 1; }}
 .board .lab {{ font-size: 0.95rem; opacity: 0.85; margin-top: 6px; }}
 .board.small .num {{ font-size: 2.6rem; }}
+/* the live score line */
+.score {{ background: {INK}; color: {CHALK}; border-radius: 6px; padding: 14px 22px; display: flex;
+          justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; margin: 6px 0 14px; }}
+.score .main {{ font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 2.6rem; line-height: 1; }}
+.score .side {{ font-size: 1rem; opacity: 0.85; }}
+/* tug-of-war win bar */
+.tug-labels {{ display: flex; justify-content: space-between; font-family: 'Barlow Condensed', sans-serif;
+               font-weight: 600; font-size: 1.5rem; color: {INK}; }}
+.tug-labels .pa {{ color: {PITCH}; }}
+.tug {{ display: flex; height: 18px; border-radius: 9px; overflow: hidden; background: {LINE}; margin: 4px 0 4px; }}
+.tug .a {{ background: {PITCH}; transition: width 0.4s ease; }}
+.tug .b {{ background: #8B958D; flex: 1; }}
+@media (prefers-reduced-motion: reduce) {{ .tug .a {{ transition: none; }} }}
 .note {{ border-left: 3px solid {BALL}; padding: 8px 14px; background: #FBEDEC; color: {INK}; margin: 8px 0 16px; }}
-.lede {{ font-size: 1.15rem; max-width: 70ch; color: {INK}; }}
-div[data-testid="stMetricValue"] {{ font-family: 'Barlow Condensed', sans-serif; color: {PITCH}; }}
+.lede {{ font-size: 1.2rem; max-width: 66ch; color: {INK}; line-height: 1.5; }}
+.ball {{ font-size: 1.05rem; color: {INK}; margin: 2px 0 10px; }}
+.ball.w {{ color: {BALL}; font-weight: 600; }}
 </style>""", unsafe_allow_html=True)
+
+SHORT = {'Royal Challengers Bengaluru': 'RCB', 'Royal Challengers Bangalore': 'RCB', 'Mumbai Indians': 'MI',
+         'Chennai Super Kings': 'CSK', 'Kolkata Knight Riders': 'KKR', 'Rajasthan Royals': 'RR',
+         'Delhi Capitals': 'DC', 'Punjab Kings': 'PBKS', 'Sunrisers Hyderabad': 'SRH',
+         'Gujarat Titans': 'GT', 'Lucknow Super Giants': 'LSG'}
+TEAMS = sorted(set(SHORT.values()))
+
+
+def short(team):
+    return SHORT.get(team, team)
+
+
+def tug(team_a, p_a, team_b):
+    """Win-chance bar: team_a (green) against team_b."""
+    st.markdown(f'<div class="tug-labels"><span class="pa">{team_a} {p_a:.0f}%</span>'
+                f'<span>{100 - p_a:.0f}% {team_b}</span></div>'
+                f'<div class="tug"><div class="a" style="width:{p_a:.1f}%"></div><div class="b"></div></div>',
+                unsafe_allow_html=True)
+
+
+def scoreline(main, side=''):
+    st.markdown(f'<div class="score"><span class="main">{main}</span><span class="side">{side}</span></div>',
+                unsafe_allow_html=True)
 
 
 def board(number, label, small=False):
@@ -173,16 +217,14 @@ def build_squad(pool, team, newcomer_value):
 
 
 m, b, first, chase, card = load_match()
-page = st.sidebar.radio('Go to', ['Home', 'Live win chance', 'Replay a 2026 match',
-                                  'Pre-auction guide', 'Squad builder', 'What we found'])
-st.sidebar.caption('Ball-by-ball data: Cricsheet. Models: logistic and linear regression, K-Means, optimisation.')
+
 
 # ---------- home ----------
-if page == 'Home':
-    st.title('Where does machine learning help in the IPL, and where does it not?')
-    st.markdown('<p class="lede">Every IPL ball since 2008, five auctions and nine other T20 leagues. '
-                'Inside a match, the models read the game better than a commentator\'s rule of thumb. '
-                'At the auction, they found no reliable edge over the teams.</p>', unsafe_allow_html=True)
+def home():
+    st.title('Read an IPL match the way the numbers do')
+    st.markdown('<p class="lede">Win chances after every ball, the players who really swung each game, and an honest '
+                'look at whether data can beat the auction. Built on every IPL ball since 2008.</p>',
+                unsafe_allow_html=True)
     a, b_, c = st.columns(3)
     with a:
         board('0.126', 'Chase model Brier score on the unseen 2026 season (run-rate rule: 0.144; lower is better)', small=True)
@@ -190,57 +232,67 @@ if page == 'Home':
         board('18.5', 'Runs off, on average, when projecting a first-innings total in 2026 (rule of thumb: 29.3)', small=True)
     with c:
         board('6 / 10', 'Real IPL teams whose 2025 auction buys did no better than random squads', small=True)
-    st.markdown('### What you can do here')
-    st.markdown('- **Live win chance**: enter a score and see who is winning right now.\n'
-                '- **Replay a 2026 match**: the win chance after every ball, who swung it, and whether the '
-                'player-of-the-match award agreed.\n'
-                '- **Pre-auction guide** and **Squad builder**: try the auction tools on the 2025 mega auction, '
-                'with an honest warning about how far to trust them.\n'
-                '- **What we found**: the charts behind the conclusions.')
+    st.markdown('### Start here')
+    x, y = st.columns(2)
+    with x:
+        st.page_link(PAGES['live'], label='Match centre: who is winning right now?', icon='🏏', width='stretch')
+        st.caption('Type in the score of any match in progress.')
+        st.page_link(PAGES['replay'], label='Replay a 2026 match, ball by ball', icon='⏪', width='stretch')
+        st.caption('Scrub through a real game, see who swung it, and check the player-of-the-match award.')
+    with y:
+        st.page_link(PAGES['guide'], label='Pre-auction guide', icon='📋', width='stretch')
+        st.caption('Role gaps and targets for the 2025 mega auction. For fun, with warnings.')
+        st.page_link(PAGES['builder'], label='Squad builder', icon='🧮', width='stretch')
+        st.caption('What would the model have bought, and how did that go?')
+        st.page_link(PAGES['found'], label='What we found', icon='📈', width='stretch')
+        st.caption('The charts behind the conclusions.')
 
-# ---------- live win chance ----------
-elif page == 'Live win chance':
-    st.title('Who is winning right now?')
+
+# ---------- match centre ----------
+def live():
+    st.title('Match centre')
     score_m, win1, winc = train(first, chase, 2022, 2026)
-    innings = st.radio('Innings', ['First innings', 'Chase'], horizontal=True)
+    t1, t2 = st.columns(2)
+    bat = t1.selectbox('Batting now', TEAMS, index=TEAMS.index('RCB'))
+    bowl = t2.selectbox('Bowling', [t for t in TEAMS if t != bat], index=0)
+    innings = st.segmented_control('Innings', ['First innings', 'Chase'], default='First innings')
     c1, c2, c3, c4 = st.columns(4)
-    runs = c1.number_input('Runs so far', 0, 350, 90)
-    overs = c2.number_input('Overs completed', 0, 19, 10)
-    balls = c3.number_input('Balls into the current over', 0, 5, 0)
-    wkts = c4.number_input('Wickets lost', 0, 9, 2)
+    runs = c1.number_input('Runs', 0, 350, 90)
+    wkts = c2.number_input('Wickets lost', 0, 9, 2)
+    overs = c3.number_input('Overs completed', 0, 19, 10)
+    balls = c4.number_input('Balls into the over', 0, 5, 0)
     bowled = max(overs * 6 + balls, 1)
     balls_left, wickets_left = 120 - bowled, 10 - wkts
 
-    if innings == 'First innings':
+    if innings == 'Chase':
+        target = st.number_input('Target', 1, 350, 181)
+        need = target - runs
+        scoreline(f'{bat} {runs}/{wkts}', f'{overs}.{balls} overs · target {target}')
+        if need <= 0:
+            st.success(f'Target reached: {bat} have won.')
+            return
+        x = pd.DataFrame({'runs_needed': [need], 'balls_left': [balls_left], 'wickets_left': [wickets_left],
+                          'req_rate': [need / (balls_left / 6)]})
+        p = winc.predict_proba(x[FC])[0, 1] * 100
+        tug(bat, p, bowl)
+        st.caption(f'{need} needed off {balls_left} balls, required rate {need / (balls_left / 6):.1f} an over. '
+                   'This model beat a run-rate rule of thumb on the unseen 2026 season.')
+    else:
         x = pd.DataFrame({'runs_so_far': [runs], 'balls_left': [balls_left], 'wickets_left': [wickets_left],
                           'crr': [runs / (bowled / 6)]})
         proj = runs + score_m.predict(x[F1])[0]
-        p = win1.predict_proba(x[F1])[0, 1]
-        a, b_ = st.columns(2)
-        with a:
-            board(f'{proj:.0f}', 'Projected final score (off by about 18 runs on average)')
-        with b_:
-            board(f'{p * 100:.0f}%', 'Batting team\'s win chance')
-        note('Treat the first-innings win chance as a rough guide: it failed its 2026 test, '
-             'when record totals stopped being enough. The projected score held up.')
-    else:
-        target = st.number_input('Target', 1, 350, 181)
-        need = target - runs
-        if need <= 0:
-            st.success('Target reached: the chasing team has won.')
-        else:
-            x = pd.DataFrame({'runs_needed': [need], 'balls_left': [balls_left], 'wickets_left': [wickets_left],
-                              'req_rate': [need / (balls_left / 6)]})
-            p = winc.predict_proba(x[FC])[0, 1]
-            board(f'{p * 100:.0f}%', f'Chasing team\'s win chance: {need} needed off {balls_left} balls, '
-                                     f'{wickets_left} wickets in hand')
-            st.caption('Beat a run-rate rule of thumb on the unseen 2026 season. The exact odds shift with each season.')
-    st.caption('Trained on the five latest seasons (2022–2026).')
+        p = win1.predict_proba(x[F1])[0, 1] * 100
+        scoreline(f'{bat} {runs}/{wkts}', f'{overs}.{balls} overs · run rate {runs / (bowled / 6):.1f} · '
+                                          f'on track for about {proj:.0f}')
+        tug(bat, p, bowl)
+        note('The projected total held up in the 2026 test (about 18 runs off on average). The first-innings win '
+             'chance did not: in 2026 record totals stopped being enough, so treat it as a rough guide.')
+    st.caption('Models trained on the five latest seasons (2022–2026). They read the scoreboard only, not who is playing.')
 
-# ---------- replay a 2026 match ----------
-elif page == 'Replay a 2026 match':
-    st.title('Replay a 2026 match, ball by ball')
-    st.caption('Models trained on 2021–2025 only, so none of these matches were seen in training.')
+
+# ---------- replay ----------
+def replay():
+    st.title('Replay a 2026 match')
     _, win1, winc = train(first, chase, 2021, 2025)
     ids = set(first['match_id']) & set(chase['match_id'])
     games = m[m['match_id'].isin(ids) & (m['year'] == 2026)].sort_values('date')
@@ -248,25 +300,47 @@ elif page == 'Replay a 2026 match':
     default = next((i for i, r in enumerate(games.itertuples()) if r.date == '2026-05-10'
                     and {'Royal Challengers Bengaluru', 'Mumbai Indians'} == {r.team1, r.team2}), 0)
     mid = st.selectbox('Match', list(labels), index=default, format_func=labels.get)
-    d = match_balls(b, m, mid, win1, winc)
-    chaser = d.loc[d['innings'] == 2, 'batting_team'].iloc[0]
+    d = match_balls(b, m, mid, win1, winc).reset_index(drop=True)
     bat_first = d.loc[d['innings'] == 1, 'batting_team'].iloc[0]
+    chaser = d.loc[d['innings'] == 2, 'batting_team'].iloc[0]
+    winner = d['winner'].iloc[0]
+    tot = d.groupby('innings').agg(r=('runs_total', 'sum'), w=('is_wicket', 'sum'))
+    st.markdown(f'**{short(bat_first)} {tot.loc[1, "r"]}/{tot.loc[1, "w"]}** · '
+                f'**{short(chaser)} {tot.loc[2, "r"]}/{tot.loc[2, "w"]}** · {winner} won')
+    st.caption('Models trained on 2021–2025 only, so this match was never seen in training.')
+
+    i = st.slider('Move through the match, ball by ball', 1, len(d), len(d)) - 1
+    row = d.iloc[i]
+    team = row['batting_team']
+    overs_txt = f'{int(row["balls_so_far"]) // 6}.{int(row["balls_so_far"]) % 6}'
+    side = f'{overs_txt} overs'
+    if row['innings'] == 2 and i == len(d) - 1:
+        side += f' · {short(winner)} won'
+    elif row['innings'] == 2:
+        side += f' · need {int(row["runs_needed"])} off {int(row["balls_left"])}'
+    elif row['last_ball']:
+        side += f' · target {int(tot.loc[1, "r"]) + 1}'
+    scoreline(f'{short(team)} {int(row["runs_so_far"])}/{10 - int(row["wickets_left"])}', side)
+    tug(short(chaser), row['chaser_pct'], short(bat_first))
+    st.markdown(f'<p class="ball{" w" if row["is_wicket"] == 1 else ""}">This ball: {row["label"]}</p>',
+                unsafe_allow_html=True)
 
     wk = d[d['is_wicket'] == 1]
     fig = go.Figure()
     fig.add_hline(y=50, line_dash='dot', line_color='#9AA59C')
     fig.add_vline(x=120, line_color=INK, line_width=1)
+    fig.add_vline(x=row['x'], line_color=BALL, line_width=1.5, line_dash='dash')
     fig.add_trace(go.Scatter(x=d['x'], y=d['chaser_pct'], mode='lines', line=dict(color=PITCH, width=2.5),
-                             text=d['label'], hovertemplate='%{text}<br>' + chaser + ': %{y:.0f}%<extra></extra>',
-                             name=f'{chaser} win chance'))
+                             text=d['label'], hovertemplate='%{text}<br>' + short(chaser) + ': %{y:.0f}%<extra></extra>',
+                             name=f'{short(chaser)} win chance'))
     fig.add_trace(go.Scatter(x=wk['x'], y=wk['chaser_pct'], mode='markers', marker=dict(color=BALL, size=9),
                              text=wk['label'], hovertemplate='%{text}<extra></extra>', name='Wicket'))
-    fig.update_layout(height=380, margin=dict(l=10, r=10, t=30, b=10), plot_bgcolor='white', paper_bgcolor='white',
-                      font=dict(family='Barlow, sans-serif', color=INK), legend=dict(orientation='h', y=1.12),
-                      yaxis=dict(range=[0, 100], title=f'{chaser} win chance (%)', gridcolor=LINE),
+    fig.update_layout(height=330, margin=dict(l=10, r=10, t=10, b=10), plot_bgcolor='white', paper_bgcolor='white',
+                      font=dict(family='Barlow, sans-serif', color=INK), legend=dict(orientation='h', y=1.1),
+                      yaxis=dict(range=[0, 100], title=f'{short(chaser)} win chance (%)', gridcolor=LINE),
                       xaxis=dict(range=[0, 241], tickvals=list(range(0, 241, 24)),
                                  ticktext=['0', '4', '8', '12', '16', '20 | 0', '4', '8', '12', '16', '20'],
-                                 title=f'Overs: {bat_first} bat, then {chaser} chase', gridcolor=LINE))
+                                 title=f'Overs: {short(bat_first)} bat, then {short(chaser)} chase', gridcolor=LINE))
     st.plotly_chart(fig, width='stretch')
 
     names = {**dict(zip(d['bowler_id'], d['bowler'])), **dict(zip(d['batter_id'], d['batter']))}
@@ -285,35 +359,40 @@ elif page == 'Replay a 2026 match':
     sc = card[card['match_id'] == mid].copy()
     if sc.empty or sc['is_potm'].sum() == 0:
         st.write('There is no player-of-the-match record for this match.')
+        return
+    sc['chance'] = train_potm(card).predict_proba(sc[PF])[:, 1]
+    actual = sc.loc[sc['is_potm'] == 1, 'player'].iloc[0]
+    model_pick = sc.loc[sc['chance'].idxmax(), 'player']
+    top = table.loc[table['Win chance added (% points)'].idxmax()]
+    a, b_, c = st.columns(3)
+    with a:
+        board(actual, 'Actual award', small=True)
+    with b_:
+        board(model_pick, 'The judges\' usual formula would pick (runs, wickets, economy, winning team)', small=True)
+    with c:
+        board(top['Player'], f"Biggest swing in win chance (+{top['Win chance added (% points)']} points)", small=True)
+    if actual == top['Player']:
+        st.success('The award went to the player who swung the match most.')
     else:
-        sc['chance'] = train_potm(card).predict_proba(sc[PF])[:, 1]
-        actual = sc.loc[sc['is_potm'] == 1, 'player'].iloc[0]
-        model_pick = sc.loc[sc['chance'].idxmax(), 'player']
-        top = table.loc[table['Win chance added (% points)'].idxmax()]
-        a, b_, c = st.columns(3)
-        with a:
-            board(actual, 'Actual award', small=True)
-        with b_:
-            board(model_pick, 'The judges\' usual formula would pick (runs, wickets, economy, winning team)', small=True)
-        with c:
-            board(top['Player'], f"Biggest swing in win chance (+{top['Win chance added (% points)']} points)", small=True)
-        if actual == top['Player']:
-            st.success('The award went to the player who swung the match most.')
-        else:
-            st.info(f'The award went to {actual}, but {top["Player"]} moved the win chance most. '
-                    'Scorecards and match impact measure different things.')
+        st.info(f'The award went to {actual}, but {top["Player"]} moved the win chance most. '
+                'Scorecards and match impact measure different things.')
+
 
 # ---------- pre-auction guide ----------
-elif page == 'Pre-auction guide':
-    st.title('Pre-auction guide: 2025 mega auction')
+def guide_page():
+    st.title('Pre-auction guide')
+    st.markdown('<p class="lede">The 2025 mega auction, the night before: what is your squad missing, '
+                'and who is worth a look?</p>', unsafe_allow_html=True)
     note('<b>For fun, not for real bidding.</b> Our tests showed that public stats give no reliable edge at the '
          'auction: among players who reach it, predictions barely beat chance, and the final 2026 test failed. '
-         'Use the role gaps; take the "hint" column with a large pinch of salt.')
-    pool, guide, newcomer_value, full = load_auction()
+         'Use the role gaps; take the hint column with a large pinch of salt.')
+    pool, guide, _, full = load_auction()
     if not full:
         st.caption('Showing players who were sold in 2025. Save the full list (with unsold players) from notebook 01 '
                    'to see everyone who was in the auction.')
-    team = st.selectbox('Team', sorted(PURSE_2025), index=sorted(PURSE_2025).index('RCB'))
+    team = st.segmented_control('Your team', sorted(PURSE_2025), default='RCB')
+    if not team:
+        return
     kept = pool[(pool['status'] == 'retained') & (pool['team'] == team)]
     a, b_, c = st.columns(3)
     with a:
@@ -322,12 +401,12 @@ elif page == 'Pre-auction guide':
         board(MAX_SQUAD - len(kept), 'Squad slots left', small=True)
     with c:
         board(int(MAX_OVERSEAS - kept['overseas'].fillna(0).sum()), 'Overseas slots left', small=True)
-    st.write('Kept players: ' + ', '.join(kept['player']))
+    st.write('Kept: ' + ', '.join(kept['player']))
 
     gaps = pd.DataFrame([{'Role': r, 'Have': int((kept['play_role'] == r).sum()), 'Min': lo, 'Max': hi}
                          for r, (lo, hi) in ROLE_LIMITS.items()])
     gaps['Must buy'] = (gaps['Min'] - gaps['Have']).clip(lower=0)
-    st.markdown('### Role gaps')
+    st.markdown('### What the squad is missing')
     st.dataframe(gaps, hide_index=True, width='stretch')
 
     g = guide.copy()
@@ -342,47 +421,50 @@ elif page == 'Pre-auction guide':
             st.dataframe(opts[['player', 'Overseas', 'Base price (₹ cr)', 'Evidence', 'Hint']]
                          .rename(columns={'player': 'Player'}).head(8), hide_index=True, width='stretch')
 
+
 # ---------- squad builder ----------
-elif page == 'Squad builder':
-    st.title('Squad builder: what would the model have bought?')
+def builder_page():
+    st.title('Squad builder')
+    st.markdown('<p class="lede">Give the model a team\'s 2025 budget and the IPL rules. What would it buy, '
+                'and how would that have gone?</p>', unsafe_allow_html=True)
     note('<b>For fun, not for real bidding.</b> In the 2025 replay this builder did no better than random valid '
          'squads (average −79 vs −78), and the final 2026 test failed. It shows how the optimiser works, not a '
-         'winning strategy. It also assumes every player costs what they really sold for in 2025.')
+         'winning strategy. It assumes every player costs what they really sold for in 2025.')
     pool, _, newcomer_value, _ = load_auction()
-    team = st.selectbox('Team', sorted(PURSE_2025), index=sorted(PURSE_2025).index('RCB'))
-    if st.button('Build squad', type='primary'):
-        kept, bought, avail = build_squad(pool, team, newcomer_value)
-        if bought is None:
-            st.error('No squad fits all the rules with this budget. Try another team.')
-        else:
-            real = avail[avail['team'] == team]
-            a, b_, c = st.columns(3)
-            with a:
-                board(f'₹{bought["price_cr"].sum():.1f} cr', f'Spent of ₹{PURSE_2025[team]} cr', small=True)
-            with b_:
-                board(len(kept) + len(bought), 'Players in the squad (kept + bought)', small=True)
-            with c:
-                board(int(kept['overseas'].fillna(0).sum() + bought['overseas'].fillna(0).sum()), 'Overseas players', small=True)
-            show = bought[['player', 'play_role', 'price_cr', 'overseas', 'pred_impact']].rename(columns={
-                'player': 'Player', 'play_role': 'Role', 'price_cr': 'Price (₹ cr)', 'overseas': 'Overseas',
-                'pred_impact': 'Predicted impact'}).sort_values('Price (₹ cr)', ascending=False)
-            show['Overseas'] = show['Overseas'].map({1: 'Yes', 0: 'No'})
-            show['Predicted impact'] = show['Predicted impact'].round(1)
-            st.markdown('### The model\'s buys')
-            st.dataframe(show, hide_index=True, width='stretch')
-            st.markdown('### How it actually went in 2025')
-            builder_actual = bought['actual_impact'].fillna(0).sum()
-            real_actual = real['actual_impact'].fillna(0).sum()
-            x, y = st.columns(2)
-            with x:
-                board(f'{builder_actual:+.0f}', 'Model\'s buys: actual 2025 impact', small=True)
-            with y:
-                board(f'{real_actual:+.0f}', f'{team}\'s real buys: actual 2025 impact', small=True)
-            st.caption('Impact = runs added plus runs saved and extra wickets, compared with an average player. '
-                       'Players who did not play count as 0.')
+    team = st.segmented_control('Team', sorted(PURSE_2025), default='RCB')
+    if not team or not st.button('Build squad', type='primary'):
+        return
+    kept, bought, avail = build_squad(pool, team, newcomer_value)
+    if bought is None:
+        st.error('No squad fits all the rules with this budget. Try another team.')
+        return
+    real = avail[avail['team'] == team]
+    a, b_, c = st.columns(3)
+    with a:
+        board(f'₹{bought["price_cr"].sum():.1f} cr', f'Spent of ₹{PURSE_2025[team]} cr', small=True)
+    with b_:
+        board(len(kept) + len(bought), 'Players in the squad (kept + bought)', small=True)
+    with c:
+        board(int(kept['overseas'].fillna(0).sum() + bought['overseas'].fillna(0).sum()), 'Overseas players', small=True)
+    show = bought[['player', 'play_role', 'price_cr', 'overseas', 'pred_impact']].rename(columns={
+        'player': 'Player', 'play_role': 'Role', 'price_cr': 'Price (₹ cr)', 'overseas': 'Overseas',
+        'pred_impact': 'Predicted impact'}).sort_values('Price (₹ cr)', ascending=False)
+    show['Overseas'] = show['Overseas'].map({1: 'Yes', 0: 'No'})
+    show['Predicted impact'] = show['Predicted impact'].round(1)
+    st.markdown('### The model\'s buys')
+    st.dataframe(show, hide_index=True, width='stretch')
+    st.markdown('### How it actually went in 2025')
+    x, y = st.columns(2)
+    with x:
+        board(f'{bought["actual_impact"].fillna(0).sum():+.0f}', 'Model\'s buys: actual 2025 impact', small=True)
+    with y:
+        board(f'{real["actual_impact"].fillna(0).sum():+.0f}', f'{team}\'s real buys: actual 2025 impact', small=True)
+    st.caption('Impact = runs added plus runs saved and extra wickets, compared with an average player. '
+               'Players who did not play count as 0.')
+
 
 # ---------- findings ----------
-else:
+def found():
     st.title('What we found')
     st.markdown('### At the auction: no reliable edge')
     st.markdown('<p class="lede">With the same money and rules, the data-driven builder did no better than random '
@@ -395,4 +477,13 @@ else:
     left, right = st.columns(2)
     left.image(str(CHARTS / 'calibration.png'), width='stretch')
     right.image(str(CHARTS / 'whole_match_2026.png'), width='stretch')
-    st.caption('Full write-up: README.md and the two notebooks.')
+    st.caption('Data: Cricsheet ball-by-ball. Full write-up: README.md and the two notebooks.')
+
+
+PAGES = {'home': st.Page(home, title='Home', icon='🏠', default=True),
+         'live': st.Page(live, title='Match centre', icon='🏏', url_path='match-centre'),
+         'replay': st.Page(replay, title='Replay', icon='⏪', url_path='replay'),
+         'guide': st.Page(guide_page, title='Auction guide', icon='📋', url_path='auction-guide'),
+         'builder': st.Page(builder_page, title='Squad builder', icon='🧮', url_path='squad-builder'),
+         'found': st.Page(found, title='What we found', icon='📈', url_path='findings')}
+st.navigation(list(PAGES.values()), position='top').run()
