@@ -1,0 +1,164 @@
+player,team,price_cr,auction_year,status,overseas,role,identifier,match_method,cricsheet_name,impact_prev1,ipm_prev1,matches_prev1,impact_prev2,career_seasons,other_impact,other_matches,other_ipm,missed_last,has_history,pred_impact,actual_impact,play_role,squad_team
+Jake Fraser-McGurk,DC,9.0,2025,sold,1,BAT,9b6e1b3f,register,J Fraser-McGurk,123.2,13.69,9.0,0.0,1.0,103.6,22.0,4.7,0.0,1,21.3,-22.8,Opener / top order,CSK
+Glenn Maxwell,PBKS,4.2,2025,sold,1,AR,b681e71e,register,GJ Maxwell,20.6,2.29,9.0,93.1,12.0,195.0,30.0,6.5,0.0,1,31.5,-9.5,Batting all-rounder,CSK
+Phil Salt,RCB,11.5,2025,sold,1,BAT,3d284ca3,surname,PD Salt,85.0,7.08,12.0,32.9,2.0,276.5,30.0,9.2,0.0,1,39.0,59.4,Opener / top order,CSK
+Noor Ahmad,CSK,10.0,2025,sold,1,BOWL,efc04be7,exact,Noor Ahmad,-11.0,-1.1,10.0,54.2,2.0,309.0,22.0,14.0,0.0,1,31.2,123.8,Spinner,CSK
+Maheesh Theekshana,RR,4.4,2025,sold,1,BOWL,f24c6701,initials,M Theekshana,2.1,0.42,5.0,3.5,3.0,137.0,35.0,3.9,0.0,1,11.1,-59.4,Spinner,CSK
+Harpreet Brar,PBKS,1.5,2025,sold,0,AR,c05edf8e,exact,Harpreet Brar,-17.8,-1.37,13.0,18.400000000000002,6.0,4.1,3.0,1.4,0.0,1,0.4,43.599999999999994,Bowling all-rounder,CSK
+Mahipal Lomror,GT,1.7,2025,sold,0,AR,da934ee8,surname,MK Lomror,3.0999999999999996,0.31,10.0,-10.399999999999999,7.0,0.0,0.0,0.0,0.0,1,-1.5,,Middle-order batter,CSK
+Vaibhav Arora,KKR,1.8,2025,sold,0,BOWL,7c3b3b78,surname,VG Arora,33.099999999999994,3.31,10.0,0.39999999999999997,3.0,0.0,0.0,0.0,0.0,1,2.5,13.399999999999999,New-ball pacer,CSK
+Akash Madhwal,RR,1.2,2025,sold,0,BOWL,4bd09374,exact,Akash Madhwal,-43.1,-8.62,5.0,69.6,2.0,0.0,0.0,0.0,0.0,1,2.3,-42.4,Death-overs pacer,CSK
+Mohit Sharma,DC,2.2,2025,sold,0,BOWL,759ac88f,register,MM Sharma,-65.19999999999999,-5.93,11.0,161.1,10.0,0.0,0.0,0.0,0.0,1,11.4,-83.6,Death-overs pacer,CSK
+Manav Suthar,GT,0.3,2025,sold,0,BOWL,025c4400,surname,MJ Suthar,-15.1,-15.1,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1,0.6,,Bowler (unproven),CSK
+Faf du Plessis,DC,2.0,2025,sold,1,BAT,3355b542,register,F du Plessis,40.0,2.67,15.0,76.2,12.0,158.3,31.0,5.1,0.0,1,31.4,-41.7,Opener / top order,CSK
+Ajinkya Rahane,KKR,1.5,2025,sold,0,BAT,29e95537,register,AM Rahane,-42.8,-3.57,12.0,67.4,16.0,0.0,0.0,0.0,0.0,1,4.3,-0.2,Opener / top order,CSK
+Mukesh Choudhary,CSK,0.3,2025,sold,0,BOWL,765a4731,exact,Mukesh Choudhary,-20.3,-20.3,1.0,0.0,2.0,0.0,0.0,0.0,0.0,1,2.6,-20.5,New-ball pacer,CSK
+Moeen Ali,KKR,2.0,2025,sold,1,AR,bb351c23,register,MM Ali,-18.900000000000002,-3.78,5.0,36.7,7.0,111.9,38.0,2.9,0.0,1,12.3,13.7,Batting all-rounder,CSK
+Ishant Sharma,GT,0.75,2025,sold,0,BOWL,5bb1a1c4,register,I Sharma,1.200000000000001,0.13,9.0,44.9,14.0,0.0,0.0,0.0,0.0,1,5.7,-44.2,New-ball pacer,CSK
+Mohammed Siraj,GT,12.25,2025,sold,0,BOWL,2f49c897,exact,Mohammed Siraj,6.6,0.47,14.0,114.39999999999999,8.0,-27.4,8.0,-3.4,0.0,1,13.4,17.0,New-ball pacer,DC
+Jake Fraser-McGurk,DC,9.0,2025,sold,1,BAT,9b6e1b3f,register,J Fraser-McGurk,123.2,13.69,9.0,0.0,1.0,103.6,22.0,4.7,0.0,1,21.3,-22.8,Opener / top order,DC
+Glenn Maxwell,PBKS,4.2,2025,sold,1,AR,b681e71e,register,GJ Maxwell,20.6,2.29,9.0,93.1,12.0,195.0,30.0,6.5,0.0,1,31.5,-9.5,Batting all-rounder,DC
+Phil Salt,RCB,11.5,2025,sold,1,BAT,3d284ca3,surname,PD Salt,85.0,7.08,12.0,32.9,2.0,276.5,30.0,9.2,0.0,1,39.0,59.4,Opener / top order,DC
+Noor Ahmad,CSK,10.0,2025,sold,1,BOWL,efc04be7,exact,Noor Ahmad,-11.0,-1.1,10.0,54.2,2.0,309.0,22.0,14.0,0.0,1,31.2,123.8,Spinner,DC
+Maheesh Theekshana,RR,4.4,2025,sold,1,BOWL,f24c6701,initials,M Theekshana,2.1,0.42,5.0,3.5,3.0,137.0,35.0,3.9,0.0,1,11.1,-59.4,Spinner,DC
+Karun Nair,DC,0.5,2025,sold,0,BAT,944533a5,register,KK Nair,0.0,0.0,0.0,0.0,9.0,0.0,0.0,0.0,1.0,0,1.0,27.4,Middle-order batter,DC
+Akash Madhwal,RR,1.2,2025,sold,0,BOWL,4bd09374,exact,Akash Madhwal,-43.1,-8.62,5.0,69.6,2.0,0.0,0.0,0.0,0.0,1,2.3,-42.4,Death-overs pacer,DC
+Mohit Sharma,DC,2.2,2025,sold,0,BOWL,759ac88f,register,MM Sharma,-65.19999999999999,-5.93,11.0,161.1,10.0,0.0,0.0,0.0,0.0,1,11.4,-83.6,Death-overs pacer,DC
+Manav Suthar,GT,0.3,2025,sold,0,BOWL,025c4400,surname,MJ Suthar,-15.1,-15.1,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1,0.6,,Bowler (unproven),DC
+Faf du Plessis,DC,2.0,2025,sold,1,BAT,3355b542,register,F du Plessis,40.0,2.67,15.0,76.2,12.0,158.3,31.0,5.1,0.0,1,31.4,-41.7,Opener / top order,DC
+Ajinkya Rahane,KKR,1.5,2025,sold,0,BAT,29e95537,register,AM Rahane,-42.8,-3.57,12.0,67.4,16.0,0.0,0.0,0.0,0.0,1,4.3,-0.2,Opener / top order,DC
+Nitish Rana,RR,4.2,2025,sold,0,AR,fb2d1dda,register,N Rana,-7.0,-3.5,2.0,14.8,9.0,-10.2,1.0,-10.2,0.0,1,-0.4,12.6,Middle-order batter,DC
+Tushar Deshpande,RR,6.5,2025,sold,0,BOWL,46a9bea1,surname,TU Deshpande,60.699999999999996,4.67,13.0,-12.299999999999999,4.0,-11.5,2.0,-5.8,0.0,1,5.7,-48.5,New-ball pacer,DC
+Mukesh Choudhary,CSK,0.3,2025,sold,0,BOWL,765a4731,exact,Mukesh Choudhary,-20.3,-20.3,1.0,0.0,2.0,0.0,0.0,0.0,0.0,1,2.6,-20.5,New-ball pacer,DC
+Moeen Ali,KKR,2.0,2025,sold,1,AR,bb351c23,register,MM Ali,-18.900000000000002,-3.78,5.0,36.7,7.0,111.9,38.0,2.9,0.0,1,12.3,13.7,Batting all-rounder,DC
+Ishant Sharma,GT,0.75,2025,sold,0,BOWL,5bb1a1c4,register,I Sharma,1.200000000000001,0.13,9.0,44.9,14.0,0.0,0.0,0.0,0.0,1,5.7,-44.2,New-ball pacer,DC
+Mohammed Siraj,GT,12.25,2025,sold,0,BOWL,2f49c897,exact,Mohammed Siraj,6.6,0.47,14.0,114.39999999999999,8.0,-27.4,8.0,-3.4,0.0,1,13.4,17.0,New-ball pacer,GT
+Jake Fraser-McGurk,DC,9.0,2025,sold,1,BAT,9b6e1b3f,register,J Fraser-McGurk,123.2,13.69,9.0,0.0,1.0,103.6,22.0,4.7,0.0,1,21.3,-22.8,Opener / top order,GT
+Glenn Maxwell,PBKS,4.2,2025,sold,1,AR,b681e71e,register,GJ Maxwell,20.6,2.29,9.0,93.1,12.0,195.0,30.0,6.5,0.0,1,31.5,-9.5,Batting all-rounder,GT
+Phil Salt,RCB,11.5,2025,sold,1,BAT,3d284ca3,surname,PD Salt,85.0,7.08,12.0,32.9,2.0,276.5,30.0,9.2,0.0,1,39.0,59.4,Opener / top order,GT
+Noor Ahmad,CSK,10.0,2025,sold,1,BOWL,efc04be7,exact,Noor Ahmad,-11.0,-1.1,10.0,54.2,2.0,309.0,22.0,14.0,0.0,1,31.2,123.8,Spinner,GT
+Maheesh Theekshana,RR,4.4,2025,sold,1,BOWL,f24c6701,initials,M Theekshana,2.1,0.42,5.0,3.5,3.0,137.0,35.0,3.9,0.0,1,11.1,-59.4,Spinner,GT
+Karun Nair,DC,0.5,2025,sold,0,BAT,944533a5,register,KK Nair,0.0,0.0,0.0,0.0,9.0,0.0,0.0,0.0,1.0,0,1.0,27.4,Middle-order batter,GT
+Mahipal Lomror,GT,1.7,2025,sold,0,AR,da934ee8,surname,MK Lomror,3.0999999999999996,0.31,10.0,-10.399999999999999,7.0,0.0,0.0,0.0,0.0,1,-1.5,,Middle-order batter,GT
+Akash Madhwal,RR,1.2,2025,sold,0,BOWL,4bd09374,exact,Akash Madhwal,-43.1,-8.62,5.0,69.6,2.0,0.0,0.0,0.0,0.0,1,2.3,-42.4,Death-overs pacer,GT
+Mohit Sharma,DC,2.2,2025,sold,0,BOWL,759ac88f,register,MM Sharma,-65.19999999999999,-5.93,11.0,161.1,10.0,0.0,0.0,0.0,0.0,1,11.4,-83.6,Death-overs pacer,GT
+Manav Suthar,GT,0.3,2025,sold,0,BOWL,025c4400,surname,MJ Suthar,-15.1,-15.1,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1,0.6,,Bowler (unproven),GT
+Faf du Plessis,DC,2.0,2025,sold,1,BAT,3355b542,register,F du Plessis,40.0,2.67,15.0,76.2,12.0,158.3,31.0,5.1,0.0,1,31.4,-41.7,Opener / top order,GT
+Tushar Deshpande,RR,6.5,2025,sold,0,BOWL,46a9bea1,surname,TU Deshpande,60.699999999999996,4.67,13.0,-12.299999999999999,4.0,-11.5,2.0,-5.8,0.0,1,5.7,-48.5,New-ball pacer,GT
+Mukesh Choudhary,CSK,0.3,2025,sold,0,BOWL,765a4731,exact,Mukesh Choudhary,-20.3,-20.3,1.0,0.0,2.0,0.0,0.0,0.0,0.0,1,2.6,-20.5,New-ball pacer,GT
+Moeen Ali,KKR,2.0,2025,sold,1,AR,bb351c23,register,MM Ali,-18.900000000000002,-3.78,5.0,36.7,7.0,111.9,38.0,2.9,0.0,1,12.3,13.7,Batting all-rounder,GT
+Ishant Sharma,GT,0.75,2025,sold,0,BOWL,5bb1a1c4,register,I Sharma,1.200000000000001,0.13,9.0,44.9,14.0,0.0,0.0,0.0,0.0,1,5.7,-44.2,New-ball pacer,GT
+Jake Fraser-McGurk,DC,9.0,2025,sold,1,BAT,9b6e1b3f,register,J Fraser-McGurk,123.2,13.69,9.0,0.0,1.0,103.6,22.0,4.7,0.0,1,21.3,-22.8,Opener / top order,KKR
+Glenn Maxwell,PBKS,4.2,2025,sold,1,AR,b681e71e,register,GJ Maxwell,20.6,2.29,9.0,93.1,12.0,195.0,30.0,6.5,0.0,1,31.5,-9.5,Batting all-rounder,KKR
+Rachin Ravindra,CSK,4.0,2025,sold,1,AR,ba5e1069,register,R Ravindra,24.1,2.41,10.0,0.0,1.0,162.2,12.0,13.5,0.0,1,15.0,-33.0,Opener / top order,KKR
+Phil Salt,RCB,11.5,2025,sold,1,BAT,3d284ca3,surname,PD Salt,85.0,7.08,12.0,32.9,2.0,276.5,30.0,9.2,0.0,1,39.0,59.4,Opener / top order,KKR
+Noor Ahmad,CSK,10.0,2025,sold,1,BOWL,efc04be7,exact,Noor Ahmad,-11.0,-1.1,10.0,54.2,2.0,309.0,22.0,14.0,0.0,1,31.2,123.8,Spinner,KKR
+Karun Nair,DC,0.5,2025,sold,0,BAT,944533a5,register,KK Nair,0.0,0.0,0.0,0.0,9.0,0.0,0.0,0.0,1.0,0,1.0,27.4,Middle-order batter,KKR
+Mahipal Lomror,GT,1.7,2025,sold,0,AR,da934ee8,surname,MK Lomror,3.0999999999999996,0.31,10.0,-10.399999999999999,7.0,0.0,0.0,0.0,0.0,1,-1.5,,Middle-order batter,KKR
+Vaibhav Arora,KKR,1.8,2025,sold,0,BOWL,7c3b3b78,surname,VG Arora,33.099999999999994,3.31,10.0,0.39999999999999997,3.0,0.0,0.0,0.0,0.0,1,2.5,13.399999999999999,New-ball pacer,KKR
+Akash Madhwal,RR,1.2,2025,sold,0,BOWL,4bd09374,exact,Akash Madhwal,-43.1,-8.62,5.0,69.6,2.0,0.0,0.0,0.0,0.0,1,2.3,-42.4,Death-overs pacer,KKR
+Mohit Sharma,DC,2.2,2025,sold,0,BOWL,759ac88f,register,MM Sharma,-65.19999999999999,-5.93,11.0,161.1,10.0,0.0,0.0,0.0,0.0,1,11.4,-83.6,Death-overs pacer,KKR
+Manav Suthar,GT,0.3,2025,sold,0,BOWL,025c4400,surname,MJ Suthar,-15.1,-15.1,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1,0.6,,Bowler (unproven),KKR
+Faf du Plessis,DC,2.0,2025,sold,1,BAT,3355b542,register,F du Plessis,40.0,2.67,15.0,76.2,12.0,158.3,31.0,5.1,0.0,1,31.4,-41.7,Opener / top order,KKR
+Ajinkya Rahane,KKR,1.5,2025,sold,0,BAT,29e95537,register,AM Rahane,-42.8,-3.57,12.0,67.4,16.0,0.0,0.0,0.0,0.0,1,4.3,-0.2,Opener / top order,KKR
+Mukesh Choudhary,CSK,0.3,2025,sold,0,BOWL,765a4731,exact,Mukesh Choudhary,-20.3,-20.3,1.0,0.0,2.0,0.0,0.0,0.0,0.0,1,2.6,-20.5,New-ball pacer,KKR
+Ishant Sharma,GT,0.75,2025,sold,0,BOWL,5bb1a1c4,register,I Sharma,1.200000000000001,0.13,9.0,44.9,14.0,0.0,0.0,0.0,0.0,1,5.7,-44.2,New-ball pacer,KKR
+Mohammed Siraj,GT,12.25,2025,sold,0,BOWL,2f49c897,exact,Mohammed Siraj,6.6,0.47,14.0,114.39999999999999,8.0,-27.4,8.0,-3.4,0.0,1,13.4,17.0,New-ball pacer,LSG
+Jake Fraser-McGurk,DC,9.0,2025,sold,1,BAT,9b6e1b3f,register,J Fraser-McGurk,123.2,13.69,9.0,0.0,1.0,103.6,22.0,4.7,0.0,1,21.3,-22.8,Opener / top order,LSG
+Glenn Maxwell,PBKS,4.2,2025,sold,1,AR,b681e71e,register,GJ Maxwell,20.6,2.29,9.0,93.1,12.0,195.0,30.0,6.5,0.0,1,31.5,-9.5,Batting all-rounder,LSG
+Rachin Ravindra,CSK,4.0,2025,sold,1,AR,ba5e1069,register,R Ravindra,24.1,2.41,10.0,0.0,1.0,162.2,12.0,13.5,0.0,1,15.0,-33.0,Opener / top order,LSG
+Phil Salt,RCB,11.5,2025,sold,1,BAT,3d284ca3,surname,PD Salt,85.0,7.08,12.0,32.9,2.0,276.5,30.0,9.2,0.0,1,39.0,59.4,Opener / top order,LSG
+Noor Ahmad,CSK,10.0,2025,sold,1,BOWL,efc04be7,exact,Noor Ahmad,-11.0,-1.1,10.0,54.2,2.0,309.0,22.0,14.0,0.0,1,31.2,123.8,Spinner,LSG
+Harpreet Brar,PBKS,1.5,2025,sold,0,AR,c05edf8e,exact,Harpreet Brar,-17.8,-1.37,13.0,18.400000000000002,6.0,4.1,3.0,1.4,0.0,1,0.4,43.599999999999994,Bowling all-rounder,LSG
+Mahipal Lomror,GT,1.7,2025,sold,0,AR,da934ee8,surname,MK Lomror,3.0999999999999996,0.31,10.0,-10.399999999999999,7.0,0.0,0.0,0.0,0.0,1,-1.5,,Middle-order batter,LSG
+Vijay Shankar,CSK,1.2,2025,sold,0,AR,0994d0ae,register,V Shankar,-28.5,-4.07,7.0,34.2,9.0,0.0,0.0,0.0,0.0,1,0.1,-19.4,Batting all-rounder,LSG
+Akash Madhwal,RR,1.2,2025,sold,0,BOWL,4bd09374,exact,Akash Madhwal,-43.1,-8.62,5.0,69.6,2.0,0.0,0.0,0.0,0.0,1,2.3,-42.4,Death-overs pacer,LSG
+Mohit Sharma,DC,2.2,2025,sold,0,BOWL,759ac88f,register,MM Sharma,-65.19999999999999,-5.93,11.0,161.1,10.0,0.0,0.0,0.0,0.0,1,11.4,-83.6,Death-overs pacer,LSG
+Manav Suthar,GT,0.3,2025,sold,0,BOWL,025c4400,surname,MJ Suthar,-15.1,-15.1,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1,0.6,,Bowler (unproven),LSG
+Faf du Plessis,DC,2.0,2025,sold,1,BAT,3355b542,register,F du Plessis,40.0,2.67,15.0,76.2,12.0,158.3,31.0,5.1,0.0,1,31.4,-41.7,Opener / top order,LSG
+Ajinkya Rahane,KKR,1.5,2025,sold,0,BAT,29e95537,register,AM Rahane,-42.8,-3.57,12.0,67.4,16.0,0.0,0.0,0.0,0.0,1,4.3,-0.2,Opener / top order,LSG
+Washington Sundar,GT,3.2,2025,sold,0,AR,f19ccfad,exact,Washington Sundar,-33.300000000000004,-16.65,2.0,-44.2,8.0,76.1,9.0,8.4,0.0,1,1.2,-10.5,Batting all-rounder,LSG
+Mukesh Choudhary,CSK,0.3,2025,sold,0,BOWL,765a4731,exact,Mukesh Choudhary,-20.3,-20.3,1.0,0.0,2.0,0.0,0.0,0.0,0.0,1,2.6,-20.5,New-ball pacer,LSG
+Moeen Ali,KKR,2.0,2025,sold,1,AR,bb351c23,register,MM Ali,-18.900000000000002,-3.78,5.0,36.7,7.0,111.9,38.0,2.9,0.0,1,12.3,13.7,Batting all-rounder,LSG
+Ishant Sharma,GT,0.75,2025,sold,0,BOWL,5bb1a1c4,register,I Sharma,1.200000000000001,0.13,9.0,44.9,14.0,0.0,0.0,0.0,0.0,1,5.7,-44.2,New-ball pacer,LSG
+Glenn Maxwell,PBKS,4.2,2025,sold,1,AR,b681e71e,register,GJ Maxwell,20.6,2.29,9.0,93.1,12.0,195.0,30.0,6.5,0.0,1,31.5,-9.5,Batting all-rounder,MI
+Rachin Ravindra,CSK,4.0,2025,sold,1,AR,ba5e1069,register,R Ravindra,24.1,2.41,10.0,0.0,1.0,162.2,12.0,13.5,0.0,1,15.0,-33.0,Opener / top order,MI
+Phil Salt,RCB,11.5,2025,sold,1,BAT,3d284ca3,surname,PD Salt,85.0,7.08,12.0,32.9,2.0,276.5,30.0,9.2,0.0,1,39.0,59.4,Opener / top order,MI
+Noor Ahmad,CSK,10.0,2025,sold,1,BOWL,efc04be7,exact,Noor Ahmad,-11.0,-1.1,10.0,54.2,2.0,309.0,22.0,14.0,0.0,1,31.2,123.8,Spinner,MI
+Karun Nair,DC,0.5,2025,sold,0,BAT,944533a5,register,KK Nair,0.0,0.0,0.0,0.0,9.0,0.0,0.0,0.0,1.0,0,1.0,27.4,Middle-order batter,MI
+Akash Madhwal,RR,1.2,2025,sold,0,BOWL,4bd09374,exact,Akash Madhwal,-43.1,-8.62,5.0,69.6,2.0,0.0,0.0,0.0,0.0,1,2.3,-42.4,Death-overs pacer,MI
+Mohit Sharma,DC,2.2,2025,sold,0,BOWL,759ac88f,register,MM Sharma,-65.19999999999999,-5.93,11.0,161.1,10.0,0.0,0.0,0.0,0.0,1,11.4,-83.6,Death-overs pacer,MI
+Manav Suthar,GT,0.3,2025,sold,0,BOWL,025c4400,surname,MJ Suthar,-15.1,-15.1,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1,0.6,,Bowler (unproven),MI
+Faf du Plessis,DC,2.0,2025,sold,1,BAT,3355b542,register,F du Plessis,40.0,2.67,15.0,76.2,12.0,158.3,31.0,5.1,0.0,1,31.4,-41.7,Opener / top order,MI
+Ajinkya Rahane,KKR,1.5,2025,sold,0,BAT,29e95537,register,AM Rahane,-42.8,-3.57,12.0,67.4,16.0,0.0,0.0,0.0,0.0,1,4.3,-0.2,Opener / top order,MI
+Swapnil Singh,RCB,0.5,2025,sold,0,AR,983f2f61,exact,Swapnil Singh,25.3,3.61,7.0,-11.3,4.0,0.0,0.0,0.0,0.0,1,-1.1,,Spinner,MI
+Mukesh Choudhary,CSK,0.3,2025,sold,0,BOWL,765a4731,exact,Mukesh Choudhary,-20.3,-20.3,1.0,0.0,2.0,0.0,0.0,0.0,0.0,1,2.6,-20.5,New-ball pacer,MI
+Moeen Ali,KKR,2.0,2025,sold,1,AR,bb351c23,register,MM Ali,-18.900000000000002,-3.78,5.0,36.7,7.0,111.9,38.0,2.9,0.0,1,12.3,13.7,Batting all-rounder,MI
+Spencer Johnson,KKR,2.8,2025,sold,1,BOWL,83c3e8e3,surname,SH Johnson,-13.7,-2.74,5.0,0.0,1.0,159.7,28.0,5.7,0.0,1,10.9,-50.099999999999994,Death-overs pacer,MI
+Ishant Sharma,GT,0.75,2025,sold,0,BOWL,5bb1a1c4,register,I Sharma,1.200000000000001,0.13,9.0,44.9,14.0,0.0,0.0,0.0,0.0,1,5.7,-44.2,New-ball pacer,MI
+Yudhvir Singh,RR,0.35,2025,sold,0,AR,4885bbe6,exact,Yudhvir Singh,-17.3,-8.65,2.0,6.8999999999999995,2.0,0.0,0.0,0.0,0.0,1,-1.7,-17.0,Bowling all-rounder,MI
+Dushmantha Chameera,DC,0.75,2025,sold,1,BOWL,327b58d3,register,PVD Chameera,-27.9,-27.9,1.0,0.0,2.0,29.0,10.0,2.9,0.0,1,8.1,-61.3,New-ball pacer,MI
+Yuzvendra Chahal,PBKS,18.0,2025,sold,0,BOWL,57ee1fde,register,YS Chahal,-9.7,-0.65,15.0,78.5,12.0,0.0,0.0,0.0,0.0,1,9.9,12.6,Spinner,PBKS
+Mohammed Siraj,GT,12.25,2025,sold,0,BOWL,2f49c897,exact,Mohammed Siraj,6.6,0.47,14.0,114.39999999999999,8.0,-27.4,8.0,-3.4,0.0,1,13.4,17.0,New-ball pacer,PBKS
+Jake Fraser-McGurk,DC,9.0,2025,sold,1,BAT,9b6e1b3f,register,J Fraser-McGurk,123.2,13.69,9.0,0.0,1.0,103.6,22.0,4.7,0.0,1,21.3,-22.8,Opener / top order,PBKS
+Glenn Maxwell,PBKS,4.2,2025,sold,1,AR,b681e71e,register,GJ Maxwell,20.6,2.29,9.0,93.1,12.0,195.0,30.0,6.5,0.0,1,31.5,-9.5,Batting all-rounder,PBKS
+Harshal Patel,SRH,8.0,2025,sold,0,AR,f986ca1a,surname,HV Patel,59.89999999999999,4.28,14.0,-48.0,12.0,0.0,0.0,0.0,0.0,1,3.6,-12.700000000000001,Death-overs pacer,PBKS
+Rachin Ravindra,CSK,4.0,2025,sold,1,AR,ba5e1069,register,R Ravindra,24.1,2.41,10.0,0.0,1.0,162.2,12.0,13.5,0.0,1,15.0,-33.0,Opener / top order,PBKS
+Phil Salt,RCB,11.5,2025,sold,1,BAT,3d284ca3,surname,PD Salt,85.0,7.08,12.0,32.9,2.0,276.5,30.0,9.2,0.0,1,39.0,59.4,Opener / top order,PBKS
+Trent Boult,MI,12.5,2025,sold,1,BOWL,a818c1be,register,TA Boult,56.400000000000006,3.76,15.0,42.800000000000004,10.0,36.9,24.0,1.5,0.0,1,18.2,83.4,New-ball pacer,PBKS
+Noor Ahmad,CSK,10.0,2025,sold,1,BOWL,efc04be7,exact,Noor Ahmad,-11.0,-1.1,10.0,54.2,2.0,309.0,22.0,14.0,0.0,1,31.2,123.8,Spinner,PBKS
+Karun Nair,DC,0.5,2025,sold,0,BAT,944533a5,register,KK Nair,0.0,0.0,0.0,0.0,9.0,0.0,0.0,0.0,1.0,0,1.0,27.4,Middle-order batter,PBKS
+Harpreet Brar,PBKS,1.5,2025,sold,0,AR,c05edf8e,exact,Harpreet Brar,-17.8,-1.37,13.0,18.400000000000002,6.0,4.1,3.0,1.4,0.0,1,0.4,43.599999999999994,Bowling all-rounder,PBKS
+Akash Madhwal,RR,1.2,2025,sold,0,BOWL,4bd09374,exact,Akash Madhwal,-43.1,-8.62,5.0,69.6,2.0,0.0,0.0,0.0,0.0,1,2.3,-42.4,Death-overs pacer,PBKS
+Mohit Sharma,DC,2.2,2025,sold,0,BOWL,759ac88f,register,MM Sharma,-65.19999999999999,-5.93,11.0,161.1,10.0,0.0,0.0,0.0,0.0,1,11.4,-83.6,Death-overs pacer,PBKS
+Faf du Plessis,DC,2.0,2025,sold,1,BAT,3355b542,register,F du Plessis,40.0,2.67,15.0,76.2,12.0,158.3,31.0,5.1,0.0,1,31.4,-41.7,Opener / top order,PBKS
+Nitish Rana,RR,4.2,2025,sold,0,AR,fb2d1dda,register,N Rana,-7.0,-3.5,2.0,14.8,9.0,-10.2,1.0,-10.2,0.0,1,-0.4,12.6,Middle-order batter,PBKS
+Tushar Deshpande,RR,6.5,2025,sold,0,BOWL,46a9bea1,surname,TU Deshpande,60.699999999999996,4.67,13.0,-12.299999999999999,4.0,-11.5,2.0,-5.8,0.0,1,5.7,-48.5,New-ball pacer,PBKS
+Moeen Ali,KKR,2.0,2025,sold,1,AR,bb351c23,register,MM Ali,-18.900000000000002,-3.78,5.0,36.7,7.0,111.9,38.0,2.9,0.0,1,12.3,13.7,Batting all-rounder,PBKS
+Ishant Sharma,GT,0.75,2025,sold,0,BOWL,5bb1a1c4,register,I Sharma,1.200000000000001,0.13,9.0,44.9,14.0,0.0,0.0,0.0,0.0,1,5.7,-44.2,New-ball pacer,PBKS
+Yuzvendra Chahal,PBKS,18.0,2025,sold,0,BOWL,57ee1fde,register,YS Chahal,-9.7,-0.65,15.0,78.5,12.0,0.0,0.0,0.0,0.0,1,9.9,12.6,Spinner,RCB
+Mohammed Siraj,GT,12.25,2025,sold,0,BOWL,2f49c897,exact,Mohammed Siraj,6.6,0.47,14.0,114.39999999999999,8.0,-27.4,8.0,-3.4,0.0,1,13.4,17.0,New-ball pacer,RCB
+Jake Fraser-McGurk,DC,9.0,2025,sold,1,BAT,9b6e1b3f,register,J Fraser-McGurk,123.2,13.69,9.0,0.0,1.0,103.6,22.0,4.7,0.0,1,21.3,-22.8,Opener / top order,RCB
+Glenn Maxwell,PBKS,4.2,2025,sold,1,AR,b681e71e,register,GJ Maxwell,20.6,2.29,9.0,93.1,12.0,195.0,30.0,6.5,0.0,1,31.5,-9.5,Batting all-rounder,RCB
+Rachin Ravindra,CSK,4.0,2025,sold,1,AR,ba5e1069,register,R Ravindra,24.1,2.41,10.0,0.0,1.0,162.2,12.0,13.5,0.0,1,15.0,-33.0,Opener / top order,RCB
+Phil Salt,RCB,11.5,2025,sold,1,BAT,3d284ca3,surname,PD Salt,85.0,7.08,12.0,32.9,2.0,276.5,30.0,9.2,0.0,1,39.0,59.4,Opener / top order,RCB
+Noor Ahmad,CSK,10.0,2025,sold,1,BOWL,efc04be7,exact,Noor Ahmad,-11.0,-1.1,10.0,54.2,2.0,309.0,22.0,14.0,0.0,1,31.2,123.8,Spinner,RCB
+Karun Nair,DC,0.5,2025,sold,0,BAT,944533a5,register,KK Nair,0.0,0.0,0.0,0.0,9.0,0.0,0.0,0.0,1.0,0,1.0,27.4,Middle-order batter,RCB
+Harpreet Brar,PBKS,1.5,2025,sold,0,AR,c05edf8e,exact,Harpreet Brar,-17.8,-1.37,13.0,18.400000000000002,6.0,4.1,3.0,1.4,0.0,1,0.4,43.599999999999994,Bowling all-rounder,RCB
+Mahipal Lomror,GT,1.7,2025,sold,0,AR,da934ee8,surname,MK Lomror,3.0999999999999996,0.31,10.0,-10.399999999999999,7.0,0.0,0.0,0.0,0.0,1,-1.5,,Middle-order batter,RCB
+Mohit Sharma,DC,2.2,2025,sold,0,BOWL,759ac88f,register,MM Sharma,-65.19999999999999,-5.93,11.0,161.1,10.0,0.0,0.0,0.0,0.0,1,11.4,-83.6,Death-overs pacer,RCB
+Manav Suthar,GT,0.3,2025,sold,0,BOWL,025c4400,surname,MJ Suthar,-15.1,-15.1,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1,0.6,,Bowler (unproven),RCB
+Faf du Plessis,DC,2.0,2025,sold,1,BAT,3355b542,register,F du Plessis,40.0,2.67,15.0,76.2,12.0,158.3,31.0,5.1,0.0,1,31.4,-41.7,Opener / top order,RCB
+Mukesh Choudhary,CSK,0.3,2025,sold,0,BOWL,765a4731,exact,Mukesh Choudhary,-20.3,-20.3,1.0,0.0,2.0,0.0,0.0,0.0,0.0,1,2.6,-20.5,New-ball pacer,RCB
+Moeen Ali,KKR,2.0,2025,sold,1,AR,bb351c23,register,MM Ali,-18.900000000000002,-3.78,5.0,36.7,7.0,111.9,38.0,2.9,0.0,1,12.3,13.7,Batting all-rounder,RCB
+Spencer Johnson,KKR,2.8,2025,sold,1,BOWL,83c3e8e3,surname,SH Johnson,-13.7,-2.74,5.0,0.0,1.0,159.7,28.0,5.7,0.0,1,10.9,-50.099999999999994,Death-overs pacer,RCB
+Ishant Sharma,GT,0.75,2025,sold,0,BOWL,5bb1a1c4,register,I Sharma,1.200000000000001,0.13,9.0,44.9,14.0,0.0,0.0,0.0,0.0,1,5.7,-44.2,New-ball pacer,RCB
+Glenn Maxwell,PBKS,4.2,2025,sold,1,AR,b681e71e,register,GJ Maxwell,20.6,2.29,9.0,93.1,12.0,195.0,30.0,6.5,0.0,1,31.5,-9.5,Batting all-rounder,RR
+Rachin Ravindra,CSK,4.0,2025,sold,1,AR,ba5e1069,register,R Ravindra,24.1,2.41,10.0,0.0,1.0,162.2,12.0,13.5,0.0,1,15.0,-33.0,Opener / top order,RR
+Phil Salt,RCB,11.5,2025,sold,1,BAT,3d284ca3,surname,PD Salt,85.0,7.08,12.0,32.9,2.0,276.5,30.0,9.2,0.0,1,39.0,59.4,Opener / top order,RR
+Noor Ahmad,CSK,10.0,2025,sold,1,BOWL,efc04be7,exact,Noor Ahmad,-11.0,-1.1,10.0,54.2,2.0,309.0,22.0,14.0,0.0,1,31.2,123.8,Spinner,RR
+Akash Madhwal,RR,1.2,2025,sold,0,BOWL,4bd09374,exact,Akash Madhwal,-43.1,-8.62,5.0,69.6,2.0,0.0,0.0,0.0,0.0,1,2.3,-42.4,Death-overs pacer,RR
+Mohit Sharma,DC,2.2,2025,sold,0,BOWL,759ac88f,register,MM Sharma,-65.19999999999999,-5.93,11.0,161.1,10.0,0.0,0.0,0.0,0.0,1,11.4,-83.6,Death-overs pacer,RR
+Kumar Kartikeya,RR,0.3,2025,sold,0,BOWL,f6d8a7ab,initials,K Kartikeya,0.0,0.0,0.0,-35.8,2.0,0.0,0.0,0.0,1.0,0,-4.5,-12.2,Spinner,RR
+Faf du Plessis,DC,2.0,2025,sold,1,BAT,3355b542,register,F du Plessis,40.0,2.67,15.0,76.2,12.0,158.3,31.0,5.1,0.0,1,31.4,-41.7,Opener / top order,RR
+Ajinkya Rahane,KKR,1.5,2025,sold,0,BAT,29e95537,register,AM Rahane,-42.8,-3.57,12.0,67.4,16.0,0.0,0.0,0.0,0.0,1,4.3,-0.2,Opener / top order,RR
+Mukesh Choudhary,CSK,0.3,2025,sold,0,BOWL,765a4731,exact,Mukesh Choudhary,-20.3,-20.3,1.0,0.0,2.0,0.0,0.0,0.0,0.0,1,2.6,-20.5,New-ball pacer,RR
+Moeen Ali,KKR,2.0,2025,sold,1,AR,bb351c23,register,MM Ali,-18.900000000000002,-3.78,5.0,36.7,7.0,111.9,38.0,2.9,0.0,1,12.3,13.7,Batting all-rounder,RR
+Ishant Sharma,GT,0.75,2025,sold,0,BOWL,5bb1a1c4,register,I Sharma,1.200000000000001,0.13,9.0,44.9,14.0,0.0,0.0,0.0,0.0,1,5.7,-44.2,New-ball pacer,RR
+Dushmantha Chameera,DC,0.75,2025,sold,1,BOWL,327b58d3,register,PVD Chameera,-27.9,-27.9,1.0,0.0,2.0,29.0,10.0,2.9,0.0,1,8.1,-61.3,New-ball pacer,RR
+Kamlesh Nagarkoti,CSK,0.3,2025,sold,0,AR,b4f5c2d9,register,KL Nagarkoti,0.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,1.0,0,-0.0,,Bowling all-rounder,RR
+Glenn Maxwell,PBKS,4.2,2025,sold,1,AR,b681e71e,register,GJ Maxwell,20.6,2.29,9.0,93.1,12.0,195.0,30.0,6.5,0.0,1,31.5,-9.5,Batting all-rounder,SRH
+Rachin Ravindra,CSK,4.0,2025,sold,1,AR,ba5e1069,register,R Ravindra,24.1,2.41,10.0,0.0,1.0,162.2,12.0,13.5,0.0,1,15.0,-33.0,Opener / top order,SRH
+Phil Salt,RCB,11.5,2025,sold,1,BAT,3d284ca3,surname,PD Salt,85.0,7.08,12.0,32.9,2.0,276.5,30.0,9.2,0.0,1,39.0,59.4,Opener / top order,SRH
+Noor Ahmad,CSK,10.0,2025,sold,1,BOWL,efc04be7,exact,Noor Ahmad,-11.0,-1.1,10.0,54.2,2.0,309.0,22.0,14.0,0.0,1,31.2,123.8,Spinner,SRH
+Karun Nair,DC,0.5,2025,sold,0,BAT,944533a5,register,KK Nair,0.0,0.0,0.0,0.0,9.0,0.0,0.0,0.0,1.0,0,1.0,27.4,Middle-order batter,SRH
+Vaibhav Arora,KKR,1.8,2025,sold,0,BOWL,7c3b3b78,surname,VG Arora,33.099999999999994,3.31,10.0,0.39999999999999997,3.0,0.0,0.0,0.0,0.0,1,2.5,13.399999999999999,New-ball pacer,SRH
+Akash Madhwal,RR,1.2,2025,sold,0,BOWL,4bd09374,exact,Akash Madhwal,-43.1,-8.62,5.0,69.6,2.0,0.0,0.0,0.0,0.0,1,2.3,-42.4,Death-overs pacer,SRH
+Mohit Sharma,DC,2.2,2025,sold,0,BOWL,759ac88f,register,MM Sharma,-65.19999999999999,-5.93,11.0,161.1,10.0,0.0,0.0,0.0,0.0,1,11.4,-83.6,Death-overs pacer,SRH
+Manav Suthar,GT,0.3,2025,sold,0,BOWL,025c4400,surname,MJ Suthar,-15.1,-15.1,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1,0.6,,Bowler (unproven),SRH
+Faf du Plessis,DC,2.0,2025,sold,1,BAT,3355b542,register,F du Plessis,40.0,2.67,15.0,76.2,12.0,158.3,31.0,5.1,0.0,1,31.4,-41.7,Opener / top order,SRH
+Ajinkya Rahane,KKR,1.5,2025,sold,0,BAT,29e95537,register,AM Rahane,-42.8,-3.57,12.0,67.4,16.0,0.0,0.0,0.0,0.0,1,4.3,-0.2,Opener / top order,SRH
+Nitish Rana,RR,4.2,2025,sold,0,AR,fb2d1dda,register,N Rana,-7.0,-3.5,2.0,14.8,9.0,-10.2,1.0,-10.2,0.0,1,-0.4,12.6,Middle-order batter,SRH
+Swapnil Singh,RCB,0.5,2025,sold,0,AR,983f2f61,exact,Swapnil Singh,25.3,3.61,7.0,-11.3,4.0,0.0,0.0,0.0,0.0,1,-1.1,,Spinner,SRH
+Mukesh Choudhary,CSK,0.3,2025,sold,0,BOWL,765a4731,exact,Mukesh Choudhary,-20.3,-20.3,1.0,0.0,2.0,0.0,0.0,0.0,0.0,1,2.6,-20.5,New-ball pacer,SRH
+Ishant Sharma,GT,0.75,2025,sold,0,BOWL,5bb1a1c4,register,I Sharma,1.200000000000001,0.13,9.0,44.9,14.0,0.0,0.0,0.0,0.0,1,5.7,-44.2,New-ball pacer,SRH

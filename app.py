@@ -9,7 +9,7 @@ from scipy.optimize import Bounds, LinearConstraint, milp
 from sklearn.linear_model import LinearRegression, LogisticRegression
 
 BASE = Path(__file__).parent
-CLEAN = BASE / 'data' / 'clean'
+CLEAN = BASE / 'app_data' if (BASE / 'app_data').exists() else BASE / 'data' / 'clean'   # small copy for hosting
 RAW = BASE / 'data' / 'raw'
 CHARTS = BASE / 'notebooks' / 'charts'
 
@@ -69,7 +69,7 @@ header[data-testid="stHeader"] a, header[data-testid="stHeader"] span, header[da
 .tug .b {{ background: #8C9A9B; flex: 1; }}
 @media (prefers-reduced-motion: reduce) {{ .tug .a {{ transition: none; }} }}
 .note {{ border-left: 3px solid {BALL}; padding: 8px 14px; background: #FBEDEC; color: {INK}; margin: 8px 0 16px; }}
-.lede {{ font-size: 1.2rem; max-width: 66ch; color: {INK}; line-height: 1.5; }}
+.lede {{ font-size: 1.2rem; max-width: none; color: {INK}; line-height: 1.5; }}
 .ball {{ font-size: 1.05rem; color: {INK}; margin: 2px 0 10px; }}
 .ball.w {{ color: {BALL}; font-weight: 600; }}
 </style>""", unsafe_allow_html=True)
@@ -218,7 +218,8 @@ def load_auction():
         guide = pd.read_csv(CLEAN / 'guide_list_2025.csv', dtype={'identifier': str})
     else:
         guide = pool[pool['status'] == 'sold'][['player', 'identifier', 'play_role', 'overseas', 'has_history', 'pred_impact']].copy()
-        raw = pd.read_csv(RAW / 'auctions' / 'auction_2025.csv').drop_duplicates()
+        raw_file = CLEAN / 'auction_2025.csv' if (CLEAN / 'auction_2025.csv').exists() else RAW / 'auctions' / 'auction_2025.csv'
+        raw = pd.read_csv(raw_file).drop_duplicates()
         raw['player'] = raw['Players'].str.strip()
         raw['base_cr'] = pd.to_numeric(raw['Base'].astype(str).str.replace(r'[^0-9.]', '', regex=True), errors='coerce')
         guide = guide.merge(raw[['player', 'base_cr']].drop_duplicates('player'), on='player', how='left')
@@ -240,8 +241,22 @@ def build_squad(pool, team, newcomer_value):
         lb.append(max(0, lo - have))
         ub.append(max(0, hi - have))
     res = milp(c=-score, constraints=LinearConstraint(np.vstack(rows), lb=lb, ub=ub),
-               integrality=np.ones(n), bounds=Bounds(0, 1))
-    return kept, (avail[res.x.round() == 1] if res.success else None), avail
+               integrality=np.ones(n), bounds=Bounds(0, 1), options={'time_limit': 20})
+    return kept, (avail[res.x.round() == 1] if res.x is not None else None), avail
+
+
+@st.cache_data(show_spinner=False)
+def squad_for(team):
+    """The model's squad for one team: read from the notebook's saved file, or worked out here if it's missing."""
+    pool, _, newcomer_value, _ = load_auction()
+    saved = CLEAN / 'squads_2025.csv'
+    if not saved.exists():
+        return build_squad(pool, team, newcomer_value)
+    squads = pd.read_csv(saved, dtype={'identifier': str})
+    kept = pool[(pool['status'] == 'retained') & (pool['team'] == team)]
+    avail = pool[pool['status'] == 'sold'].reset_index(drop=True)
+    bought = squads[squads['squad_team'] == team].drop(columns='squad_team')
+    return kept, (bought if len(bought) else None), avail
 
 
 m, b, first, chase, first_p, card = load_match()
@@ -475,11 +490,11 @@ def builder_page():
     note('<b>For fun, not for real bidding.</b> In the 2025 replay this builder did no better than random valid '
          'squads (average −79 vs −78), and the final 2026 test failed. It shows how the optimiser works, not a '
          'winning strategy. It assumes every player costs what they really sold for in 2025.')
-    pool, _, newcomer_value, _ = load_auction()
     team = st.segmented_control('Team', sorted(PURSE_2025), default='RCB')
-    if not team or not st.button('Build squad', type='primary'):
+    if not team:
         return
-    kept, bought, avail = build_squad(pool, team, newcomer_value)
+    with st.spinner(f'Building the best squad for {team}...'):
+        kept, bought, avail = squad_for(team)
     if bought is None:
         st.error('No squad fits all the rules with this budget. Try another team.')
         return
