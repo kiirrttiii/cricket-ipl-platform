@@ -1,5 +1,5 @@
 # Cricket intelligence: where does machine learning help in the IPL, and where doesn't it?
-
+**Live app:** https://kirti-ipl.streamlit.app/ (may take 30–60 seconds to wake up)
 An IPL analytics project built on ball-by-ball data from every IPL match (2008–2026), five auctions (2022–2026) and nine other T20 competitions. It asks two questions and tests both honestly, with time-based splits, simple baselines and one sealed final test on the 2026 season.
 
 1. **At the auction:** can public match statistics pick better players than IPL teams do?
