@@ -27,8 +27,8 @@ ROLE_LIMITS = {'Opener / top order': (3, 5), 'Middle-order batter': (3, 5), 'Bat
 FALLBACK = {'BAT': 'Batter (unproven)', 'WK': 'Batter (unproven)',
             'BOWL': 'Bowler (unproven)', 'AR': 'All-rounder (unproven)'}
 
-# Palette: an outfield in daylight
-PITCH, TURF, BALL, INK, CHALK, LINE = '#1E4D3A', '#5E8C6A', '#B3261E', '#1C1F1D', '#F6F7F4', '#D5DDD5'
+# Palette: teal with ball-red for wickets and warnings
+PITCH, TURF, BALL, INK, CHALK, LINE = '#0F5E63', '#4F8A8E', '#B3261E', '#1C1F1D', '#F5F8F8', '#D3DEDF'
 
 st.set_page_config(page_title='Outfield: IPL analytics', page_icon='🏏', layout='wide')
 st.markdown(f"""
@@ -64,7 +64,7 @@ header[data-testid="stHeader"] a, header[data-testid="stHeader"] span, header[da
 .tug-labels .pa {{ color: {PITCH}; }}
 .tug {{ display: flex; height: 18px; border-radius: 9px; overflow: hidden; background: {LINE}; margin: 4px 0 4px; }}
 .tug .a {{ background: {PITCH}; transition: width 0.4s ease; }}
-.tug .b {{ background: #8B958D; flex: 1; }}
+.tug .b {{ background: #8C9A9B; flex: 1; }}
 @media (prefers-reduced-motion: reduce) {{ .tug .a {{ transition: none; }} }}
 .note {{ border-left: 3px solid {BALL}; padding: 8px 14px; background: #FBEDEC; color: {INK}; margin: 8px 0 16px; }}
 .lede {{ font-size: 1.2rem; max-width: 66ch; color: {INK}; line-height: 1.5; }}
@@ -327,7 +327,7 @@ def replay():
 
     wk = d[d['is_wicket'] == 1]
     fig = go.Figure()
-    fig.add_hline(y=50, line_dash='dot', line_color='#9AA59C')
+    fig.add_hline(y=50, line_dash='dot', line_color='#9AABAC')
     fig.add_vline(x=120, line_color=INK, line_width=1)
     fig.add_vline(x=row['x'], line_color=BALL, line_width=1.5, line_dash='dash')
     fig.add_trace(go.Scatter(x=d['x'], y=d['chaser_pct'], mode='lines', line=dict(color=PITCH, width=2.5),
