@@ -108,11 +108,11 @@ Then run the notebooks in order:
 **The app** (after running both notebooks once, so `data/clean/` exists):
 
 ```bash
-python -m pip install streamlit
+python -m pip install streamlit plotly
 python -m streamlit run app.py
 ```
 
-Three pages: a live win-probability calculator (first innings or chase), a ball-by-ball replay of any 2026 match with who swung it, and the project findings.
+Pages: a live win-chance calculator (first innings or chase); a ball-by-ball replay of any 2026 match with who swung it and whether the player-of-the-match award agreed; a pre-auction guide and a squad builder for the 2025 mega auction (clearly labelled as for fun, given the auction findings); and the project findings.
 
 Downloaded and generated data goes to `data/` (not in the repository); charts are saved to `notebooks/charts/`.
 
@@ -120,6 +120,7 @@ Downloaded and generated data goes to `data/` (not in the repository); charts ar
 cricket-ipl-platform/
 ├── README.md
 ├── app.py                 # Streamlit app
+├── .streamlit/config.toml # app colours
 ├── requirements.txt
 ├── .gitignore
 ├── data/                  # created by notebook 01, not in the repository
