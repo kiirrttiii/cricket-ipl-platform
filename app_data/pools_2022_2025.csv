@@ -1,0 +1,742 @@
+player,team,price_cr,auction_year,status,overseas,role,identifier,match_method,cricsheet_name,impact_prev1,ipm_prev1,matches_prev1,impact_prev2,career_seasons,other_impact,other_matches,other_ipm,missed_last,has_history,pred_impact,actual_impact
+Robin Uthappa,CSK,2.0,2022,sold,0,Batsman,1c17e270,surname,RV Uthappa,13.1,3.28,4.0,-8.6,14.0,23.3,4.0,5.8,0.0,1,1.1,13.1
+Dwayne Bravo,CSK,4.4,2022,sold,1,All-Rounder,87e562a9,register,DJ Bravo,54.3,4.94,11.0,-6.300000000000001,13.0,-14.9,24.0,-0.6,0.0,1,4.3,41.6
+Ambati Rayudu,CSK,6.75,2022,sold,0,Wicket Keeper,70d205c9,surname,AT Rayudu,35.5,2.73,13.0,-0.9,12.0,21.3,5.0,4.3,0.0,1,10.1,-16.7
+Deepak Chahar,CSK,14.0,2022,sold,0,Bowler,23eeb873,surname,DL Chahar,-18.6,-1.24,15.0,-3.0999999999999996,6.0,-57.7,7.0,-8.2,0.0,1,-5.6,
+C.Hari Nishaanth,CSK,0.2,2022,sold,0,Batsman,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+N. Jagadeesan,CSK,0.2,2022,sold,0,Wicket Keeper,bd54eef5,initials,N Jagadeesan,0.0,0.0,0.0,-2.7,1.0,68.5,8.0,8.6,1.0,0,3.2,-11.9
+K.M. Asif,CSK,0.2,2022,sold,0,Bowler,798cc28e,initials,KM Asif,2.4,2.4,1.0,0.0,2.0,-31.4,4.0,-7.9,0.0,1,1.5,
+Tushar Deshpande,CSK,0.2,2022,sold,0,Bowler,46a9bea1,surname,TU Deshpande,0.0,0.0,0.0,-67.10000000000001,1.0,-14.6,1.0,-14.6,1.0,0,-3.7,-16.1
+Shivam Dube,CSK,4.0,2022,sold,0,All-Rounder,a4e37e47,register,S Dube,-33.4,-3.71,9.0,-5.699999999999999,3.0,10.7,4.0,2.7,0.0,1,-2.3,10.8
+Chris Jordan,CSK,3.6,2022,sold,1,All-Rounder,ffe699c0,register,CJ Jordan,3.1,0.78,4.0,-58.1,5.0,-99.2,24.0,-4.1,0.0,1,-12.0,-46.0
+Maheesh Theekshana,CSK,0.7,2022,sold,1,Bowler,f24c6701,initials,M Theekshana,0.0,0.0,0.0,0.0,0.0,13.7,8.0,1.7,1.0,0,0.3,44.6
+Rajvardhan Hangargekar,CSK,1.5,2022,sold,0,All-Rounder,c3c92b42,register,RS Hangargekar,0.0,0.0,0.0,0.0,0.0,-34.6,2.0,-17.3,1.0,0,-1.7,
+Simarjeet Singh,CSK,0.2,2022,sold,0,Bowler,30df8c66,exact,Simarjeet Singh,0.0,0.0,0.0,0.0,0.0,0.1,5.0,0.0,1.0,0,0.4,-7.3
+Devon Conway,CSK,1.0,2022,sold,1,Batsman,df5a6881,register,DP Conway,0.0,0.0,0.0,0.0,0.0,95.2,21.0,4.5,1.0,0,0.7,30.3
+Dwaine Pretorius,CSK,0.5,2022,sold,1,All-Rounder,11614d87,register,D Pretorius,0.0,0.0,0.0,0.0,0.0,59.5,8.0,7.4,1.0,0,3.3,-34.7
+Mitchell Santner,CSK,1.9,2022,sold,1,All-Rounder,e4a0deae,register,MJ Santner,0.0,0.0,0.0,5.0,2.0,-4.0,10.0,-0.4,1.0,0,-2.5,-1.1999999999999993
+Adam Milne,CSK,1.9,2022,sold,1,Bowler,350bb1b1,register,AF Milne,-37.0,-9.25,4.0,0.0,3.0,-48.1,19.0,-2.5,0.0,1,-10.2,-5.6
+Subhranshu Senapati,CSK,0.2,2022,sold,0,Batsman,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+Mukesh Choudhary,CSK,0.2,2022,sold,0,Bowler,765a4731,exact,Mukesh Choudhary,0.0,0.0,0.0,0.0,0.0,-12.6,4.0,-3.1,1.0,0,-0.2,-23.2
+Prashant Solanki,CSK,1.2,2022,sold,0,Bowler,c695b423,surname,PH Solanki,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,15.0
+K.Bhagath Varma,CSK,0.2,2022,sold,0,All-Rounder,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+David Warner,DC,6.25,2022,sold,1,Batsman,dcce6f09,register,DA Warner,-26.5,-3.31,8.0,39.3,12.0,16.0,3.0,5.3,0.0,1,-3.2,65.8
+Mitchell Marsh,DC,6.5,2022,sold,1,All-Rounder,3d8feaf8,register,MR Marsh,0.0,0.0,0.0,-4.0,5.0,111.2,31.0,3.6,1.0,0,-5.1,10.7
+Mustafizur Rahman,DC,2.0,2022,sold,1,Bowler,0a8fce53,exact,Mustafizur Rahman,-49.3,-3.52,14.0,0.0,4.0,67.6,17.0,4.0,0.0,1,-7.5,8.100000000000001
+Shardul Thakur,DC,10.75,2022,sold,0,Bowler,1abb78f8,register,SN Thakur,-26.400000000000002,-1.65,16.0,-10.100000000000001,6.0,-54.0,8.0,-6.7,0.0,1,-7.8,-70.0
+Kuldeep Yadav,DC,2.0,2022,sold,0,Bowler,8d2c70ad,exact,Kuldeep Yadav,0.0,0.0,0.0,-34.1,5.0,-12.6,2.0,-6.3,1.0,0,-4.2,27.799999999999997
+Ashwin Hebbar,DC,0.2,2022,sold,0,Batsman,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+Sarfaraz Khan,DC,0.2,2022,sold,0,All-Rounder,f088b960,surname,SN Khan,-5.1,-2.55,2.0,-9.3,6.0,-2.0,4.0,-0.5,0.0,1,1.2,1.7
+Kamlesh Nagarkoti,DC,1.1,2022,sold,0,All-Rounder,b4f5c2d9,register,KL Nagarkoti,-18.2,-18.2,1.0,-61.5,2.0,0.0,0.0,0.0,0.0,1,5.9,-18.4
+K.S. Bharat,DC,2.0,2022,sold,0,Wicket Keeper,44a89551,initials,KS Bharat,-2.9,-0.48,6.0,0.0,1.0,31.1,5.0,6.2,0.0,1,6.9,-0.5
+Mandeep Singh,DC,1.1,2022,sold,0,Batsman,c3a96caf,exact,Mandeep Singh,-2.1,-2.1,1.0,-9.5,11.0,25.8,6.0,4.3,0.0,1,-0.1,-9.9
+Syed Khaleel Ahmed,DC,5.25,2022,sold,0,Bowler,a2f46292,manual,KK Ahmed,-34.199999999999996,-4.89,7.0,-24.0,4.0,-80.8,5.0,-16.2,0.0,1,-10.6,55.1
+Lungisani Ngidi,DC,0.5,2022,sold,1,Bowler,f834dcfc,initials,L Ngidi,-15.7,-5.23,3.0,12.1,3.0,-74.8,10.0,-7.5,0.0,1,-4.4,
+Chetan Sakariya,DC,4.2,2022,sold,0,Bowler,2cdce1be,register,C Sakariya,-39.6,-2.83,14.0,0.0,1.0,95.1,7.0,13.6,0.0,1,2.4,5.7
+Yash Dhull,DC,0.5,2022,sold,0,All-Rounder,dd7e9b3b,surname,YV Dhull,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+Vicky Ostwal,DC,0.2,2022,sold,0,All-Rounder,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+Ripal Patel,DC,0.2,2022,sold,0,All-Rounder,60500956,register,RV Patel,-17.2,-8.6,2.0,0.0,1.0,28.5,5.0,5.7,0.0,1,5.7,2.2
+Lalit Yadav,DC,0.65,2022,sold,0,All-Rounder,ad427b5c,exact,Lalit Yadav,-19.7,-3.94,5.0,0.0,1.0,74.0,5.0,14.8,0.0,1,6.6,-44.0
+Rovman Powell,DC,2.8,2022,sold,1,Batsman,650d5e49,initials,R Powell,0.0,0.0,0.0,0.0,0.0,-44.9,20.0,-2.2,1.0,0,-7.5,2.5
+Tim Seifert,DC,0.5,2022,sold,1,Wicket Keeper,4663bd23,surname,TL Seifert,-3.9,-3.9,1.0,0.0,1.0,-3.3,20.0,-0.2,0.0,1,-0.2,0.9
+Pravin Dubey,DC,0.5,2022,sold,0,All-Rounder,ed5a5510,register,P Dubey,0.0,0.0,0.0,-42.2,1.0,-18.6,3.0,-6.2,1.0,0,-2.9,
+Mohammad Shami,GT,6.25,2022,sold,0,Bowler,8cf9814c,surname,Mohammed Shami,56.699999999999996,4.05,14.0,32.6,8.0,-64.8,3.0,-21.6,0.0,1,13.5,40.8
+David Miller,GT,3.0,2022,sold,1,Batsman,d67d5f00,register,DA Miller,-21.9,-2.74,8.0,0.0,9.0,76.6,17.0,4.5,0.0,1,-3.5,3.9
+Jason Roy,GT,2.0,2022,sold,1,Batsman,d1c36f5c,register,JJ Roy,2.8,0.56,5.0,0.0,3.0,132.2,32.0,4.1,0.0,1,3.0,
+Wriddhiman Saha,GT,1.9,2022,sold,0,Wicket Keeper,fe11caa6,register,WP Saha,-42.9,-4.77,9.0,20.7,14.0,0.0,0.0,0.0,0.0,1,-9.3,-8.5
+Matthew Wade,GT,2.4,2022,sold,1,Wicket Keeper,afa7e784,register,MS Wade,0.0,0.0,0.0,0.0,1.0,98.9,23.0,4.3,1.0,0,-0.4,-13.7
+Lockie Ferguson,GT,10.0,2022,sold,1,Bowler,2f9d0389,register,LH Ferguson,61.0,7.62,8.0,17.599999999999998,4.0,110.8,15.0,7.4,0.0,1,21.8,-47.1
+Abhinav Sadarangani,GT,2.6,2022,sold,0,Batsman,0890552f,manual,A Manohar,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,1.6
+Rahul Tewatia,GT,9.0,2022,sold,0,All-Rounder,39a2dfa8,initials,R Tewatia,-116.0,-8.92,13.0,17.2,7.0,-0.8,6.0,-0.1,0.0,1,-25.5,-49.3
+Noor Ahmad,GT,0.3,2022,sold,1,Bowler,efc04be7,exact,Noor Ahmad,0.0,0.0,0.0,0.0,0.0,-48.8,10.0,-4.9,1.0,0,-4.4,
+R. Sai Kishore,GT,3.0,2022,sold,0,Bowler,c7a995d3,surname,R Sai Kishore,0.0,0.0,0.0,0.0,0.0,71.3,8.0,8.9,1.0,0,4.1,25.5
+Dominic Drakes,GT,1.1,2022,sold,1,All-Rounder,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+Vijay Shankar,GT,1.4,2022,sold,0,All-Rounder,0994d0ae,register,V Shankar,-31.200000000000003,-6.24,5.0,-2.900000000000002,6.0,-2.2,1.0,-2.2,0.0,1,-2.9,-30.3
+Jayant Yadav,GT,1.7,2022,sold,0,All-Rounder,81049310,register,J Yadav,-25.4,-5.08,5.0,5.2,6.0,34.8,6.0,5.8,0.0,1,-0.4,
+Darshan Nalkande,GT,0.2,2022,sold,0,All-Rounder,cd8d2859,surname,DG Nalkande,0.0,0.0,0.0,0.0,0.0,30.3,4.0,7.6,1.0,0,3.0,-11.3
+Yash Dayal,GT,3.2,2022,sold,0,Bowler,7210d461,exact,Yash Dayal,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,-13.7
+B. Sai Sudharsan,GT,0.2,2022,sold,0,All-Rounder,d5130a30,surname,B Sai Sudharsan,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,-5.5
+Gurkeerat Singh,GT,0.5,2022,sold,0,All-Rounder,6eb146d2,exact,Gurkeerat Singh,0.0,0.0,0.0,-42.9,6.0,24.3,5.0,4.9,1.0,0,-3.4,
+Alzarri Joseph,GT,2.4,2022,sold,1,Bowler,b0946605,register,AS Joseph,0.0,0.0,0.0,0.0,1.0,-29.9,10.0,-3.0,1.0,0,-3.8,-36.6
+Varun Aaron,GT,0.5,2022,sold,0,Bowler,0a3d54b9,register,VR Aaron,0.0,0.0,0.0,-65.7,8.0,-13.3,1.0,-13.3,1.0,0,-7.7,-5.0
+Pradeep Sangwan,GT,0.2,2022,sold,0,All-Rounder,9fc0ef64,register,PJ Sangwan,0.0,0.0,0.0,0.0,8.0,7.2,4.0,1.8,1.0,0,-3.5,6.499999999999999
+Pat Cummins,KKR,7.25,2022,sold,1,All-Rounder,ded9240e,register,PJ Cummins,2.200000000000001,0.31,7.0,-24.5,5.0,8.7,3.0,2.9,0.0,1,3.8,-6.0
+Shreyas Iyer,KKR,12.25,2022,sold,0,Batsman,85ec8e33,register,SS Iyer,-43.4,-5.42,8.0,-16.7,7.0,25.5,6.0,4.2,0.0,1,-7.1,21.6
+Mohammad Nabi,KKR,1.0,2022,sold,1,All-Rounder,62af8546,exact,Mohammad Nabi,-16.5,-5.5,3.0,-3.0999999999999996,5.0,35.5,21.0,1.7,0.0,1,-3.2,
+Nitish Rana,KKR,8.0,2022,sold,0,All-Rounder,fb2d1dda,register,N Rana,-11.6,-0.72,16.0,18.5,6.0,52.7,7.0,7.5,0.0,1,4.7,21.7
+Sam Billings,KKR,2.0,2022,sold,1,Wicket Keeper,c16d4035,register,SW Billings,0.0,0.0,0.0,0.0,4.0,-3.4,17.0,-0.2,1.0,0,-6.3,-15.3
+Umesh Yadav,KKR,2.0,2022,sold,0,Bowler,cc1e8c68,register,UT Yadav,0.0,0.0,0.0,-47.6,11.0,0.0,0.0,0.0,1.0,0,-6.6,66.5
+Shivam Mavi,KKR,7.25,2022,sold,0,All-Rounder,c38d3503,exact,Shivam Mavi,39.800000000000004,4.42,9.0,8.299999999999999,3.0,-56.1,3.0,-18.7,0.0,1,10.4,-62.5
+Sheldon Jackson,KKR,0.6,2022,sold,0,Wicket Keeper,acc1aeda,register,SP Jackson,0.0,0.0,0.0,0.0,1.0,53.8,5.0,10.8,1.0,0,3.7,-16.2
+Ajinkya Rahane,KKR,1.0,2022,sold,0,Batsman,29e95537,register,AM Rahane,-1.8,-1.8,1.0,-21.1,13.0,0.0,0.0,0.0,0.0,1,-1.6,-24.6
+Rinku Singh,KKR,0.55,2022,sold,0,Batsman,0a509d6b,register,RK Singh,0.0,0.0,0.0,-2.6,3.0,-10.6,2.0,-5.3,1.0,0,-1.4,3.7
+Anukul Roy,KKR,0.2,2022,sold,0,All-Rounder,e4cdf230,register,AS Roy,0.0,0.0,0.0,0.0,1.0,-28.8,4.0,-7.2,1.0,0,-2.0,-10.5
+Alex Hales,KKR,1.5,2022,sold,1,Batsman,92aeac25,register,AD Hales,0.0,0.0,0.0,0.0,1.0,281.2,36.0,7.8,1.0,0,5.8,
+Rasikh Dar,KKR,0.2,2022,sold,0,Bowler,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+Tim Southee,KKR,1.5,2022,sold,1,Bowler,13c35c9e,register,TG Southee,-7.8,-2.6,3.0,0.0,8.0,36.1,14.0,2.6,0.0,1,-1.3,41.0
+Baba Indrajith,KKR,0.2,2022,sold,0,Wicket Keeper,ff1e68fa,initials,B Indrajith,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,-15.6
+Chamika Karunaratne,KKR,0.5,2022,sold,1,All-Rounder,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+Abhijeet Tomar,KKR,0.4,2022,sold,0,Batsman,aa5d8c9e,register,A Tomar,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,-5.7
+Aman Khan,KKR,0.2,2022,sold,0,All-Rounder,378daa89,register,Aman Hakim Khan,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,-7.6000000000000005
+Ramesh Kumar,KKR,0.2,2022,sold,0,Batsman,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+Pratham Singh,KKR,0.2,2022,sold,0,Batsman,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+Ashok Sharma,KKR,0.55,2022,sold,0,Bowler,50c09020,exact,Ashok Sharma,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+Quinton De Kock,LSG,6.75,2022,sold,1,Wicket Keeper,372455c4,register,Q de Kock,-15.4,-1.4,11.0,62.8,8.0,102.1,15.0,6.8,0.0,1,3.9,74.0
+Manish Pandey,LSG,4.6,2022,sold,0,Batsman,93b4fc78,register,MK Pandey,-2.8,-0.35,8.0,-3.8,14.0,-6.8,1.0,-6.8,0.0,1,-2.5,-12.2
+Jason Holder,LSG,8.75,2022,sold,1,All-Rounder,0f721006,register,JO Holder,57.6,7.2,8.0,54.0,5.0,-64.6,21.0,-3.1,0.0,1,9.3,-30.200000000000003
+Deepak Hooda,LSG,5.75,2022,sold,0,All-Rounder,73ad96ed,surname,DJ Hooda,-35.199999999999996,-3.2,11.0,-7.699999999999999,7.0,0.0,0.0,0.0,0.0,1,-4.6,11.000000000000002
+Krunal Pandya,LSG,8.25,2022,sold,0,All-Rounder,5b8c830e,surname,KH Pandya,-66.6,-5.55,12.0,-60.2,6.0,34.3,4.0,8.6,0.0,1,-12.8,22.4
+Mark Wood,LSG,7.5,2022,sold,1,Bowler,8d92a2c3,register,MA Wood,0.0,0.0,0.0,0.0,1.0,-3.6,6.0,-0.6,1.0,0,-0.8,
+Avesh Khan,LSG,10.0,2022,sold,0,Bowler,eef2536f,exact,Avesh Khan,95.39999999999999,5.96,16.0,-20.0,5.0,77.2,5.0,15.4,0.0,1,33.4,27.599999999999998
+Ankit Singh Rajpoot,LSG,0.5,2022,sold,0,Bowler,db31895a,initials,AS Rajpoot,0.0,0.0,0.0,-92.8,6.0,2.7,2.0,1.4,1.0,0,-6.1,
+K. Gowtham,LSG,0.9,2022,sold,0,All-Rounder,90de905a,initials,K Gowtham,0.0,0.0,0.0,-26.8,3.0,19.6,4.0,4.9,1.0,0,-0.8,14.3
+Dushmanta Chameera,LSG,2.0,2022,sold,1,Bowler,327b58d3,manual,PVD Chameera,0.0,0.0,0.0,0.0,0.0,13.5,18.0,0.8,1.0,0,-3.2,-59.1
+Shahbaz Nadeem,LSG,0.5,2022,sold,0,Bowler,9d80c5e1,register,S Nadeem,-7.3,-7.3,1.0,-14.4,11.0,-10.7,4.0,-2.7,0.0,1,-1.4,
+Manan Vohra,LSG,0.2,2022,sold,0,Batsman,c03e2850,register,M Vohra,-5.6,-1.4,4.0,0.0,7.0,48.3,3.0,16.1,0.0,1,5.0,5.6
+Evin Lewis,LSG,2.0,2022,sold,1,Batsman,0ebfb1ad,initials,E Lewis,37.6,7.52,5.0,0.0,3.0,274.3,27.0,10.2,0.0,1,20.0,-3.7
+Mohsin Khan,LSG,0.2,2022,sold,0,Bowler,c33d8116,exact,Mohsin Khan,0.0,0.0,0.0,0.0,0.0,13.3,1.0,13.3,1.0,0,3.5,119.7
+Mayank Yadav,LSG,0.2,2022,sold,0,Bowler,b1ad996b,surname,MP Yadav,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+Ayush Badoni,LSG,0.2,2022,sold,0,All-Rounder,872b03f7,register,A Badoni,0.0,0.0,0.0,0.0,0.0,-3.9,1.0,-3.9,1.0,0,1.3,-8.400000000000002
+Kyle Mayers,LSG,0.5,2022,sold,1,All-Rounder,73c18486,register,KR Mayers,0.0,0.0,0.0,0.0,0.0,-2.5,12.0,-0.2,1.0,0,-2.1,
+Karan Sharma,LSG,0.2,2022,sold,0,All-Rounder,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+Ishan Kishan,MI,15.25,2022,sold,0,Wicket Keeper,752f7486,exact,Ishan Kishan,16.9,1.69,10.0,63.9,6.0,36.2,8.0,4.5,0.0,1,11.2,-20.3
+Dewald Brevis,MI,3.0,2022,sold,1,Batsman,844e79d1,register,D Brevis,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,24.299999999999997
+Anmolpreet Singh,MI,0.2,2022,sold,0,Batsman,1399b39c,exact,Anmolpreet Singh,-1.1,-1.1,1.0,0.0,1.0,-4.9,4.0,-1.2,0.0,1,4.7,-3.4
+Basil Thampi,MI,0.3,2022,sold,0,Bowler,871e9faf,exact,Basil Thampi,0.0,0.0,0.0,-13.8,4.0,-39.0,3.0,-13.0,1.0,0,-5.1,-15.7
+Murugan Ashwin,MI,1.6,2022,sold,0,Bowler,e2db2409,initials,M Ashwin,-52.3,-17.43,3.0,35.0,5.0,34.1,8.0,4.3,0.0,1,-1.7,6.6
+Jaydev Unadkat,MI,1.3,2022,sold,0,Bowler,1e66c162,register,JD Unadkat,-9.6,-1.6,6.0,-72.89999999999999,12.0,-26.9,5.0,-5.4,0.0,1,-8.5,-20.6
+Mayank Markande,MI,0.65,2022,sold,0,Bowler,a9fd84fb,register,M Markande,-11.5,-11.5,1.0,0.0,3.0,21.2,7.0,3.0,0.0,1,6.0,-9.6
+N. Tilak Varma,MI,1.7,2022,sold,0,All-Rounder,b0482a1d,fuzzy,Tilak Varma,0.0,0.0,0.0,0.0,0.0,-3.7,4.0,-0.9,1.0,0,0.5,-13.1
+Sanjay Yadav,MI,0.5,2022,sold,0,All-Rounder,271f83cd,surname,SA Yadav,42.5,3.04,14.0,62.1,9.0,54.2,8.0,6.8,0.0,1,17.8,22.6
+Jofra Archer,MI,8.0,2022,sold,1,All-Rounder,5574750c,register,JC Archer,0.0,0.0,0.0,157.6,3.0,-26.8,9.0,-3.0,1.0,0,2.6,
+Daniel Sams,MI,2.6,2022,sold,1,All-Rounder,caf69bf7,register,DR Sams,0.5,0.25,2.0,-51.300000000000004,2.0,11.9,14.0,0.8,0.0,1,-0.6,-27.799999999999997
+Tymal Mills,MI,1.5,2022,sold,1,Bowler,245c97cb,register,TS Mills,0.0,0.0,0.0,0.0,1.0,95.1,12.0,7.9,1.0,0,3.4,-42.6
+Tim David,MI,8.25,2022,sold,1,All-Rounder,f1f99156,register,TH David,-3.4,-3.4,1.0,0.0,1.0,75.4,34.0,2.2,0.0,1,-0.4,54.2
+Ramandeep Singh,MI,0.2,2022,sold,0,All-Rounder,be24ead0,exact,Ramandeep Singh,0.0,0.0,0.0,0.0,0.0,3.2,5.0,0.6,1.0,0,0.6,29.3
+Aryan Juyal,MI,0.2,2022,sold,0,Wicket Keeper,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+Fabian Allen,MI,0.75,2022,sold,1,All-Rounder,b52ffbbd,register,FA Allen,-35.2,-11.73,3.0,0.0,1.0,-65.5,29.0,-2.3,0.0,1,-12.0,-18.099999999999998
+Riley Meredith,MI,1.0,2022,sold,1,Bowler,64775749,register,RP Meredith,-41.9,-8.38,5.0,0.0,1.0,-21.5,18.0,-1.2,0.0,1,-8.7,-3.8000000000000003
+Rahul Buddhi,MI,0.2,2022,sold,0,Batsman,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+Hrithik Shokeen,MI,0.2,2022,sold,0,All-Rounder,0c9652b0,surname,HR Shokeen,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,-44.8
+Mohd. Arshad Khan,MI,0.2,2022,sold,0,All-Rounder,12314277,manual,Arshad Khan (2),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+Arjun Tendulkar,MI,0.3,2022,sold,0,All-Rounder,44aac2f0,exact,Arjun Tendulkar,0.0,0.0,0.0,0.0,0.0,-23.7,2.0,-11.8,1.0,0,-0.7,
+Shikhar Dhawan,PBKS,8.25,2022,sold,0,Batsman,0a476045,register,S Dhawan,11.9,0.74,16.0,73.3,14.0,17.7,11.0,1.6,0.0,1,4.5,-15.9
+Kagiso Rabada,PBKS,9.25,2022,sold,1,Bowler,e62dd25d,register,K Rabada,-22.3,-1.49,15.0,93.6,4.0,-93.2,14.0,-6.7,0.0,1,-5.3,64.8
+Jonny Bairstow,PBKS,6.75,2022,sold,1,Wicket Keeper,abb83e27,register,JM Bairstow,30.1,4.3,7.0,7.2,3.0,133.8,20.0,6.7,0.0,1,14.1,34.2
+Rahul Chahar,PBKS,5.25,2022,sold,0,Bowler,2ed569a0,surname,RD Chahar,11.999999999999998,1.09,11.0,1.7999999999999998,4.0,64.6,8.0,8.1,0.0,1,10.5,1.8000000000000043
+Harpreet Brar,PBKS,3.8,2022,sold,0,All-Rounder,c05edf8e,exact,Harpreet Brar,2.799999999999997,0.4,7.0,-19.3,3.0,50.7,7.0,7.2,0.0,1,6.7,-31.9
+Shahrukh Khan,PBKS,9.0,2022,sold,0,All-Rounder,7dcb9bc9,register,M Shahrukh Khan,0.3,0.03,10.0,0.0,1.0,34.0,4.0,8.5,0.0,1,8.9,-32.3
+Jitesh Sharma,PBKS,0.2,2022,sold,0,Wicket Keeper,800d2d97,manual,JM Sharma,0.0,0.0,0.0,0.0,0.0,10.0,4.0,2.5,1.0,0,1.5,36.7
+Prabhsimran Singh,PBKS,0.6,2022,sold,0,Wicket Keeper,9418198b,register,P Simran Singh,-9.1,-4.55,2.0,-6.0,3.0,75.7,7.0,10.8,0.0,1,7.1,0.6
+Ishan Porel,PBKS,0.25,2022,sold,0,Bowler,fdf7491e,register,IC Porel,-8.0,-8.0,1.0,0.0,1.0,61.0,4.0,15.3,0.0,1,10.8,
+Liam Livingstone,PBKS,11.5,2022,sold,1,All-Rounder,50c6bc2b,register,LS Livingstone,-8.6,-1.72,5.0,0.0,2.0,135.2,29.0,4.7,0.0,1,2.7,97.7
+Odean Smith,PBKS,6.0,2022,sold,1,All-Rounder,23cca426,surname,OF Smith,0.0,0.0,0.0,0.0,0.0,79.2,11.0,7.2,1.0,0,3.4,-54.300000000000004
+Sandeep Sharma,PBKS,0.5,2022,sold,0,Bowler,ce820073,exact,Sandeep Sharma,-51.2,-7.31,7.0,39.0,9.0,10.1,7.0,1.4,0.0,1,-8.7,-25.8
+Raj Angad Bawa,PBKS,2.0,2022,sold,0,All-Rounder,ba6b2f91,initials,RA Bawa,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,-6.8
+Rishi Dhawan,PBKS,0.55,2022,sold,0,All-Rounder,26a85969,initials,R Dhawan,0.0,0.0,0.0,0.0,4.0,40.5,6.0,6.8,1.0,0,0.5,-16.2
+Nathan Ellis,PBKS,0.75,2022,sold,1,Bowler,9eb1455b,register,NT Ellis,-31.0,-10.33,3.0,0.0,1.0,35.2,16.0,2.2,0.0,1,-0.9,5.199999999999999
+Prerak Mankad,PBKS,0.2,2022,sold,0,All-Rounder,663b5e34,register,PN Mankad,0.0,0.0,0.0,0.0,0.0,50.3,5.0,10.0,1.0,0,4.0,2.4
+Atharva Taide,PBKS,0.2,2022,sold,0,All-Rounder,1ac746c8,exact,Atharva Taide,0.0,0.0,0.0,0.0,0.0,-28.9,3.0,-9.6,1.0,0,-1.2,
+Vaibhav Arora,PBKS,2.0,2022,sold,0,Bowler,7c3b3b78,surname,VG Arora,0.0,0.0,0.0,0.0,0.0,33.0,6.0,5.5,1.0,0,2.4,-55.3
+Bhanuka Rajapaksa,PBKS,0.5,2022,sold,1,Batsman,6c882e9a,manual,PBB Rajapaksa,0.0,0.0,0.0,0.0,0.0,26.1,8.0,3.3,1.0,0,1.1,41.1
+Benny Howell,PBKS,0.4,2022,sold,1,All-Rounder,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+Writtick Chatterjee,PBKS,0.2,2022,sold,0,All-Rounder,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+Baltej Dhanda,PBKS,0.2,2022,sold,0,Bowler,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+Ansh Patel,PBKS,0.2,2022,sold,0,All-Rounder,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+R. Ashwin,RR,5.0,2022,sold,0,All-Rounder,495d42a5,initials,R Ashwin,-52.1,-4.01,13.0,-0.6000000000000014,12.0,0.0,0.0,0.0,0.0,1,-11.4,-19.6
+Trent Boult,RR,8.0,2022,sold,1,Bowler,a818c1be,register,TA Boult,-13.3,-0.95,14.0,107.0,7.0,-22.8,9.0,-2.5,0.0,1,1.7,-7.3
+Shimron Hetmyer,RR,8.5,2022,sold,1,Batsman,48a1d7b7,surname,SO Hetmyer,46.2,3.85,12.0,11.0,3.0,-13.7,23.0,-0.6,0.0,1,9.9,7.7
+Devdutt Padikkal,RR,7.75,2022,sold,0,Batsman,2c25d4f5,register,D Padikkal,7.5,0.54,14.0,5.2,2.0,15.5,7.0,2.2,0.0,1,8.5,-18.4
+Prasidh Krishna,RR,10.0,2022,sold,0,Bowler,85e0cf10,fuzzy,M Prasidh Krishna,-42.3,-4.23,10.0,-32.9,4.0,4.3,5.0,0.8,0.0,1,-7.0,-11.9
+Yuzvendra Chahal,RR,6.5,2022,sold,0,Bowler,57ee1fde,register,YS Chahal,37.099999999999994,2.47,15.0,115.0,9.0,-84.0,13.0,-6.5,0.0,1,8.5,107.0
+Riyan Parag,RR,3.8,2022,sold,0,All-Rounder,04a418e8,register,R Parag,-49.9,-4.99,10.0,-37.5,3.0,35.3,5.0,7.1,0.0,1,-6.2,-45.7
+K.C Cariappa,RR,0.3,2022,sold,0,Bowler,edb3d4f8,initials,KC Cariappa,0.0,0.0,0.0,0.0,4.0,0.0,0.0,0.0,1.0,0,-0.3,
+James Neesham,RR,1.5,2022,sold,1,All-Rounder,9219eff0,register,JDS Neesham,24.8,8.27,3.0,-54.2,3.0,-72.5,22.0,-3.3,0.0,1,-5.8,-20.9
+Nathan Coulter-Nile,RR,2.0,2022,sold,1,Bowler,56ab442f,register,NM Coulter-Nile,38.0,7.6,5.0,-11.6,7.0,43.6,6.0,7.3,0.0,1,11.0,-33.8
+Navdeep Saini,RR,2.6,2022,sold,0,Bowler,21d4e29b,exact,NA Saini,-33.0,-16.5,2.0,-83.6,3.0,-0.3,1.0,-0.4,0.0,1,-0.8,-10.8
+Kuldeep Sen,RR,0.2,2022,sold,0,Bowler,2e78f685,register,KR Sen,0.0,0.0,0.0,0.0,0.0,6.4,5.0,1.3,1.0,0,0.9,-24.299999999999997
+Karun Nair,RR,1.4,2022,sold,0,Batsman,944533a5,register,KK Nair,0.0,0.0,0.0,-4.2,8.0,8.5,5.0,1.7,1.0,0,-4.0,-8.8
+Rassie Van Der Dussen,RR,1.0,2022,sold,1,Batsman,9948e262,register,HE van der Dussen,0.0,0.0,0.0,0.0,0.0,40.9,15.0,2.7,1.0,0,-0.5,-12.2
+Daryl Mitchell,RR,0.75,2022,sold,1,All-Rounder,eade4650,register,DJ Mitchell,0.0,0.0,0.0,0.0,0.0,81.2,14.0,5.8,1.0,0,2.4,-39.3
+Obed Mccoy,RR,0.75,2022,sold,1,Bowler,529eb9e0,surname,OC McCoy,0.0,0.0,0.0,0.0,0.0,66.6,14.0,4.8,1.0,0,1.5,15.4
+Dhruv Jurel,RR,0.2,2022,sold,0,Wicket Keeper,bcf325d2,exact,Dhruv Jurel,0.0,0.0,0.0,0.0,0.0,-13.1,2.0,-6.6,1.0,0,0.2,
+Tejas Baroka,RR,0.2,2022,sold,0,Bowler,c28e9f12,exact,Tejas Baroka,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0,1.5,
+Kuldip Yadav,RR,0.2,2022,sold,0,Bowler,030f3089,initials,K Yadav,-11.4,-11.4,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1,8.2,
+Shubham Garhwal,RR,0.2,2022,sold,0,All-Rounder,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+Anunay Singh,RR,0.2,2022,sold,0,All-Rounder,5b040b81,initials,A Singh,0.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,1.0,0,0.3,
+Faf Du Plessis,RCB,7.0,2022,sold,1,Batsman,3355b542,register,F du Plessis,63.3,3.96,16.0,42.8,9.0,67.6,17.0,4.0,0.0,1,20.2,-3.2
+Wanindu Hasaranga,RCB,10.75,2022,sold,1,All-Rounder,a97c8ec2,register,PWH de Silva,-31.3,-15.65,2.0,0.0,1.0,210.4,18.0,11.7,0.0,1,11.3,116.19999999999999
+Harshal Patel,RCB,10.75,2022,sold,0,All-Rounder,f986ca1a,surname,HV Patel,123.99999999999999,8.27,15.0,-34.1,9.0,0.0,0.0,0.0,0.0,1,33.5,59.699999999999996
+Dinesh Karthik,RCB,5.5,2022,sold,0,Wicket Keeper,c03f1114,register,KD Karthik,-6.4,-0.43,15.0,-16.9,14.0,36.9,6.0,6.1,0.0,1,-1.2,57.2
+Josh Hazlewood,RCB,7.75,2022,sold,1,Bowler,03806cf8,register,JR Hazlewood,1.5,0.17,9.0,0.7,2.0,21.3,12.0,1.8,0.0,1,4.5,56.50000000000001
+Shahbaz Ahamad,RCB,2.4,2022,sold,0,All-Rounder,f9e6e7ef,fuzzy,Shahbaz Ahmed,34.400000000000006,4.91,7.0,8.3,2.0,-28.0,4.0,-7.0,0.0,1,11.0,-136.8
+Anuj Rawat,RCB,3.4,2022,sold,0,Wicket Keeper,c8f5f961,exact,Anuj Rawat,-1.2,-1.2,1.0,0.0,1.0,2.2,5.0,0.4,0.0,1,4.9,-19.1
+Akash Deep,RCB,0.2,2022,sold,0,Bowler,0a67aec0,exact,Akash Deep,0.0,0.0,0.0,0.0,0.0,7.5,4.0,1.9,1.0,0,1.3,-56.699999999999996
+Karn Sharma,RCB,0.5,2022,sold,0,Bowler,119678fd,register,KV Sharma,0.0,0.0,0.0,-10.8,9.0,36.9,3.0,12.3,1.0,0,-1.8,
+Mahipal Lomror,RCB,0.95,2022,sold,0,All-Rounder,da934ee8,surname,MK Lomror,-0.6,-0.15,4.0,-9.6,4.0,14.3,5.0,2.9,0.0,1,3.7,-2.8
+Finn Allen,RCB,0.8,2022,sold,1,Batsman,b52ffbbd,manual,FA Allen,-35.2,-11.73,3.0,0.0,1.0,-65.5,29.0,-2.3,0.0,1,-12.0,-18.099999999999998
+Sherfane Rutherford,RCB,1.0,2022,sold,1,All-Rounder,d014d5ac,register,SE Rutherford,0.0,0.0,0.0,0.0,1.0,11.0,24.0,0.5,1.0,0,-6.1,-32.7
+Jason Behrendorff,RCB,0.75,2022,sold,1,Bowler,4933f499,register,JP Behrendorff,0.0,0.0,0.0,0.0,1.0,-1.2,18.0,-0.1,1.0,0,-4.7,
+Siddharth Kaul,RCB,0.75,2022,sold,0,Bowler,dcf81436,register,S Kaul,-32.800000000000004,-4.1,8.0,-22.0,7.0,88.6,6.0,14.8,0.0,1,-0.6,-20.8
+Suyash Prabhudessai,RCB,0.3,2022,sold,0,All-Rounder,9385de2e,surname,SS Prabhudessai,0.0,0.0,0.0,0.0,0.0,-5.8,4.0,-1.5,1.0,0,0.3,-7.7
+Luvnith Sisodia,RCB,0.2,2022,sold,0,Wicket Keeper,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+Chama Milind,RCB,0.25,2022,sold,0,Bowler,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+Aneeshwar Gautam,RCB,0.2,2022,sold,0,All-Rounder,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+David Willey,RCB,2.0,2022,sold,1,All-Rounder,7f048519,surname,DJ Willey,0.0,0.0,0.0,0.0,1.0,17.3,9.0,1.9,1.0,0,-0.4,-23.9
+Washington Sundar,SRH,8.75,2022,sold,0,All-Rounder,f19ccfad,exact,Washington Sundar,-37.4,-6.23,6.0,36.5,5.0,-50.7,8.0,-6.3,0.0,1,-7.6,-35.9
+Nicholas Pooran,SRH,10.75,2022,sold,1,Wicket Keeper,3241e3fd,register,N Pooran,-12.6,-1.26,10.0,74.6,3.0,114.0,33.0,3.5,0.0,1,2.3,8.0
+Bhuvneshwar Kumar,SRH,4.2,2022,sold,0,Bowler,2e81a32d,register,B Kumar,-66.5,-6.05,11.0,5.999999999999999,11.0,26.3,11.0,2.4,0.0,1,-16.0,4.800000000000001
+T. Natarajan,SRH,4.0,2022,sold,0,Bowler,ce794613,initials,T Natarajan,-9.9,-4.95,2.0,-0.8999999999999995,3.0,11.1,4.0,2.8,0.0,1,4.0,11.8
+Priyam Garg,SRH,0.2,2022,sold,0,Batsman,bb965e9a,register,PK Garg,-17.6,-3.52,5.0,-17.8,2.0,-11.1,2.0,-5.6,0.0,1,0.4,5.1
+Rahul Tripathi,SRH,8.5,2022,sold,0,Batsman,77255a9e,surname,RA Tripathi,48.8,3.05,16.0,-2.7,5.0,-17.9,3.0,-6.0,0.0,1,16.1,79.0
+Abhishek Sharma,SRH,6.5,2022,sold,0,All-Rounder,f29185a1,exact,Abhishek Sharma,29.400000000000002,4.2,7.0,-25.8,4.0,21.2,7.0,3.0,0.0,1,9.7,10.299999999999997
+Vishnu Vinod,SRH,0.5,2022,sold,0,Wicket Keeper,0494fa6e,exact,Vishnu Vinod,0.0,0.0,0.0,0.0,1.0,-3.1,4.0,-0.8,1.0,0,-0.1,
+Kartik Tyagi,SRH,4.0,2022,sold,0,Bowler,5d2eea49,exact,Kartik Tyagi,-15.3,-3.82,4.0,-71.9,2.0,0.0,0.0,0.0,0.0,1,0.3,-28.3
+Shreyas Gopal,SRH,0.75,2022,sold,0,Bowler,7a8bd078,register,S Gopal,-48.0,-16.0,3.0,-73.8,7.0,-1.4,3.0,-0.4,0.0,1,-7.8,-10.4
+Jagadeesha Suchith,SRH,0.2,2022,sold,0,Bowler,4125d931,initials,J Suchith,-26.2,-13.1,2.0,0.0,4.0,-2.8,3.0,-0.9,0.0,1,1.8,17.9
+Aiden Markram,SRH,2.6,2022,sold,1,Batsman,6a26221c,register,AK Markram,-5.0,-0.83,6.0,0.0,1.0,123.4,15.0,8.2,0.0,1,8.5,-7.999999999999998
+Marco Jansen,SRH,4.2,2022,sold,1,All-Rounder,81c36ee9,register,M Jansen,1.7999999999999998,0.9,2.0,0.0,1.0,0.0,0.0,0.0,0.0,1,6.5,-35.9
+Romario Shepherd,SRH,7.75,2022,sold,1,All-Rounder,c5aef772,initials,R Shepherd,0.0,0.0,0.0,0.0,0.0,69.1,10.0,6.9,1.0,0,3.1,-21.6
+Glenn Phillips,SRH,1.5,2022,sold,1,Wicket Keeper,9a46c4e5,register,GD Phillips,-16.3,-5.43,3.0,0.0,1.0,245.6,35.0,7.0,0.0,1,6.9,
+Fazalhaq Farooqi,SRH,0.5,2022,sold,1,Bowler,e9c7f0d0,exact,Fazalhaq Farooqi,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,-35.9
+Sean Abbott,SRH,2.4,2022,sold,1,Bowler,1a2676c5,register,SA Abbott,0.0,0.0,0.0,0.0,1.0,-37.8,7.0,-5.4,1.0,0,-3.4,-16.1
+R Samarth,SRH,0.2,2022,sold,0,Batsman,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+Shashank Singh,SRH,0.2,2022,sold,0,All-Rounder,26989d80,exact,Shashank Singh,0.0,0.0,0.0,0.0,0.0,-44.2,5.0,-8.8,1.0,0,-2.7,-11.700000000000001
+Saurabh Dubey,SRH,0.2,2022,sold,0,Bowler,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,2.1,
+Harshit Rana,KKR,0.2,2023,retained,0,Bowler,77b1aa15,exact,Harshit Rana,-15.4,-7.7,2.0,0.0,1.0,0.0,0.0,0.0,0.0,1,-0.0,5.5
+Shakib Al Hasan,KKR,1.5,2023,sold,1,Allrounder,7dc35884,exact,Shakib Al Hasan,0.0,0.0,0.0,-28.2,9.0,-4.8,16.0,-0.3,1.0,0,-3.6,
+Joe Root,RR,1.0,2023,sold,1,Batter,a343262c,register,JE Root,0.0,0.0,0.0,0.0,0.0,-11.0,3.0,-3.7,1.0,0,-2.6,-13.399999999999999
+Abdul Basith,RR,0.2,2023,sold,0,Allrounder,cc777ffa,exact,Abdul Basith,0.0,0.0,0.0,0.0,0.0,2.0,1.0,2.0,1.0,0,-1.3,-0.6
+Akeal Hosein,SRH,1.0,2023,sold,1,Bowler,4d7f517e,register,AJ Hosein,0.0,0.0,0.0,0.0,0.0,-1.1,29.0,-0.0,1.0,0,0.1,-5.9
+Raghav Goyal,MI,0.2,2023,sold,0,Bowler,266849c1,initials,R Goyal,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.7,-10.6
+Yudhvir Singh Charak,LSG,0.2,2023,sold,0,Allrounder,4885bbe6,manual,Yudhvir Singh,0.0,0.0,0.0,0.0,0.0,-22.1,1.0,-22.0,1.0,0,-5.0,6.8999999999999995
+Naveen-ul-Haq,LSG,0.5,2023,sold,1,Allrounder,c0c411cb,exact,Naveen-ul-Haq,0.0,0.0,0.0,0.0,0.0,90.5,14.0,6.5,1.0,0,5.9,40.900000000000006
+Akash Vashist,RR,0.2,2023,sold,0,Allrounder,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.7,
+Mandeep Singh,KKR,0.5,2023,sold,0,Batter,c3a96caf,exact,Mandeep Singh,-9.9,-3.3,3.0,-2.1,12.0,17.4,4.0,4.3,0.0,1,-0.6,-7.7
+Murugan Ashwin,RR,0.2,2023,sold,0,Bowler,e2db2409,initials,M Ashwin,6.6,0.82,8.0,-52.3,6.0,6.1,7.0,0.9,0.0,1,-1.9,-30.4
+KM Asif,RR,0.3,2023,sold,0,Bowler,798cc28e,exact,KM Asif,0.0,0.0,0.0,2.4,2.0,-11.0,5.0,-2.2,1.0,0,-2.3,-29.7
+Anmolpreet Singh,SRH,0.2,2023,sold,0,Batter,1399b39c,exact,Anmolpreet Singh,-3.4,-1.7,2.0,-1.1,2.0,17.4,4.0,4.4,0.0,1,0.6,-7.0
+Adam Zampa,RR,1.5,2023,sold,1,Bowler,14f96089,register,A Zampa,0.0,0.0,0.0,0.0,3.0,22.9,28.0,0.8,1.0,0,1.5,6.399999999999999
+Litton Das,KKR,0.5,2023,sold,1,WK-Batter,0404d43c,surname,Liton Das,0.0,0.0,0.0,0.0,0.0,51.9,17.0,3.0,1.0,0,3.2,-1.5
+Rilee Rossouw,DC,4.6,2023,sold,1,Batter,cad00a4d,register,RR Rossouw,0.0,0.0,0.0,0.0,2.0,351.4,34.0,10.3,1.0,0,24.9,12.7
+Shivam Singh,PBKS,0.2,2023,sold,0,Allrounder,e1d9ae9c,exact,Shivam Singh,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.7,
+Mohit Rathee,PBKS,0.2,2023,sold,0,Allrounder,9a5f2863,exact,Mohit Rathee,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.7,-20.0
+Bhagath Varma,CSK,0.2,2023,sold,0,Allrounder,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.7,
+Nehal Wadhera,MI,0.2,2023,sold,0,Allrounder,d1a60072,initials,N Wadhera,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.7,5.6
+Sonu Yadav,RCB,0.2,2023,sold,0,Allrounder,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.7,
+Kunal Singh Rathore,RR,0.2,2023,sold,0,WK-Batter,e3851766,initials,KS Rathore,0.0,0.0,0.0,0.0,0.0,9.5,2.0,4.7,1.0,0,-0.5,
+Ajay Jadav Mandal,CSK,0.2,2023,sold,0,Allrounder,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.7,
+Kulwant Khejroliya,KKR,0.2,2023,sold,0,Bowler,fa2f1dde,register,K Khejroliya,0.0,0.0,0.0,0.0,2.0,8.3,1.0,8.3,1.0,0,-0.5,-18.0
+Avinash Singh,RCB,0.6,2023,sold,0,Bowler,5b040b81,initials,A Singh,0.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,1.0,0,-1.9,
+Nitish Reddy,SRH,0.2,2023,sold,0,WK-Batter,aad0c365,surname,Nithish Kumar Reddy,0.0,0.0,0.0,0.0,0.0,-34.2,4.0,-8.6,1.0,0,-4.5,-24.7
+David Wiese,KKR,1.0,2023,sold,1,Allrounder,aa8d28ae,register,D Wiese,0.0,0.0,0.0,0.0,2.0,56.3,33.0,1.7,1.0,0,4.2,-16.8
+Swapnil Singh,LSG,0.2,2023,sold,0,Allrounder,983f2f61,exact,Swapnil Singh,0.0,0.0,0.0,0.0,2.0,-4.8,8.0,-0.6,1.0,0,-1.7,-11.3
+Shams Mulani,MI,0.2,2023,sold,0,Allrounder,9d704f6f,register,SZ Mulani,0.0,0.0,0.0,0.0,0.0,-1.9,3.0,-0.6,1.0,0,-1.7,
+Mohit Sharma,GT,0.5,2023,sold,0,Bowler,759ac88f,register,MM Sharma,0.0,0.0,0.0,0.0,8.0,3.7,5.0,0.7,1.0,0,-1.6,161.1
+Joshua Little,GT,4.4,2023,sold,1,Bowler,9061a703,initials,J Little,0.0,0.0,0.0,0.0,0.0,-8.3,20.0,-0.4,1.0,0,-1.0,-24.7
+Suyash Sharma,KKR,0.2,2023,sold,0,Bowler,9440ef41,exact,Suyash Sharma,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.7,0.8
+Rajan Kumar,RCB,0.7,2023,sold,0,Bowler,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.7,
+Vidhwath Kaverappa,PBKS,0.2,2023,sold,0,Bowler,d4d929b0,initials,V Kaverappa,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.7,
+Vishnu Vinod,MI,0.2,2023,sold,0,WK-Batter,0494fa6e,exact,Vishnu Vinod,0.0,0.0,0.0,0.0,1.0,38.1,5.0,7.6,1.0,0,1.8,-6.4
+Urvil Patel,GT,0.2,2023,sold,0,WK-Batter,cf59b3f0,exact,Urvil Patel,0.0,0.0,0.0,0.0,0.0,64.8,9.0,7.2,1.0,0,3.9,
+Donavon Ferreira,RR,0.5,2023,sold,1,WK-Batter,f0af99a7,initials,D Ferreira,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.7,
+Prerak Mankad,LSG,0.2,2023,sold,0,Allrounder,663b5e34,register,PN Mankad,2.4,2.4,1.0,0.0,1.0,-30.5,10.0,-3.0,0.0,1,-4.3,-7.6
+Duan Jansen,MI,0.2,2023,sold,1,Allrounder,8dc152d1,initials,D Jansen,0.0,0.0,0.0,0.0,0.0,-59.1,7.0,-8.4,1.0,0,-5.9,-19.5
+Mayank Dagar,SRH,1.8,2023,sold,0,Allrounder,a457cfb5,exact,Mayank Dagar,0.0,0.0,0.0,0.0,0.0,27.0,7.0,3.8,1.0,0,0.9,-10.3
+Manoj Bhandage,RCB,0.2,2023,sold,0,Allrounder,e96801ea,register,MS Bhandage,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.7,
+Harpreet Singh Bhatia,PBKS,0.4,2023,sold,0,Batter,28c78fb3,register,Harpreet Singh,0.0,0.0,0.0,0.0,2.0,0.4,1.0,0.4,1.0,0,-1.7,-6.0
+Piyush Chawla,MI,0.5,2023,sold,0,Bowler,98ae73b1,register,PP Chawla,0.0,0.0,0.0,-10.7,14.0,33.1,9.0,3.7,1.0,0,-0.3,64.4
+Amit Mishra,LSG,0.5,2023,sold,0,Bowler,6b19d823,register,A Mishra,0.0,0.0,0.0,18.8,14.0,-22.9,1.0,-22.9,1.0,0,-4.8,2.299999999999997
+Kyle Jamieson,CSK,1.0,2023,sold,1,Allrounder,68c56d09,register,KA Jamieson,0.0,0.0,0.0,-41.9,1.0,0.0,0.0,0.0,1.0,0,-4.7,
+Daniel Sams,LSG,0.75,2023,sold,1,Allrounder,caf69bf7,register,DR Sams,-27.799999999999997,-2.53,11.0,0.5,3.0,-41.1,33.0,-1.2,0.0,1,-6.2,
+Romario Shepherd,LSG,0.5,2023,sold,1,Bowler,c5aef772,initials,R Shepherd,-21.6,-7.2,3.0,0.0,1.0,-123.3,28.0,-4.4,0.0,1,-8.8,-1.3
+Will Jacks,RCB,3.2,2023,sold,1,Allrounder,9caf69a1,register,WG Jacks,0.0,0.0,0.0,0.0,0.0,43.3,19.0,2.3,1.0,0,2.6,
+Manish Pandey,DC,2.4,2023,sold,0,Batter,93b4fc78,register,MK Pandey,-12.2,-2.03,6.0,-2.8,15.0,-13.7,9.0,-1.5,0.0,1,-4.1,-40.9
+Himanshu Sharma,RCB,0.2,2023,sold,0,Bowler,52294a79,initials,H Sharma,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.7,-11.2
+Mukesh Kumar,DC,5.5,2023,sold,0,Bowler,2cffab74,exact,Mukesh Kumar,0.0,0.0,0.0,0.0,0.0,-7.0,6.0,-1.2,1.0,0,-1.9,-79.6
+Shivam Mavi,GT,6.0,2023,sold,0,Bowler,c38d3503,exact,Shivam Mavi,-62.5,-10.42,6.0,39.800000000000004,4.0,39.9,4.0,10.0,0.0,1,-4.1,
+N Jagadeesan,KKR,0.9,2023,sold,0,WK-Batter,bd54eef5,exact,N Jagadeesan,-11.9,-5.95,2.0,0.0,2.0,-13.7,7.0,-2.0,0.0,1,-1.0,-21.4
+Yash Thakur,LSG,0.45,2023,sold,0,Bowler,4b31f3a3,exact,Yash Thakur,0.0,0.0,0.0,0.0,0.0,128.3,10.0,12.8,1.0,0,8.7,26.2
+Vaibhav Arora,KKR,0.6,2023,sold,0,Allrounder,7c3b3b78,surname,VG Arora,-55.3,-11.06,5.0,0.0,1.0,6.8,7.0,1.0,0.0,1,-7.2,0.39999999999999997
+Upendra Yadav,SRH,0.25,2023,sold,0,WK-Batter,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.7,
+Srikar Bharat,GT,1.2,2023,sold,0,WK-Batter,44a89551,manual,KS Bharat,-0.5,-0.25,2.0,-2.9,2.0,-16.9,7.0,-2.4,0.0,1,-2.4,
+Sanvir Singh,SRH,0.2,2023,sold,0,Allrounder,b0f2baf4,exact,Sanvir Singh,0.0,0.0,0.0,0.0,0.0,16.5,6.0,2.8,1.0,0,0.0,-2.1
+Nishant Sindhu,CSK,0.6,2023,sold,0,Allrounder,3cea23da,initials,N Sindhu,0.0,0.0,0.0,0.0,0.0,12.2,1.0,12.2,1.0,0,0.2,
+Samarth Vyas,SRH,0.2,2023,sold,0,Allrounder,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.7,
+Vivrant Sharma,SRH,2.6,2023,sold,0,Allrounder,1b7b0fa7,exact,Vivrant Sharma,0.0,0.0,0.0,0.0,0.0,7.7,2.0,3.9,1.0,0,-0.7,-15.0
+Shaik Rasheed,CSK,0.2,2023,sold,0,Batter,cbf58a86,surname,SK Rasheed,0.0,0.0,0.0,0.0,0.0,-13.2,2.0,-6.6,1.0,0,-3.0,
+Odean Smith,GT,0.5,2023,sold,1,Allrounder,23cca426,surname,OF Smith,-54.300000000000004,-9.05,6.0,0.0,1.0,-181.6,33.0,-5.5,0.0,1,-19.8,
+Kane Williamson,GT,2.0,2023,sold,1,Batter,d027ba9f,register,KS Williamson,-74.8,-6.23,12.0,-29.1,8.0,16.2,13.0,1.2,0.0,1,-16.3,
+Ajinkya Rahane,CSK,0.5,2023,sold,0,Batter,29e95537,register,AM Rahane,-24.6,-3.51,7.0,-1.8,14.0,52.3,6.0,8.7,0.0,1,-1.0,67.4
+Mayank Agarwal,SRH,8.25,2023,sold,0,Batter,00ea847a,register,MA Agarwal,-1.5,-0.12,12.0,53.8,12.0,-3.3,5.0,-0.6,0.0,1,3.5,-17.1
+Jason Holder,RR,5.75,2023,sold,1,Allrounder,0f721006,register,JO Holder,-30.200000000000003,-2.52,12.0,57.6,6.0,29.2,33.0,0.9,0.0,1,2.0,-81.80000000000001
+Ishant Sharma,DC,0.5,2023,sold,0,Bowler,5bb1a1c4,register,I Sharma,0.0,0.0,0.0,-22.9,12.0,2.3,1.0,2.3,1.0,0,-3.8,44.9
+Jaydev Unadkat,LSG,0.5,2023,sold,0,Bowler,1e66c162,register,JD Unadkat,-20.6,-4.12,5.0,-9.6,13.0,99.1,10.0,9.9,0.0,1,3.1,-46.4
+Mayank Markande,SRH,0.5,2023,sold,0,Bowler,a9fd84fb,register,M Markande,-9.6,-4.8,2.0,-11.5,4.0,22.6,7.0,3.2,0.0,1,0.7,34.199999999999996
+Nicholas Pooran,LSG,16.0,2023,sold,1,WK-Batter,3241e3fd,register,N Pooran,8.0,0.62,13.0,-12.6,4.0,97.5,36.0,2.7,0.0,1,10.9,51.8
+Adil Rashid,SRH,2.0,2023,sold,1,Bowler,249d60c9,register,AU Rashid,0.0,0.0,0.0,-20.5,1.0,-127.4,29.0,-4.4,1.0,0,-10.3,3.1
+Jhye Richardson,MI,1.5,2023,sold,1,Bowler,1ee08e9a,register,JA Richardson,0.0,0.0,0.0,-45.6,1.0,12.7,6.0,2.1,1.0,0,-3.6,
+Reece Topley,RCB,1.9,2023,sold,1,Bowler,8db7f47f,surname,RJW Topley,0.0,0.0,0.0,0.0,0.0,-44.3,33.0,-1.3,1.0,0,-2.7,8.4
+Philip Salt,DC,2.0,2023,sold,1,Batter,3d284ca3,register,PD Salt,0.0,0.0,0.0,0.0,0.0,88.5,33.0,2.7,1.0,0,6.6,32.9
+Heinrich Klaasen,SRH,5.25,2023,sold,1,WK-Batter,235c2bb6,register,H Klaasen,0.0,0.0,0.0,0.0,2.0,65.3,12.0,5.4,1.0,0,3.8,83.1
+Ben Stokes,CSK,16.25,2023,sold,1,Allrounder,e087956b,register,BA Stokes,0.0,0.0,0.0,-10.9,5.0,7.6,4.0,1.9,1.0,0,-1.9,-17.0
+Cameron Green,MI,17.5,2023,sold,1,Allrounder,eaa76d3c,register,C Green,0.0,0.0,0.0,0.0,0.0,12.0,7.0,1.7,1.0,0,-0.3,-19.299999999999997
+Sikandar Raza,PBKS,0.5,2023,sold,1,Allrounder,26d041c4,exact,Sikandar Raza,0.0,0.0,0.0,0.0,0.0,218.4,19.0,11.5,1.0,0,15.2,-22.9
+Sam Curran,PBKS,18.5,2023,sold,1,Allrounder,e94915e6,register,SM Curran,0.0,0.0,0.0,-51.10000000000001,3.0,20.9,22.0,1.0,1.0,0,-2.6,-123.6
+Harry Brook,SRH,13.25,2023,sold,1,Batter,4ae1755b,surname,HC Brook,0.0,0.0,0.0,0.0,0.0,138.0,40.0,3.4,1.0,0,10.5,-26.2
+Rajat Patidar,RCB,0.2,2023,retained,0,Batter,c740ea83,register,RM Patidar,52.6,7.51,7.0,-4.2,2.0,52.7,7.0,7.5,0.0,1,13.4,
+Matheesha Pathirana,CSK,0.2,2023,retained,1,Bowler,64839cb3,initials,M Pathirana,5.9,2.95,2.0,0.0,1.0,0.0,0.0,0.0,0.0,1,-1.8,85.2
+Tristan Stubbs,MI,0.2,2023,retained,1,WK-Batter,85b3fab2,register,T Stubbs,-3.7,-1.85,2.0,0.0,1.0,24.3,8.0,3.0,0.0,1,1.4,-13.499999999999998
+Ravi Bishnoi,LSG,4.0,2023,retained,0,Bowler,df064e1a,exact,Ravi Bishnoi,-34.9,-2.49,14.0,61.1,3.0,98.4,16.0,6.2,0.0,1,5.5,35.5
+Yash Dhull,DC,0.5,2023,retained,0,Batter,dd7e9b3b,surname,YV Dhull,0.0,0.0,0.0,0.0,0.0,6.9,3.0,2.3,1.0,0,-0.9,-15.2
+Akash Madhwal,MI,0.2,2023,retained,0,Bowler,4bd09374,exact,Akash Madhwal,0.0,0.0,0.0,0.0,0.0,-56.4,8.0,-7.1,1.0,0,-5.6,69.6
+Kumar Kartikeya,MI,0.2,2023,retained,0,Allrounder,f6d8a7ab,initials,K Kartikeya,12.2,3.05,4.0,0.0,1.0,15.3,7.0,2.2,0.0,1,2.0,-35.8
+Shahbaz Ahmed,RCB,2.4,2023,retained,0,Allrounder,f9e6e7ef,exact,Shahbaz Ahmed,-136.8,-9.77,14.0,34.400000000000006,3.0,40.1,6.0,6.7,0.0,1,-24.4,-59.699999999999996
+Rahul Tripathi,SRH,8.5,2023,retained,0,Batter,77255a9e,surname,RA Tripathi,79.0,5.64,14.0,48.8,6.0,17.1,1.0,17.1,0.0,1,25.2,-20.8
+Abhinav Manohar Sadarangani,GT,2.6,2023,retained,0,Batter,0890552f,manual,A Manohar,1.6,0.23,7.0,0.0,1.0,31.2,4.0,7.8,0.0,1,3.1,-6.2
+Harpreet Brar,PBKS,3.8,2023,retained,0,Bowler,c05edf8e,exact,Harpreet Brar,-31.9,-6.38,5.0,2.799999999999997,4.0,-1.9,8.0,-0.2,0.0,1,-4.7,18.400000000000002
+Dewald Brevis,MI,3.0,2023,retained,1,Batter,844e79d1,register,D Brevis,24.299999999999997,3.47,7.0,0.0,1.0,29.2,7.0,4.2,0.0,1,6.9,
+Deepak Hooda,LSG,5.75,2023,retained,0,Allrounder,73ad96ed,surname,DJ Hooda,11.000000000000002,0.79,14.0,-35.199999999999996,8.0,100.3,15.0,6.7,0.0,1,9.1,-42.6
+Dhruv Jurel,RR,0.2,2023,retained,0,WK-Batter,bcf325d2,exact,Dhruv Jurel,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.7,14.2
+Mukesh Choudhary,CSK,0.2,2023,retained,0,Bowler,765a4731,exact,Mukesh Choudhary,-23.2,-1.78,13.0,0.0,1.0,14.8,4.0,3.7,0.0,1,-2.7,
+Tim David,MI,8.25,2023,retained,1,Allrounder,f1f99156,register,TH David,54.2,6.78,8.0,-3.4,2.0,121.1,55.0,2.2,0.0,1,22.0,5.8
+Atharva Taide,PBKS,0.2,2023,retained,0,Allrounder,1ac746c8,exact,Atharva Taide,0.0,0.0,0.0,0.0,0.0,127.0,10.0,12.7,1.0,0,8.6,10.8
+Praveen Dubey,DC,0.5,2023,retained,0,Bowler,ed5a5510,initials,P Dubey,0.0,0.0,0.0,0.0,1.0,0.2,1.0,0.2,1.0,0,-1.7,-4.2
+Sai Sudharsan,GT,0.2,2023,retained,0,Batter,d5130a30,fuzzy,B Sai Sudharsan,-5.5,-1.1,5.0,0.0,1.0,10.6,6.0,1.8,0.0,1,-0.2,4.5
+Sarfaraz Khan,DC,0.2,2023,retained,0,Batter,f088b960,surname,SN Khan,1.7,0.34,5.0,-5.1,7.0,1.0,3.0,0.3,0.0,1,-1.0,-34.2
+Kuldeep Yadav,DC,2.0,2023,retained,0,Bowler,8d2c70ad,exact,Kuldeep Yadav,27.799999999999997,1.99,14.0,0.0,6.0,27.1,4.0,6.8,0.0,1,10.0,-31.4
+Subhranshu Senapati,CSK,0.2,2023,retained,0,Batter,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.7,
+Obed McCoy,RR,0.75,2023,retained,1,Bowler,529eb9e0,surname,OC McCoy,15.4,2.2,7.0,0.0,1.0,35.0,30.0,1.2,0.0,1,6.9,-7.2
+Siddarth Kaul,RCB,0.75,2023,retained,0,Bowler,dcf81436,initials,S Kaul,-20.8,-20.8,1.0,-32.800000000000004,8.0,39.7,8.0,5.0,0.0,1,8.7,
+Fazalhaq Farooqi,SRH,0.5,2023,retained,1,Bowler,e9c7f0d0,exact,Fazalhaq Farooqi,-35.9,-11.97,3.0,0.0,1.0,0.0,0.0,0.0,0.0,1,-2.5,-4.5
+Shahrukh Khan,PBKS,9.0,2023,retained,0,Batter,7dcb9bc9,register,M Shahrukh Khan,-32.3,-4.04,8.0,0.3,2.0,15.2,5.0,3.0,0.0,1,-4.7,7.4
+Kamlesh Nagarkoti,DC,1.1,2023,retained,0,Bowler,b4f5c2d9,register,KL Nagarkoti,-18.4,-18.4,1.0,-18.2,3.0,-12.4,6.0,-2.1,0.0,1,4.7,
+Riyan Parag,RR,3.8,2023,retained,0,Allrounder,04a418e8,register,R Parag,-45.7,-3.26,14.0,-49.9,4.0,95.0,8.0,11.9,0.0,1,-5.1,-17.7
+Abhishek Sharma,SRH,6.5,2023,retained,0,Allrounder,f29185a1,exact,Abhishek Sharma,10.299999999999997,0.74,14.0,29.400000000000002,5.0,60.6,8.0,7.6,0.0,1,10.6,-26.599999999999998
+Rahul Tewatia,GT,9.0,2023,retained,0,Allrounder,39a2dfa8,initials,R Tewatia,-49.3,-4.11,12.0,-116.0,8.0,-11.9,5.0,-2.4,0.0,1,-19.5,-3.1
+Anuj Rawat,RCB,3.4,2023,retained,0,WK-Batter,c8f5f961,exact,Anuj Rawat,-19.1,-2.39,8.0,-1.2,2.0,-4.3,6.0,-0.7,0.0,1,-3.8,-16.8
+Rahul Chahar,PBKS,5.25,2023,retained,0,Bowler,2ed569a0,surname,RD Chahar,1.8000000000000043,0.14,13.0,11.999999999999998,5.0,-33.9,3.0,-11.3,0.0,1,-1.1,-37.1
+Yuzvendra Chahal,RR,6.5,2023,retained,0,Bowler,57ee1fde,register,YS Chahal,107.0,6.29,17.0,37.099999999999994,10.0,-62.5,23.0,-2.7,0.0,1,26.6,78.5
+Umesh Yadav,KKR,2.0,2023,retained,0,Bowler,cc1e8c68,register,UT Yadav,66.5,5.54,12.0,0.0,12.0,9.9,8.0,1.2,0.0,1,16.1,-73.60000000000001
+Mark Wood,LSG,7.5,2023,retained,1,Bowler,8d92a2c3,register,MA Wood,0.0,0.0,0.0,0.0,1.0,28.5,6.0,4.7,1.0,0,0.9,76.60000000000001
+Jitesh Sharma,PBKS,0.2,2023,retained,0,WK-Batter,800d2d97,manual,JM Sharma,36.7,3.67,10.0,0.0,1.0,101.9,10.0,10.2,0.0,1,16.5,25.4
+Nathan Ellis,PBKS,0.75,2023,retained,1,Bowler,9eb1455b,register,NT Ellis,5.199999999999999,2.6,2.0,-31.0,2.0,117.0,24.0,4.9,0.0,1,5.9,3.8000000000000007
+Prabhsimran Singh,PBKS,0.6,2023,retained,0,WK-Batter,9418198b,register,P Simran Singh,0.6,0.6,1.0,-9.1,4.0,74.9,7.0,10.7,0.0,1,3.8,29.5
+Ramandeep Singh,MI,0.2,2023,retained,0,Batter,be24ead0,exact,Ramandeep Singh,29.3,7.32,4.0,0.0,1.0,-16.7,8.0,-2.1,0.0,1,1.2,
+Mustafizur Rahman,DC,2.0,2023,retained,1,Bowler,0a8fce53,exact,Mustafizur Rahman,8.100000000000001,1.01,8.0,-49.3,5.0,-86.4,14.0,-6.2,0.0,1,-7.7,-28.5
+Suyash Prabhudessai,RCB,0.3,2023,retained,0,Batter,9385de2e,surname,SS Prabhudessai,-7.7,-1.54,5.0,0.0,1.0,-3.5,8.0,-0.4,0.0,1,-1.5,-7.6
+Tushar Deshpande,CSK,0.2,2023,retained,0,Bowler,46a9bea1,surname,TU Deshpande,-16.1,-8.05,2.0,0.0,2.0,76.0,6.0,12.7,0.0,1,6.6,-12.299999999999999
+Avesh Khan,LSG,10.0,2023,retained,0,Bowler,eef2536f,exact,Avesh Khan,27.599999999999998,2.12,13.0,95.39999999999999,6.0,-34.3,19.0,-1.8,0.0,1,12.4,-32.0
+Ravisrinivasan Sai Kishore,GT,3.0,2023,retained,0,Bowler,c7a995d3,surname,R Sai Kishore,25.5,5.1,5.0,0.0,1.0,61.0,7.0,8.7,0.0,1,8.1,
+Glenn Phillips,SRH,1.5,2023,retained,1,WK-Batter,9a46c4e5,register,GD Phillips,0.0,0.0,0.0,-16.3,1.0,103.3,34.0,3.0,1.0,0,6.5,12.7
+Mitchell Santner,CSK,1.9,2023,retained,1,Allrounder,e4a0deae,register,MJ Santner,-1.1999999999999993,-0.2,6.0,0.0,3.0,93.0,20.0,4.6,0.0,1,7.2,13.2
+Ayush Badoni,LSG,0.2,2023,retained,0,Allrounder,872b03f7,register,A Badoni,-8.400000000000002,-0.76,11.0,0.0,1.0,-12.8,3.0,-4.3,0.0,1,-2.3,-16.3
+Rishi Dhawan,PBKS,0.55,2023,retained,0,Allrounder,26a85969,initials,R Dhawan,-16.2,-2.7,6.0,0.0,5.0,43.0,7.0,6.1,0.0,1,0.5,-6.0
+Tim Southee,KKR,1.5,2023,retained,1,Bowler,13c35c9e,register,TG Southee,41.0,4.56,9.0,-7.8,9.0,33.0,16.0,2.1,0.0,1,10.8,-22.7
+Jofra Archer,MI,8.0,2023,retained,1,Bowler,5574750c,register,JC Archer,0.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,1.0,0,-1.9,-53.7
+Alzarri Joseph,GT,2.4,2023,retained,1,Bowler,b0946605,register,AS Joseph,-36.6,-4.07,9.0,0.0,2.0,99.0,20.0,5.0,0.0,1,1.1,-29.299999999999997
+Rovman Powell,DC,2.8,2023,retained,1,Batter,650d5e49,initials,R Powell,2.5,0.21,12.0,0.0,1.0,65.6,36.0,1.8,0.0,1,8.3,-2.0000000000000004
+Bhanuka Rajapaksa,PBKS,0.5,2023,retained,1,Batter,6c882e9a,manual,PBB Rajapaksa,41.1,4.57,9.0,0.0,1.0,27.7,13.0,2.1,0.0,1,11.3,-13.7
+Devon Conway,CSK,1.0,2023,retained,1,Batter,df5a6881,register,DP Conway,30.3,4.33,7.0,0.0,1.0,52.6,13.0,4.0,0.0,1,9.9,7.7
+Prashant Solanki,CSK,1.2,2023,retained,0,Bowler,c695b423,surname,PH Solanki,15.0,7.5,2.0,0.0,1.0,-19.4,2.0,-9.7,0.0,1,-4.6,
+Finn Allen,RCB,0.8,2023,retained,1,WK-Batter,b52ffbbd,manual,FA Allen,-18.099999999999998,-18.1,1.0,-35.2,2.0,-17.6,18.0,-1.0,0.0,1,4.0,
+Mayank Yadav,LSG,0.2,2023,retained,0,Bowler,b1ad996b,surname,MP Yadav,0.0,0.0,0.0,0.0,0.0,-11.3,1.0,-11.3,1.0,0,-3.4,
+Pradeep Sangwan,GT,0.2,2023,retained,0,Bowler,9fc0ef64,register,PJ Sangwan,6.499999999999999,2.17,3.0,0.0,9.0,-0.1,3.0,-0.0,0.0,1,-1.2,
+Mohsin Khan,LSG,0.2,2023,retained,0,Bowler,c33d8116,exact,Mohsin Khan,119.7,13.3,9.0,0.0,1.0,-1.2,2.0,-0.6,0.0,1,24.3,-29.0
+Simarjeet Singh,CSK,0.2,2023,retained,0,Bowler,30df8c66,exact,Simarjeet Singh,-7.3,-1.22,6.0,0.0,1.0,16.1,3.0,5.4,0.0,1,0.1,
+T Natarajan,SRH,4.0,2023,retained,0,Bowler,ce794613,exact,T Natarajan,11.8,1.07,11.0,-9.9,4.0,-46.1,4.0,-11.5,0.0,1,-1.6,-45.5
+Kuldeep Sen,RR,0.2,2023,retained,0,Bowler,2e78f685,register,KR Sen,-24.299999999999997,-3.47,7.0,0.0,1.0,-39.1,7.0,-5.6,0.0,1,-7.2,-10.6
+Kartik Tyagi,SRH,4.0,2023,retained,0,Bowler,5d2eea49,exact,Kartik Tyagi,-28.3,-14.15,2.0,-15.3,3.0,-19.4,2.0,-9.7,0.0,1,-2.2,-45.3
+Bhuvneshwar Kumar,SRH,4.2,2023,retained,0,Bowler,2e81a32d,register,B Kumar,4.800000000000001,0.34,14.0,-66.5,12.0,28.4,28.0,1.0,0.0,1,0.7,12.799999999999997
+Prasidh Krishna,RR,10.0,2023,retained,0,Bowler,85e0cf10,fuzzy,M Prasidh Krishna,-11.9,-0.7,17.0,-42.3,5.0,-43.9,4.0,-11.0,0.0,1,-7.9,
+Noor Ahmad,GT,0.3,2023,retained,1,Bowler,efc04be7,exact,Noor Ahmad,0.0,0.0,0.0,0.0,0.0,-31.2,4.0,-7.8,1.0,0,-4.2,54.2
+Josh Hazlewood,RCB,7.75,2023,retained,1,Bowler,03806cf8,register,JR Hazlewood,56.50000000000001,4.71,12.0,1.5,3.0,83.5,20.0,4.2,0.0,1,20.6,6.2
+Yash Dayal,GT,3.2,2023,retained,0,Bowler,7210d461,exact,Yash Dayal,-13.7,-1.52,9.0,0.0,1.0,-5.8,3.0,-1.9,0.0,1,-3.0,-63.4
+KC Cariappa,RR,0.3,2023,retained,0,Bowler,edb3d4f8,exact,KC Cariappa,0.0,0.0,0.0,0.0,4.0,75.3,9.0,8.4,1.0,0,4.4,
+Tilak Varma,MI,1.7,2023,retained,0,Batter,b0482a1d,exact,Tilak Varma,-13.1,-0.94,14.0,0.0,1.0,80.9,9.0,9.0,0.0,1,5.0,43.1
+Anukul Roy,KKR,0.2,2023,retained,0,Allrounder,e4cdf230,register,AS Roy,-10.5,-5.25,2.0,0.0,2.0,33.4,3.0,11.1,0.0,1,2.9,3.8
+Deepak Chahar,CSK,14.0,2023,retained,0,Bowler,23eeb873,surname,DL Chahar,0.0,0.0,0.0,-18.6,6.0,-47.2,9.0,-5.2,1.0,0,-6.5,38.9
+Ripal Patel,DC,0.2,2023,retained,0,Allrounder,60500956,register,RV Patel,2.2,2.2,1.0,-17.2,2.0,-9.7,9.0,-1.1,0.0,1,-4.0,-18.5
+Matthew Wade,GT,2.4,2023,retained,1,WK-Batter,afa7e784,register,MS Wade,-13.7,-1.37,10.0,0.0,2.0,86.1,28.0,3.1,0.0,1,5.3,
+Wriddhiman Saha,GT,1.9,2023,retained,0,WK-Batter,fe11caa6,register,WP Saha,-8.5,-0.77,11.0,-42.9,15.0,-6.9,5.0,-1.4,0.0,1,-5.5,-20.5
+Vicky Ostwal,DC,0.2,2023,retained,0,Allrounder,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.7,
+Ambati Rayudu,CSK,6.75,2023,retained,0,WK-Batter,70d205c9,surname,AT Rayudu,-16.7,-1.52,11.0,35.5,13.0,-4.3,4.0,-1.1,0.0,1,-1.5,-9.0
+Darshan Nalkande,GT,0.2,2023,retained,0,Bowler,cd8d2859,surname,DG Nalkande,-11.3,-5.65,2.0,0.0,1.0,55.7,11.0,5.1,0.0,1,4.5,-12.0
+Ishan Kishan,MI,15.25,2023,retained,0,WK-Batter,752f7486,exact,Ishan Kishan,-20.3,-1.45,14.0,16.9,7.0,69.2,15.0,4.6,0.0,1,3.3,19.8
+Mahipal Lomror,RCB,0.95,2023,retained,0,Allrounder,da934ee8,surname,MK Lomror,-2.8,-0.56,5.0,-0.6,5.0,2.1,6.0,0.4,0.0,1,-0.8,-10.399999999999999
+Dinesh Karthik,RCB,5.5,2023,retained,0,WK-Batter,c03f1114,register,KD Karthik,57.2,3.58,16.0,-6.4,15.0,22.0,21.0,1.0,0.0,1,16.7,-20.4
+Rajvardhan Hangargekar,CSK,1.5,2023,retained,0,Bowler,c3c92b42,register,RS Hangargekar,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.7,4.7
+Jonny Bairstow,PBKS,6.75,2023,retained,1,WK-Batter,abb83e27,register,JM Bairstow,34.2,3.11,11.0,30.1,4.0,14.3,6.0,2.4,0.0,1,11.5,
+Washington Sundar,SRH,8.75,2023,retained,0,Allrounder,f19ccfad,exact,Washington Sundar,-35.9,-4.49,8.0,-37.4,6.0,0.0,0.0,0.0,0.0,1,-9.9,-44.2
+Raj Bawa,PBKS,2.0,2023,retained,0,Bowler,ba6b2f91,surname,RA Bawa,-6.8,-3.4,2.0,0.0,1.0,0.0,0.0,0.0,0.0,1,-0.7,
+Manan Vohra,LSG,0.2,2023,retained,0,Batter,c03e2850,register,M Vohra,5.6,5.6,1.0,-5.6,8.0,38.0,5.0,7.6,0.0,1,-1.4,-5.1
+Nitish Rana,KKR,8.0,2023,retained,0,Allrounder,fb2d1dda,register,N Rana,21.7,1.55,14.0,-11.6,7.0,94.1,6.0,15.7,0.0,1,13.1,14.8
+Rinku Singh,KKR,0.55,2023,retained,0,Batter,0a509d6b,register,RK Singh,3.7,0.53,7.0,0.0,4.0,55.2,4.0,13.8,0.0,1,5.3,5.8
+Harshal Patel,RCB,10.75,2023,retained,0,Bowler,f986ca1a,surname,HV Patel,59.699999999999996,3.98,15.0,123.99999999999999,10.0,-103.4,26.0,-4.0,0.0,1,17.9,-48.0
+Krunal Pandya,LSG,8.25,2023,retained,0,Allrounder,5b8c830e,surname,KH Pandya,22.4,1.72,13.0,-66.6,7.0,28.0,9.0,3.1,0.0,1,3.7,-13.899999999999999
+Maheesh Theekshana,CSK,0.7,2023,retained,1,Bowler,f24c6701,initials,M Theekshana,44.6,4.96,9.0,0.0,1.0,35.7,20.0,1.8,0.0,1,13.0,3.5
+Mitchell Marsh,DC,6.5,2023,retained,1,Allrounder,3d8feaf8,register,MR Marsh,10.7,1.34,8.0,0.0,6.0,64.8,21.0,3.1,0.0,1,7.6,61.3
+Karn Sharma,RCB,0.5,2023,retained,0,Bowler,119678fd,register,KV Sharma,0.0,0.0,0.0,0.0,9.0,17.7,8.0,2.2,1.0,0,-0.5,-6.4
+Chetan Sakariya,DC,4.2,2023,retained,0,Bowler,2cdce1be,register,C Sakariya,5.7,1.9,3.0,-39.6,2.0,14.5,7.0,2.1,0.0,1,-2.1,-17.3
+Navdeep Saini,RR,2.6,2023,retained,0,Bowler,21d4e29b,exact,NA Saini,-10.8,-5.4,2.0,-33.0,4.0,-6.8,6.0,-1.1,0.0,1,-3.1,-9.3
+Lungi Ngidi,DC,0.5,2023,retained,1,Bowler,f834dcfc,register,L Ngidi,0.0,0.0,0.0,-15.7,3.0,50.5,11.0,4.6,1.0,0,1.5,
+Khaleel Ahmed,DC,5.25,2023,retained,0,Bowler,a2f46292,surname,KK Ahmed,55.1,5.51,10.0,-34.199999999999996,5.0,-2.5,2.0,-1.3,0.0,1,9.1,-12.5
+Jayant Yadav,GT,1.7,2023,retained,0,Allrounder,81049310,register,J Yadav,0.0,0.0,0.0,-25.4,6.0,3.1,5.0,0.6,1.0,0,-3.3,-2.1
+Vijay Shankar,GT,1.4,2023,retained,0,Allrounder,0994d0ae,register,V Shankar,-30.3,-7.58,4.0,-31.200000000000003,7.0,16.5,6.0,2.8,0.0,1,-4.8,34.2
+Liam Livingstone,PBKS,11.5,2023,retained,1,Allrounder,50c6bc2b,register,LS Livingstone,97.7,6.98,14.0,-8.6,3.0,-20.0,24.0,-0.8,0.0,1,23.2,2.1000000000000014
+David Willey,RCB,2.0,2023,retained,1,Allrounder,7f048519,surname,DJ Willey,-23.9,-5.98,4.0,0.0,2.0,76.9,28.0,2.8,0.0,1,3.9,1.200000000000001
+Marco Jansen,SRH,4.2,2023,retained,1,Allrounder,81c36ee9,register,M Jansen,-35.9,-4.49,8.0,1.7999999999999998,2.0,-18.3,1.0,-18.3,0.0,1,-9.6,-31.5
+Krishnappa Gowtham,LSG,0.9,2023,retained,0,Allrounder,90de905a,initials,K Gowtham,14.3,3.58,4.0,0.0,4.0,39.3,5.0,7.9,0.0,1,4.0,11.0
+Karan Sharma,LSG,0.2,2023,retained,0,Allrounder,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.7,
+Shivam Dube,CSK,4.0,2023,retained,0,Allrounder,a4e37e47,register,S Dube,10.8,0.98,11.0,-33.4,4.0,-15.9,7.0,-2.3,0.0,1,-0.4,42.1
+Mohd Arshad Khan,MI,0.2,2023,retained,0,Bowler,12314277,manual,Arshad Khan (2),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.7,-60.6
+Lalit Yadav,DC,0.65,2023,retained,0,Allrounder,ad427b5c,exact,Lalit Yadav,-44.0,-5.5,8.0,-19.7,2.0,-10.3,5.0,-2.1,0.0,1,-10.5,-43.0
+Baltej Singh,PBKS,0.2,2023,retained,0,Allrounder,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.7,
+Aiden Markram,SRH,2.6,2023,retained,1,Batter,6a26221c,register,AK Markram,-7.999999999999998,-0.67,12.0,-5.0,2.0,67.4,9.0,7.5,0.0,1,4.4,-37.7
+Kyle Mayers,LSG,0.5,2023,retained,1,Allrounder,73c18486,register,KR Mayers,0.0,0.0,0.0,0.0,0.0,109.8,30.0,3.7,1.0,0,8.0,3.8999999999999986
+Arjun Tendulkar,MI,0.3,2023,retained,0,Allrounder,44aac2f0,exact,Arjun Tendulkar,0.0,0.0,0.0,0.0,0.0,41.3,3.0,13.8,1.0,0,2.4,-3.8000000000000003
+Hrithik Shokeen,MI,0.2,2023,retained,0,Allrounder,0c9652b0,surname,HR Shokeen,-44.8,-8.96,5.0,0.0,1.0,1.5,1.0,1.5,0.0,1,-6.5,-52.0
+Kuldip Yadav,RR,0.2,2023,retained,0,Bowler,030f3089,initials,K Yadav,0.0,0.0,0.0,-11.4,1.0,0.0,0.0,0.0,1.0,0,-2.6,-7.1
+Wanindu Hasaranga,RCB,10.75,2023,retained,1,Allrounder,a97c8ec2,register,PWH de Silva,116.19999999999999,7.26,16.0,-31.3,2.0,118.8,17.0,7.0,0.0,1,36.7,-14.3
+Devdutt Padikkal,RR,7.75,2023,retained,0,Batter,2c25d4f5,register,D Padikkal,-18.4,-1.08,17.0,7.5,3.0,-2.4,5.0,-0.5,0.0,1,-2.0,-17.5
+David Miller,GT,3.0,2023,retained,1,Batter,d67d5f00,register,DA Miller,3.9,0.24,16.0,-21.9,10.0,119.4,20.0,6.0,0.0,1,10.3,-7.5
+Shimron Hetmyer,RR,8.5,2023,retained,1,Batter,48a1d7b7,surname,SO Hetmyer,7.7,0.51,15.0,46.2,4.0,24.4,20.0,1.2,0.0,1,9.3,3.4
+David Warner,DC,6.25,2023,retained,1,Batter,dcce6f09,register,DA Warner,65.8,5.48,12.0,-26.5,13.0,131.2,14.0,9.4,0.0,1,23.3,-24.8
+Mohammed Shami,GT,6.25,2023,retained,0,Bowler,8cf9814c,exact,Mohammed Shami,40.8,2.55,16.0,56.699999999999996,9.0,18.0,5.0,3.6,0.0,1,16.6,148.0
+Kagiso Rabada,PBKS,9.25,2023,retained,1,Bowler,e62dd25d,register,K Rabada,64.8,4.98,13.0,-22.3,5.0,-71.1,14.0,-5.1,0.0,1,9.6,-27.599999999999998
+Shreyas Iyer,KKR,12.25,2023,retained,0,Batter,85ec8e33,register,SS Iyer,21.6,1.54,14.0,-43.4,8.0,72.8,18.0,4.0,0.0,1,9.1,
+Faf du Plessis,RCB,7.0,2023,retained,1,Batter,3355b542,register,F du Plessis,-3.2,-0.2,16.0,63.3,10.0,103.4,9.0,11.5,0.0,1,13.2,76.2
+Shikhar Dhawan,PBKS,8.25,2023,retained,0,Batter,0a476045,register,S Dhawan,-15.9,-1.14,14.0,11.9,15.0,0.0,0.0,0.0,0.0,1,-2.6,6.8
+Quinton de Kock,LSG,6.75,2023,retained,1,WK-Batter,372455c4,register,Q de Kock,74.0,4.93,15.0,-15.4,9.0,85.3,22.0,3.9,0.0,1,24.6,3.5
+Trent Boult,RR,8.0,2023,retained,1,Bowler,a818c1be,register,TA Boult,-7.3,-0.46,16.0,-13.3,8.0,44.5,15.0,3.0,0.0,1,2.7,42.800000000000004
+Umran Malik,SRH,4.0,2023,retained,0,Bowler,81c08fa3,exact,Umran Malik,32.7,2.34,14.0,-17.0,2.0,-10.7,5.0,-2.1,0.0,1,6.9,-47.4
+Abdul Samad,SRH,4.0,2023,retained,0,Allrounder,8e514b4c,exact,Abdul Samad,-8.0,-4.0,2.0,1.0999999999999996,3.0,6.7,2.0,3.4,0.0,1,0.2,-25.0
+Ravichandran Ashwin,RR,5.0,2023,retained,0,Allrounder,495d42a5,initials,R Ashwin,-19.6,-1.15,17.0,-52.1,13.0,0.2,14.0,0.0,0.0,1,-6.4,48.7
+Mohammed Siraj,RCB,7.0,2023,retained,0,Bowler,2f49c897,exact,Mohammed Siraj,-173.0,-11.53,15.0,12.399999999999999,6.0,-8.8,6.0,-1.5,0.0,1,-38.9,114.39999999999999
+Glenn Maxwell,RCB,11.0,2023,retained,1,Allrounder,b681e71e,register,GJ Maxwell,84.3,6.48,13.0,36.3,10.0,68.1,35.0,2.0,0.0,1,29.1,93.1
+Virat Kohli,RCB,15.0,2023,retained,0,Batter,ba607b88,register,V Kohli,-35.4,-2.21,16.0,-8.4,15.0,48.8,17.0,2.9,0.0,1,-3.7,7.6
+Yashasvi Jaiswal,RR,4.0,2023,retained,0,Batter,6c19c6e5,surname,YBK Jaiswal,12.8,1.28,10.0,44.5,3.0,7.7,6.0,1.3,0.0,1,7.1,100.9
+Jos Buttler,RR,10.0,2023,retained,1,WK-Batter,99b75528,register,JC Buttler,112.9,6.64,17.0,48.7,7.0,124.9,14.0,8.9,0.0,1,42.1,1.6
+Sanju Samson,RR,14.0,2023,retained,0,WK-Batter,a4cc73aa,register,SV Samson,52.0,3.06,17.0,36.5,10.0,105.4,13.0,8.1,0.0,1,24.9,36.7
+Arshdeep Singh,PBKS,4.0,2023,retained,0,Bowler,244048f6,exact,Arshdeep Singh,-34.2,-2.44,14.0,46.5,4.0,12.7,18.0,0.7,0.0,1,-1.5,-22.0
+Suryakumar Yadav,MI,8.0,2023,retained,0,Batter,271f83cd,surname,SA Yadav,22.6,2.82,8.0,42.5,10.0,345.0,30.0,11.5,0.0,1,32.8,140.6
+Jasprit Bumrah,MI,12.0,2023,retained,0,Bowler,462411b3,register,JJ Bumrah,46.3,3.31,14.0,66.19999999999999,10.0,24.8,7.0,3.5,0.0,1,18.3,
+Akash Deep,RCB,0.2,2023,retained,0,Bowler,0a67aec0,exact,Akash Deep,-56.699999999999996,-11.34,5.0,0.0,1.0,16.3,6.0,2.7,0.0,1,-6.7,-14.9
+Rohit Sharma,MI,16.0,2023,retained,0,Batter,740742ef,register,RG Sharma,-5.5,-0.39,14.0,8.0,15.0,198.5,31.0,6.4,0.0,1,15.5,-10.2
+Dwaine Pretorius,CSK,0.5,2023,retained,1,Allrounder,11614d87,register,D Pretorius,-34.7,-5.78,6.0,0.0,1.0,-32.6,15.0,-2.2,0.0,1,-7.5,-5.1
+KL Rahul,LSG,17.0,2023,retained,0,WK-Batter,b17e2f24,exact,KL Rahul,20.5,1.46,14.0,66.1,9.0,62.9,16.0,3.9,0.0,1,15.7,-63.0
+Marcus Stoinis,LSG,9.2,2023,retained,1,Allrounder,d9273ee7,register,MP Stoinis,-9.0,-0.9,10.0,-44.6,7.0,115.7,23.0,5.0,0.0,1,4.7,38.1
+Sunil Narine,KKR,6.0,2023,retained,1,Allrounder,9d430b40,register,SP Narine,97.5,6.96,14.0,75.5,11.0,215.1,23.0,9.4,0.0,1,45.1,-14.500000000000002
+Venkatesh Iyer,KKR,8.0,2023,retained,0,Allrounder,a24be938,register,VR Iyer,-51.5,-4.29,12.0,21.0,2.0,102.2,14.0,7.3,0.0,1,-0.8,22.5
+Ravindra Jadeja,CSK,16.0,2023,retained,0,Allrounder,fe93fd9d,register,RA Jadeja,-51.8,-5.18,10.0,34.5,14.0,51.4,11.0,4.7,0.0,1,-4.4,69.30000000000001
+Varun Chakaravarthy,KKR,8.0,2023,retained,0,Bowler,5b7ab5a9,manual,CV Varun,-77.4,-7.04,11.0,68.89999999999999,4.0,-2.2,1.0,-2.2,0.0,1,-11.8,65.30000000000001
+Andre Russell,KKR,12.0,2023,retained,1,Allrounder,bbd41817,register,AD Russell,112.8,8.68,13.0,33.0,10.0,-92.1,16.0,-5.8,0.0,1,22.6,-17.6
+Shubman Gill,GT,8.0,2023,retained,0,Batter,b4b99816,exact,Shubman Gill,15.8,0.99,16.0,-14.4,5.0,3.4,6.0,0.6,0.0,1,4.8,109.8
+Rashid Khan,GT,15.0,2023,retained,1,Bowler,5f547c8b,exact,Rashid Khan,136.9,8.56,16.0,59.00000000000001,6.0,281.5,31.0,9.1,0.0,1,59.7,140.1
+Hardik Pandya,GT,15.0,2023,retained,0,Allrounder,dbe50b21,register,HH Pandya,12.399999999999999,0.83,15.0,-22.5,8.0,-3.7,21.0,-0.2,0.0,1,3.4,-59.8
+Anrich Nortje,DC,6.5,2023,retained,1,Bowler,acdc62f5,register,A Nortje,-13.9,-2.32,6.0,87.8,3.0,29.8,12.0,2.5,0.0,1,6.3,-36.9
+Prithvi Shaw,DC,7.5,2023,retained,0,Batter,8b3e9c7c,register,PP Shaw,55.6,5.56,10.0,112.2,5.0,88.8,7.0,12.7,0.0,1,27.2,-10.0
+MS Dhoni,CSK,12.0,2023,retained,0,WK-Batter,4a8a2e3b,exact,MS Dhoni,-45.1,-3.76,12.0,-30.5,15.0,0.0,0.0,0.0,0.0,1,-12.4,11.9
+Moeen Ali,CSK,8.0,2023,retained,1,Allrounder,bb351c23,register,MM Ali,61.5,6.15,10.0,52.800000000000004,5.0,102.7,30.0,3.4,0.0,1,25.9,36.7
+Ruturaj Gaikwad,CSK,6.0,2023,retained,0,Batter,45a43fe2,surname,RD Gaikwad,-0.1,-0.01,14.0,58.1,3.0,81.8,11.0,7.4,0.0,1,12.0,42.6
+Rishabh Pant,DC,16.0,2023,retained,0,WK-Batter,919a3be2,register,RR Pant,44.2,3.4,13.0,-1.1,7.0,38.7,19.0,2.0,0.0,1,14.6,
+Axar Patel,DC,9.0,2023,retained,0,Allrounder,2e171977,register,AR Patel,-26.5,-2.04,13.0,50.800000000000004,9.0,33.9,20.0,1.7,0.0,1,1.7,27.299999999999997
+Daryl Mitchell,CSK,14.0,2024,sold,1,All-Rounder,eade4650,register,DJ Mitchell,0.0,0.0,0.0,-39.3,1.0,137.3,33.0,4.2,1.0,0,8.5,-38.2
+Sameer Rizvi,CSK,8.4,2024,sold,0,Batter,f89d3b11,exact,Sameer Rizvi,0.0,0.0,0.0,0.0,0.0,14.0,4.0,3.5,1.0,0,-0.1,-14.8
+Shardul Thakur,CSK,4.0,2024,sold,0,All-Rounder,1abb78f8,register,SN Thakur,-20.200000000000003,-2.24,9.0,-70.0,8.0,0.0,0.0,0.0,0.0,1,-8.9,-62.8
+Mustafizur Rahman,CSK,2.0,2024,sold,1,Bowler,0a8fce53,exact,Mustafizur Rahman,-28.5,-14.25,2.0,8.100000000000001,6.0,-26.7,7.0,-3.8,0.0,1,-2.3,46.0
+Rachin Ravindra,CSK,1.8,2024,sold,1,All-Rounder,ba5e1069,register,R Ravindra,0.0,0.0,0.0,0.0,0.0,-42.8,12.0,-3.6,1.0,0,-5.8,24.1
+Avanish Rao Aravelly,CSK,0.2,2024,sold,0,Wicket-Keeper,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.2,
+Kumar Kushagra,DC,7.2,2024,sold,0,Wicket-Keeper,57ca01b3,exact,Kumar Kushagra,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.2,-7.4
+Jhye Richardson,DC,5.0,2024,sold,1,Bowler,1ee08e9a,register,JA Richardson,0.0,0.0,0.0,0.0,1.0,54.7,7.0,7.8,1.0,0,3.8,-16.2
+Harry Brook,DC,4.0,2024,sold,1,Batter,4ae1755b,surname,HC Brook,-26.2,-2.38,11.0,0.0,1.0,30.3,7.0,4.3,0.0,1,-1.6,
+Sumit Kumar,DC,1.0,2024,sold,0,All-Rounder,8998a68f,exact,Sumit Kumar,0.0,0.0,0.0,0.0,0.0,38.0,3.0,12.7,1.0,0,1.6,-37.0
+Shai Hope,DC,0.75,2024,sold,1,Wicket-Keeper,1fc6ef83,register,SD Hope,0.0,0.0,0.0,0.0,0.0,64.9,17.0,3.8,1.0,0,4.7,3.3
+Tristan Stubbs,DC,0.5,2024,sold,1,Wicket-Keeper,85b3fab2,register,T Stubbs,-13.499999999999998,-6.75,2.0,-3.7,2.0,14.9,15.0,1.0,0.0,1,-1.3,94.1
+Ricky Bhui,DC,0.2,2024,sold,0,Wicket-Keeper,b63e358a,register,RK Bhui,0.0,0.0,0.0,0.0,2.0,58.6,2.0,29.3,1.0,0,2.5,-9.8
+Swastik Chhikara,DC,0.2,2024,sold,0,Batter,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.2,
+Rasikh Dar,DC,0.2,2024,sold,0,Bowler,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.2,
+Spencer Johnson,GT,10.0,2024,sold,1,Bowler,83c3e8e3,surname,SH Johnson,0.0,0.0,0.0,0.0,0.0,-56.3,15.0,-3.8,1.0,0,-7.3,-13.7
+Shahrukh Khan,GT,7.4,2024,sold,0,All-Rounder,7dcb9bc9,register,M Shahrukh Khan,7.4,0.62,12.0,-32.3,3.0,7.5,3.0,2.5,0.0,1,-0.8,13.700000000000001
+Umesh Yadav,GT,5.8,2024,sold,0,Bowler,cc1e8c68,register,UT Yadav,-73.60000000000001,-9.2,8.0,66.5,13.0,-38.3,2.0,-19.1,0.0,1,-6.1,-4.299999999999999
+Robin Minz,GT,3.6,2024,sold,0,Wicket-Keeper,bafd0398,initials,R Minz,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.2,
+Sushant Mishra,GT,2.2,2024,sold,0,Bowler,92500ad5,surname,SS Mishra,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.2,
+Kartik Tyagi,GT,0.6,2024,sold,0,Bowler,5d2eea49,exact,Kartik Tyagi,-45.3,-15.1,3.0,-28.3,4.0,-11.0,4.0,-2.8,0.0,1,-6.6,-25.7
+Azmatullah Omarzai,GT,0.5,2024,sold,1,All-Rounder,8f6dd463,exact,Azmatullah Omarzai,0.0,0.0,0.0,0.0,0.0,10.7,6.0,1.8,1.0,0,-0.4,-12.3
+Manav Suthar,GT,0.2,2024,sold,0,Bowler,025c4400,surname,MJ Suthar,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.2,-15.1
+Mitchell Starc,KKR,24.75,2024,sold,1,Bowler,3fb19989,register,MA Starc,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1.0,0,-0.9,-5.199999999999999
+Mujeeb Rahman,KKR,2.0,2024,sold,1,Bowler,7d92277a,fuzzy,Mujeeb Ur Rahman,0.0,0.0,0.0,0.0,4.0,-73.1,21.0,-3.5,1.0,0,-8.8,
+Sherfane Rutherford,KKR,1.5,2024,sold,1,Batter,d014d5ac,register,SE Rutherford,0.0,0.0,0.0,-32.7,2.0,67.5,19.0,3.6,1.0,0,2.4,
+Gus Atkinson,KKR,1.0,2024,sold,1,Bowler,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.2,
+Manish Pandey,KKR,0.5,2024,sold,0,Batter,93b4fc78,register,MK Pandey,-40.9,-4.54,9.0,-12.2,16.0,-0.6,4.0,-0.2,0.0,1,-6.0,-3.3
+K.S. Bharat,KKR,0.5,2024,sold,0,Wicket-Keeper,44a89551,initials,KS Bharat,0.0,0.0,0.0,-0.5,2.0,-4.7,2.0,-2.4,1.0,0,-1.3,
+Chetan Sakariya,KKR,0.5,2024,sold,0,Bowler,2cdce1be,register,C Sakariya,-17.3,-8.65,2.0,5.7,3.0,25.3,1.0,25.3,0.0,1,-0.7,
+Angkrish Raghuvanshi,KKR,0.2,2024,sold,0,Batter,d7017798,initials,A Raghuvanshi,0.0,0.0,0.0,0.0,0.0,-6.2,3.0,-2.1,1.0,0,-1.7,11.0
+Ramandeep Singh,KKR,0.2,2024,sold,0,All-Rounder,be24ead0,exact,Ramandeep Singh,0.0,0.0,0.0,29.3,1.0,18.6,5.0,3.7,1.0,0,2.9,23.9
+Sakib Hussain,KKR,0.2,2024,sold,0,Bowler,280fff14,exact,Sakib Hussain,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.2,
+Shivam Mavi,LSG,6.4,2024,sold,0,Bowler,c38d3503,exact,Shivam Mavi,0.0,0.0,0.0,-62.5,4.0,1.9,6.0,0.3,1.0,0,-6.1,
+M. Siddharth,LSG,2.4,2024,sold,0,Bowler,cf0ccafa,initials,M Siddharth,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.2,-1.3
+David Willey,LSG,2.0,2024,sold,1,All-Rounder,7f048519,surname,DJ Willey,1.200000000000001,0.3,4.0,-23.9,3.0,21.9,17.0,1.3,0.0,1,-2.6,
+Ashton Turner,LSG,1.0,2024,sold,1,Batter,ff1e12a0,register,AJ Turner,0.0,0.0,0.0,0.0,1.0,51.6,30.0,1.7,1.0,0,3.2,-7.0
+Arshin Kulkarni,LSG,0.2,2024,sold,0,All-Rounder,2d140b79,surname,AA Kulkarni,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.2,-2.9
+Mohd. Arshad Khan,LSG,0.2,2024,sold,0,All-Rounder,12314277,manual,Arshad Khan (2),-60.6,-10.1,6.0,0.0,1.0,-29.6,2.0,-14.8,0.0,1,-10.2,-41.199999999999996
+Gerald Coetzee,MI,5.0,2024,sold,1,All-Rounder,3204c99f,register,G Coetzee,0.0,0.0,0.0,0.0,0.0,28.8,17.0,1.7,1.0,0,1.1,-17.599999999999998
+Nuwan Thushara,MI,4.8,2024,sold,1,Bowler,ee1b6c27,initials,N Thushara,0.0,0.0,0.0,0.0,0.0,-3.6,1.0,-3.6,1.0,0,-1.2,-5.1
+Dilshan Madushanka,MI,4.6,2024,sold,1,Bowler,de7d833e,initials,D Madushanka,0.0,0.0,0.0,0.0,0.0,-81.5,5.0,-16.3,1.0,0,-8.5,
+Mohammad Nabi,MI,1.5,2024,sold,1,All-Rounder,62af8546,exact,Mohammad Nabi,0.0,0.0,0.0,0.0,5.0,-42.3,9.0,-4.7,1.0,0,-4.9,-27.1
+Shreyas Gopal,MI,0.2,2024,sold,0,Bowler,7a8bd078,register,S Gopal,0.0,0.0,0.0,-10.4,8.0,0.0,0.0,0.0,1.0,0,-1.1,4.8
+Shivalik Sharma,MI,0.2,2024,sold,0,All-Rounder,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.2,
+Anshul Kamboj,MI,0.2,2024,sold,0,All-Rounder,fcc21ace,initials,A Kamboj,0.0,0.0,0.0,0.0,0.0,5.6,3.0,1.8,1.0,0,-0.8,-32.1
+Naman Dhir,MI,0.2,2024,sold,0,All-Rounder,fffa744b,exact,Naman Dhir,0.0,0.0,0.0,0.0,0.0,8.3,3.0,2.8,1.0,0,-0.6,-8.599999999999998
+Harshal Patel,PBKS,11.75,2024,sold,0,All-Rounder,f986ca1a,surname,HV Patel,-48.0,-3.69,13.0,59.699999999999996,11.0,-40.1,5.0,-8.0,0.0,1,-4.5,59.89999999999999
+Rilee Rossouw,PBKS,8.0,2024,sold,1,Batter,cad00a4d,register,RR Rossouw,12.7,1.41,9.0,0.0,3.0,173.6,40.0,4.3,0.0,1,17.7,41.8
+Chris Woakes,PBKS,4.2,2024,sold,1,All-Rounder,4c5d73db,register,CR Woakes,0.0,0.0,0.0,0.0,3.0,-27.0,19.0,-1.4,1.0,0,-4.2,
+Tanay Thyagarajann,PBKS,0.2,2024,sold,0,All-Rounder,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.2,
+Vishwanath Pratap Singh,PBKS,0.2,2024,sold,0,All-Rounder,d718440b,manual,V Pratap Singh,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0,-1.0,
+Ashutosh Sharma,PBKS,0.2,2024,sold,0,All-Rounder,84d9c311,exact,Ashutosh Sharma,0.0,0.0,0.0,0.0,0.0,3.7,2.0,1.8,1.0,0,-1.0,7.2
+Shashank Singh,PBKS,0.2,2024,sold,0,Batter,26989d80,exact,Shashank Singh,0.0,0.0,0.0,-11.700000000000001,1.0,-0.2,3.0,-0.1,1.0,0,-2.2,40.3
+Prince Choudhary,PBKS,0.2,2024,sold,0,Bowler,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.2,
+Rovman Powell,RR,7.4,2024,sold,1,Batter,650d5e49,initials,R Powell,-2.0000000000000004,-0.67,3.0,2.5,2.0,133.0,35.0,3.8,0.0,1,10.0,-9.9
+Shubham Dubey,RR,5.8,2024,sold,0,Batter,6b2ff18f,register,SB Dubey,0.0,0.0,0.0,0.0,0.0,1.3,2.0,0.7,1.0,0,-1.2,4.3
+Nandre Burger,RR,0.5,2024,sold,1,Bowler,465aa633,initials,N Burger,0.0,0.0,0.0,0.0,0.0,-69.8,5.0,-14.0,1.0,0,-7.4,36.1
+Tom Kohler-Cadmore,RR,0.4,2024,sold,1,Wicket-Keeper,f836b33d,initials,T Kohler-Cadmore,0.0,0.0,0.0,0.0,0.0,171.2,38.0,4.5,1.0,0,15.2,-32.0
+Abid Mushtaq,RR,0.2,2024,sold,0,All-Rounder,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.2,
+Alzarri Joseph,RCB,11.5,2024,sold,1,Bowler,b0946605,register,AS Joseph,-29.299999999999997,-4.19,7.0,-36.6,3.0,-39.2,23.0,-1.7,0.0,1,-12.8,-42.5
+Yash Dayal,RCB,5.0,2024,sold,0,Bowler,7210d461,exact,Yash Dayal,-63.4,-12.68,5.0,-13.7,2.0,29.7,4.0,7.4,0.0,1,-6.5,23.5
+Lockie Ferguson,RCB,2.0,2024,sold,1,Bowler,2f9d0389,register,LH Ferguson,-41.2,-13.73,3.0,-47.1,6.0,-114.7,12.0,-9.6,0.0,1,-18.5,-14.5
+Tom Curran,RCB,1.5,2024,sold,1,All-Rounder,e86754b2,register,TK Curran,0.0,0.0,0.0,0.0,3.0,-14.4,31.0,-0.5,1.0,0,-3.4,
+Saurav Chuahan,RCB,0.2,2024,sold,0,Batter,9e7225b0,fuzzy,Saurav Chauhan,0.0,0.0,0.0,0.0,0.0,31.0,4.0,7.8,1.0,0,1.3,-7.4
+Swapnil Singh,RCB,0.2,2024,sold,0,All-Rounder,983f2f61,exact,Swapnil Singh,-11.3,-5.65,2.0,0.0,3.0,0.0,0.0,0.0,0.0,1,-2.0,25.3
+Pat Cummins,SRH,20.5,2024,sold,1,All-Rounder,ded9240e,register,PJ Cummins,0.0,0.0,0.0,-6.0,6.0,0.0,0.0,0.0,1.0,0,-1.0,-15.3
+Travis Head,SRH,6.8,2024,sold,1,Batter,12b610c2,register,TM Head,0.0,0.0,0.0,0.0,2.0,22.5,7.0,3.2,1.0,0,0.9,113.19999999999999
+Jaydev Unadkat,SRH,1.6,2024,sold,0,Bowler,1e66c162,register,JD Unadkat,-46.4,-15.47,3.0,-20.6,14.0,25.8,4.0,6.4,0.0,1,-1.7,-65.8
+Wanindu Hasaranga,SRH,1.5,2024,sold,1,All-Rounder,a97c8ec2,register,PWH de Silva,-14.3,-1.79,8.0,116.19999999999999,3.0,62.1,16.0,3.9,0.0,1,12.8,
+Jhathavedh Subramanyan,SRH,0.2,2024,sold,0,Bowler,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-1.2,
+Akash Singh,SRH,0.2,2024,sold,0,Bowler,b483905d,exact,Akash Singh,-22.1,-3.68,6.0,0.0,2.0,0.0,0.0,0.0,0.0,1,-4.1,
+Virat Kohli,RCB,21.0,2025,retained,0,BAT,ba607b88,register,V Kohli,32.2,2.15,15.0,7.6,17.0,2.1,7.0,0.3,0.0,1,8.3,-19.3
+Rajat Patidar,RCB,11.0,2025,retained,0,BAT,c740ea83,register,RM Patidar,74.1,5.7,13.0,0.0,3.0,0.0,0.0,0.0,0.0,1,9.0,-13.8
+Yash Dayal,RCB,5.0,2025,retained,0,BOWL,7210d461,exact,Yash Dayal,23.5,1.68,14.0,-63.4,3.0,-24.9,1.0,-24.9,0.0,1,-4.3,-24.4
+Jasprit Bumrah,MI,18.0,2025,retained,0,BOWL,462411b3,register,JJ Bumrah,192.0,14.77,13.0,0.0,11.0,99.4,7.0,14.2,0.0,1,33.4,168.60000000000002
+Suryakumar Yadav,MI,16.35,2025,retained,0,BAT,271f83cd,surname,SA Yadav,45.4,4.13,11.0,140.6,12.0,210.6,20.0,10.5,0.0,1,41.6,79.5
+Hardik Pandya,MI,16.35,2025,retained,0,AR,dbe50b21,register,HH Pandya,-59.6,-4.58,13.0,-59.8,10.0,59.5,12.0,5.0,0.0,1,-8.4,21.5
+Rohit Sharma,MI,16.3,2025,retained,0,BAT,740742ef,register,RG Sharma,7.2,0.51,14.0,-10.2,17.0,82.9,7.0,11.8,0.0,1,8.8,0.1
+Tilak Varma,MI,8.0,2025,retained,0,AR,b0482a1d,exact,Tilak Varma,3.8000000000000003,0.29,13.0,43.1,3.0,13.1,5.0,2.6,0.0,1,6.3,-30.6
+Heinrich Klaasen,SRH,23.0,2025,retained,1,BAT,235c2bb6,register,H Klaasen,54.3,3.62,15.0,83.1,4.0,154.2,29.0,5.3,0.0,1,32.2,59.2
+Pat Cummins,SRH,18.0,2025,retained,1,AR,ded9240e,register,PJ Cummins,-15.3,-0.96,16.0,0.0,7.0,-81.7,12.0,-6.8,0.0,1,-7.0,43.2
+Abhishek Sharma,SRH,14.0,2025,retained,0,AR,f29185a1,exact,Abhishek Sharma,150.79999999999998,9.42,16.0,-26.599999999999998,7.0,8.5,11.0,0.8,0.0,1,19.6,58.9
+Travis Head,SRH,14.0,2025,retained,1,BAT,12b610c2,register,TM Head,113.19999999999999,7.55,15.0,0.0,3.0,327.4,26.0,12.6,0.0,1,44.9,30.6
+Nitish Kumar Reddy,SRH,6.0,2025,retained,0,AR,aad0c365,surname,Nithish Kumar Reddy,-49.1,-4.46,11.0,-24.7,2.0,27.8,3.0,9.3,0.0,1,-8.3,-44.5
+Ruturaj Gaikwad,CSK,18.0,2025,retained,0,BAT,45a43fe2,surname,RD Gaikwad,-28.0,-2.0,14.0,42.6,5.0,97.9,7.0,14.0,0.0,1,9.5,1.4
+Ravindra Jadeja,CSK,18.0,2025,retained,0,AR,fe93fd9d,register,RA Jadeja,-32.1,-2.29,14.0,69.30000000000001,16.0,-48.6,8.0,-6.1,0.0,1,2.8,-30.299999999999997
+Matheesha Pathirana,CSK,13.0,2025,retained,1,BOWL,64839cb3,initials,M Pathirana,100.1,16.68,6.0,85.2,3.0,-1.7,17.0,-0.1,0.0,1,16.1,-35.9
+Shivam Dube,CSK,12.0,2025,retained,0,AR,a4e37e47,register,S Dube,25.2,1.8,14.0,42.1,6.0,-7.4,11.0,-0.7,0.0,1,8.6,-74.5
+MS Dhoni,CSK,4.0,2025,retained,0,BAT,4a8a2e3b,exact,MS Dhoni,34.2,3.11,11.0,11.9,17.0,0.0,0.0,0.0,0.0,1,7.0,-44.9
+Axar Patel,DC,16.5,2025,retained,0,AR,2e171977,register,AR Patel,0.20000000000000284,0.01,14.0,27.299999999999997,11.0,22.3,14.0,1.6,0.0,1,7.1,-14.0
+Kuldeep Yadav,DC,13.25,2025,retained,0,BOWL,8d2c70ad,exact,Kuldeep Yadav,28.999999999999996,2.64,11.0,-31.4,8.0,72.6,6.0,12.1,0.0,1,5.3,81.6
+Tristan Stubbs,DC,10.0,2025,retained,1,BAT,85b3fab2,register,T Stubbs,94.1,7.24,13.0,-13.499999999999998,3.0,69.7,25.0,2.8,0.0,1,17.1,-38.599999999999994
+Abishek Porel,DC,4.0,2025,retained,0,BAT,ad3b6e95,exact,Abishek Porel,25.2,2.1,12.0,-12.1,2.0,0.0,0.0,0.0,0.0,1,0.8,-3.9
+Rinku Singh,KKR,13.0,2025,retained,0,BAT,0a509d6b,register,RK Singh,-7.4,-0.67,11.0,5.8,6.0,131.6,15.0,8.8,0.0,1,11.0,-0.7
+Varun Chakravarthy,KKR,12.0,2025,retained,0,AR,5b7ab5a9,manual,CV Varun,115.3,8.24,14.0,65.30000000000001,6.0,19.4,3.0,6.4,0.0,1,24.4,108.0
+Sunil Narine,KKR,12.0,2025,retained,1,BOWL,9d430b40,register,SP Narine,229.6,16.4,14.0,-14.500000000000002,13.0,103.2,23.0,4.5,0.0,1,39.7,80.3
+Andre Russell,KKR,12.0,2025,retained,1,AR,bbd41817,register,AD Russell,108.8,7.77,14.0,-17.6,12.0,58.0,36.0,1.6,0.0,1,20.2,-18.0
+Harshit Rana,KKR,4.0,2025,retained,0,BOWL,77b1aa15,exact,Harshit Rana,79.2,7.2,11.0,5.5,3.0,0.0,0.0,0.0,0.0,1,9.1,-36.6
+Ramandeep Singh,KKR,4.0,2025,retained,0,AR,be24ead0,exact,Ramandeep Singh,23.9,2.66,9.0,0.0,2.0,-2.1,1.0,-2.1,0.0,1,0.8,-9.5
+Sanju Samson,RR,18.0,2025,retained,0,BAT,a4cc73aa,register,SV Samson,18.7,1.25,15.0,36.7,12.0,71.5,8.0,8.9,0.0,1,14.6,-16.0
+Yashasvi Jaiswal,RR,18.0,2025,retained,0,AR,6c19c6e5,surname,YBK Jaiswal,24.0,1.6,15.0,100.9,5.0,136.5,13.0,10.5,0.0,1,27.6,35.6
+Riyan Parag,RR,14.0,2025,retained,0,AR,04a418e8,register,R Parag,-4.8,-0.34,14.0,-17.7,6.0,4.8,10.0,0.5,0.0,1,-1.5,23.7
+Dhruv Jurel,RR,14.0,2025,retained,0,BAT,bcf325d2,exact,Dhruv Jurel,-28.9,-2.63,11.0,14.2,2.0,-9.2,1.0,-9.2,0.0,1,-2.9,2.5
+Shimron Hetmyer,RR,11.0,2025,retained,1,BAT,48a1d7b7,surname,SO Hetmyer,-0.6,-0.07,9.0,3.4,6.0,156.9,28.0,5.6,0.0,1,14.1,-25.1
+Sandeep Sharma,RR,4.0,2025,retained,0,BOWL,ce820073,exact,Sandeep Sharma,66.9,6.69,10.0,-26.9,12.0,0.0,0.0,0.0,0.0,1,4.8,-37.800000000000004
+Rashid Khan,GT,18.0,2025,retained,1,BOWL,5f547c8b,exact,Rashid Khan,-5.0,-0.42,12.0,140.1,8.0,104.0,7.0,14.9,0.0,1,24.4,-83.80000000000001
+Shubman Gill,GT,16.5,2025,retained,0,BAT,b4b99816,exact,Shubman Gill,-2.0,-0.17,12.0,109.8,7.0,32.9,9.0,3.6,0.0,1,15.7,25.0
+Sai Sudharsan,GT,8.5,2025,retained,0,AR,d5130a30,fuzzy,B Sai Sudharsan,-17.7,-1.48,12.0,4.5,3.0,0.0,0.0,0.0,0.0,1,-2.4,31.1
+Rahul Tewatia,GT,4.0,2025,retained,0,AR,39a2dfa8,initials,R Tewatia,-23.3,-2.59,9.0,-3.1,10.0,0.0,0.0,0.0,0.0,1,-3.4,0.2
+M Shahrukh Khan,GT,4.0,2025,retained,0,AR,7dcb9bc9,exact,M Shahrukh Khan,13.700000000000001,1.96,7.0,7.4,4.0,0.0,0.0,0.0,0.0,1,-0.0,25.400000000000002
+Nicholas Pooran,LSG,21.0,2025,retained,1,BAT,3241e3fd,register,N Pooran,62.5,4.46,14.0,51.8,6.0,338.9,48.0,7.1,0.0,1,46.9,117.8
+Ravi Bishnoi,LSG,11.0,2025,retained,0,BOWL,df064e1a,exact,Ravi Bishnoi,-22.0,-1.57,14.0,35.5,5.0,43.1,14.0,3.1,0.0,1,5.8,-91.4
+Mayank Yadav,LSG,11.0,2025,retained,0,BOWL,b1ad996b,surname,MP Yadav,60.0,15.0,4.0,0.0,1.0,19.4,4.0,4.8,0.0,1,0.1,-26.9
+Mohsin Khan,LSG,4.0,2025,retained,0,BOWL,c33d8116,exact,Mohsin Khan,-36.0,-3.6,10.0,-29.0,3.0,19.1,1.0,19.1,0.0,1,-9.1,
+Ayush Badoni,LSG,4.0,2025,retained,0,AR,872b03f7,register,A Badoni,-47.1,-3.92,12.0,-16.3,3.0,-10.1,1.0,-10.1,0.0,1,-8.4,3.6000000000000014
+Shashank Singh,PBKS,5.5,2025,retained,0,AR,26989d80,exact,Shashank Singh,40.3,2.88,14.0,0.0,2.0,0.0,0.0,0.0,0.0,1,5.0,-28.1
+Prabhsimran Singh,PBKS,4.0,2025,retained,0,BAT,9418198b,register,P Simran Singh,22.6,1.61,14.0,29.5,6.0,4.2,3.0,1.4,0.0,1,7.3,45.2
+Jos Buttler,GT,15.75,2025,sold,1,BAT,99b75528,register,JC Buttler,-23.2,-2.11,11.0,1.6,9.0,186.7,25.0,7.5,0.0,1,14.7,38.1
+Shreyas Iyer,PBKS,26.75,2025,sold,0,BAT,85ec8e33,register,SS Iyer,-5.9,-0.42,14.0,0.0,9.0,10.0,2.0,5.0,0.0,1,0.7,79.5
+Rishabh Pant,LSG,27.0,2025,sold,0,BAT,919a3be2,register,RR Pant,21.1,1.62,13.0,0.0,8.0,25.7,9.0,2.9,0.0,1,5.6,-37.6
+Kagiso Rabada,GT,10.75,2025,sold,1,BOWL,e62dd25d,register,K Rabada,5.000000000000001,0.45,11.0,-27.599999999999998,7.0,-17.7,19.0,-0.9,0.0,1,-3.7,-53.900000000000006
+Arshdeep Singh,PBKS,18.0,2025,sold,0,BOWL,244048f6,exact,Arshdeep Singh,15.900000000000002,1.14,14.0,-22.0,6.0,27.8,20.0,1.4,0.0,1,3.1,72.2
+Mitchell Starc,DC,11.75,2025,sold,1,BOWL,3fb19989,register,MA Starc,-5.199999999999999,-0.4,13.0,0.0,3.0,-58.1,7.0,-8.3,0.0,1,-5.2,-4.6
+Yuzvendra Chahal,PBKS,18.0,2025,sold,0,BOWL,57ee1fde,register,YS Chahal,-9.7,-0.65,15.0,78.5,12.0,0.0,0.0,0.0,0.0,1,9.9,12.6
+Liam Livingstone,RCB,8.75,2025,sold,1,AR,50c6bc2b,register,LS Livingstone,7.0,1.0,7.0,2.1000000000000014,5.0,60.2,29.0,2.1,0.0,1,5.4,-16.0
+David Miller,LSG,7.5,2025,sold,1,BAT,d67d5f00,register,DA Miller,-4.2,-0.47,9.0,-7.5,12.0,-9.7,35.0,-0.3,0.0,1,-0.8,-39.0
+KL Rahul,DC,14.0,2025,sold,0,BAT,b17e2f24,exact,KL Rahul,-40.2,-2.87,14.0,-63.0,11.0,0.0,0.0,0.0,0.0,1,-11.3,-2.8
+Mohammed Shami,SRH,10.0,2025,sold,0,BOWL,8cf9814c,exact,Mohammed Shami,0.0,0.0,0.0,148.0,10.0,0.0,0.0,0.0,1.0,0,18.7,-78.3
+Mohammed Siraj,GT,12.25,2025,sold,0,BOWL,2f49c897,exact,Mohammed Siraj,6.6,0.47,14.0,114.39999999999999,8.0,-27.4,8.0,-3.4,0.0,1,13.4,17.0
+Harry Brook,DC,6.25,2025,sold,1,BAT,4ae1755b,surname,HC Brook,0.0,0.0,0.0,-26.2,1.0,55.8,11.0,5.1,1.0,0,1.5,
+Devon Conway,CSK,6.25,2025,sold,1,BAT,df5a6881,register,DP Conway,0.0,0.0,0.0,7.7,2.0,41.3,15.0,2.8,1.0,0,4.8,-22.1
+Jake Fraser-McGurk,DC,9.0,2025,sold,1,BAT,9b6e1b3f,register,J Fraser-McGurk,123.2,13.69,9.0,0.0,1.0,103.6,22.0,4.7,0.0,1,21.3,-22.8
+Aiden Markram,LSG,2.0,2025,sold,1,BAT,6a26221c,register,AK Markram,-42.6,-3.87,11.0,-37.7,4.0,-16.6,24.0,-0.7,0.0,1,-10.9,5.999999999999999
+Devdutt Padikkal,RCB,2.0,2025,sold,0,BAT,2c25d4f5,register,D Padikkal,-39.0,-5.57,7.0,-17.5,5.0,0.0,0.0,0.0,0.0,1,-7.7,2.9
+Rahul Tripathi,CSK,3.4,2025,sold,0,BAT,77255a9e,surname,RA Tripathi,-2.1,-0.35,6.0,-20.8,8.0,0.0,0.0,0.0,0.0,1,-4.4,-29.6
+Ravichandran Ashwin,CSK,9.75,2025,sold,0,AR,495d42a5,initials,R Ashwin,-55.4,-3.96,14.0,48.7,15.0,0.0,0.0,0.0,0.0,1,0.6,-22.6
+Venkatesh Iyer,KKR,23.75,2025,sold,0,AR,a24be938,register,VR Iyer,1.8999999999999986,0.15,13.0,22.5,4.0,0.0,0.0,0.0,0.0,1,2.7,-11.8
+Mitchell Marsh,LSG,3.4,2025,sold,1,AR,3d8feaf8,register,MR Marsh,-36.8,-9.2,4.0,61.3,8.0,82.5,14.0,5.9,0.0,1,10.9,55.6
+Glenn Maxwell,PBKS,4.2,2025,sold,1,AR,b681e71e,register,GJ Maxwell,20.6,2.29,9.0,93.1,12.0,195.0,30.0,6.5,0.0,1,31.5,-9.5
+Harshal Patel,SRH,8.0,2025,sold,0,AR,f986ca1a,surname,HV Patel,59.89999999999999,4.28,14.0,-48.0,12.0,0.0,0.0,0.0,0.0,1,3.6,-12.700000000000001
+Rachin Ravindra,CSK,4.0,2025,sold,1,AR,ba5e1069,register,R Ravindra,24.1,2.41,10.0,0.0,1.0,162.2,12.0,13.5,0.0,1,15.0,-33.0
+Marcus Stoinis,PBKS,11.0,2025,sold,1,AR,d9273ee7,register,MP Stoinis,2.6,0.19,14.0,38.1,9.0,22.3,38.0,0.6,0.0,1,9.4,-50.800000000000004
+Quinton de Kock,KKR,3.6,2025,sold,1,BAT,372455c4,register,Q de Kock,-22.6,-2.05,11.0,3.5,11.0,144.5,47.0,3.1,0.0,1,12.9,-25.4
+Rahmanullah Gurbaz,KKR,2.0,2025,sold,1,BAT,0bacade8,exact,Rahmanullah Gurbaz,-5.6,-2.8,2.0,-4.8,2.0,88.5,17.0,5.2,0.0,1,4.1,-5.9
+Ishan Kishan,SRH,11.25,2025,sold,0,BAT,752f7486,exact,Ishan Kishan,3.8,0.27,14.0,19.8,9.0,26.4,3.0,8.8,0.0,1,5.5,-1.7
+Phil Salt,RCB,11.5,2025,sold,1,BAT,3d284ca3,surname,PD Salt,85.0,7.08,12.0,32.9,2.0,276.5,30.0,9.2,0.0,1,39.0,59.4
+Jitesh Sharma,RCB,11.0,2025,sold,0,BAT,800d2d97,manual,JM Sharma,-25.4,-2.12,12.0,25.4,3.0,14.3,4.0,3.6,0.0,1,0.2,24.8
+Khaleel Ahmed,CSK,4.8,2025,sold,0,BOWL,a2f46292,surname,KK Ahmed,20.3,1.45,14.0,-12.5,7.0,-19.0,4.0,-4.8,0.0,1,0.7,22.0
+Trent Boult,MI,12.5,2025,sold,1,BOWL,a818c1be,register,TA Boult,56.400000000000006,3.76,15.0,42.800000000000004,10.0,36.9,24.0,1.5,0.0,1,18.2,83.4
+Josh Hazlewood,RCB,12.5,2025,sold,1,BOWL,03806cf8,register,JR Hazlewood,0.0,0.0,0.0,6.2,4.0,-20.5,10.0,-2.0,1.0,0,-0.4,124.1
+Avesh Khan,LSG,9.75,2025,sold,0,BOWL,eef2536f,exact,Avesh Khan,17.7,1.18,15.0,-32.0,8.0,-24.5,6.0,-4.1,0.0,1,-1.9,-51.7
+Prasidh Krishna,GT,9.5,2025,sold,0,BOWL,85e0cf10,fuzzy,M Prasidh Krishna,0.0,0.0,0.0,0.0,5.0,-74.6,3.0,-24.9,1.0,0,-3.9,139.7
+T Natarajan,DC,10.75,2025,sold,0,BOWL,ce794613,exact,T Natarajan,57.0,4.07,14.0,-45.5,6.0,0.0,0.0,0.0,0.0,1,2.5,-15.4
+Anrich Nortje,KKR,6.5,2025,sold,1,BOWL,acdc62f5,register,A Nortje,-91.7,-15.28,6.0,-36.9,5.0,-19.8,22.0,-0.9,0.0,1,-14.9,-27.0
+Noor Ahmad,CSK,10.0,2025,sold,1,BOWL,efc04be7,exact,Noor Ahmad,-11.0,-1.1,10.0,54.2,2.0,309.0,22.0,14.0,0.0,1,31.2,123.8
+Rahul Chahar,SRH,3.2,2025,sold,0,BOWL,2ed569a0,surname,RD Chahar,5.7,0.63,9.0,-37.1,7.0,0.0,0.0,0.0,0.0,1,-4.7,-2.7
+Wanindu Hasaranga,RR,5.25,2025,sold,1,BOWL,a97c8ec2,register,PWH de Silva,0.0,0.0,0.0,-14.3,3.0,217.2,25.0,8.7,1.0,0,18.2,-18.0
+Maheesh Theekshana,RR,4.4,2025,sold,1,BOWL,f24c6701,initials,M Theekshana,2.1,0.42,5.0,3.5,3.0,137.0,35.0,3.9,0.0,1,11.1,-59.4
+Adam Zampa,SRH,2.4,2025,sold,1,BOWL,14f96089,register,A Zampa,0.0,0.0,0.0,6.399999999999999,4.0,-86.1,26.0,-3.3,1.0,0,-5.5,-24.1
+Abhinav Manohar,SRH,3.2,2025,sold,0,BAT,0890552f,register,A Manohar,-14.0,-7.0,2.0,-6.2,3.0,0.0,0.0,0.0,0.0,1,-3.4,-35.5
+Karun Nair,DC,0.5,2025,sold,0,BAT,944533a5,register,KK Nair,0.0,0.0,0.0,0.0,9.0,0.0,0.0,0.0,1.0,0,1.0,27.4
+Angkrish Raghuvanshi,KKR,3.0,2025,sold,0,BAT,d7017798,initials,A Raghuvanshi,11.0,1.57,7.0,0.0,1.0,0.0,0.0,0.0,0.0,1,-1.7,-25.2
+Atharva Taide,SRH,0.3,2025,sold,0,BAT,1ac746c8,exact,Atharva Taide,0.8999999999999999,0.45,2.0,10.8,2.0,0.0,0.0,0.0,0.0,1,-2.9,-0.6
+Nehal Wadhera,PBKS,4.2,2025,sold,0,BAT,d1a60072,initials,N Wadhera,-14.7,-2.45,6.0,5.6,2.0,10.2,3.0,3.4,0.0,1,-2.7,-7.6
+Harpreet Brar,PBKS,1.5,2025,sold,0,AR,c05edf8e,exact,Harpreet Brar,-17.8,-1.37,13.0,18.400000000000002,6.0,4.1,3.0,1.4,0.0,1,0.4,43.599999999999994
+Naman Dhir,MI,5.25,2025,sold,0,AR,fffa744b,exact,Naman Dhir,-8.599999999999998,-1.23,7.0,0.0,1.0,-1.6,1.0,-1.6,0.0,1,-3.4,29.0
+Mahipal Lomror,GT,1.7,2025,sold,0,AR,da934ee8,surname,MK Lomror,3.0999999999999996,0.31,10.0,-10.399999999999999,7.0,0.0,0.0,0.0,0.0,1,-1.5,
+Sameer Rizvi,DC,0.95,2025,sold,0,AR,f89d3b11,exact,Sameer Rizvi,-14.8,-2.96,5.0,0.0,1.0,-2.0,1.0,-2.0,0.0,1,-4.2,2.1
+Abdul Samad,LSG,4.2,2025,sold,0,AR,8e514b4c,exact,Abdul Samad,10.2,0.85,12.0,-25.0,5.0,0.0,0.0,0.0,0.0,1,-2.1,10.2
+Vijay Shankar,CSK,1.2,2025,sold,0,AR,0994d0ae,register,V Shankar,-28.5,-4.07,7.0,34.2,9.0,0.0,0.0,0.0,0.0,1,0.1,-19.4
+Ashutosh Sharma,DC,3.8,2025,sold,0,AR,84d9c311,exact,Ashutosh Sharma,7.2,0.8,9.0,0.0,1.0,0.0,0.0,0.0,0.0,1,-1.3,-0.3
+Nishant Sindhu,GT,0.3,2025,sold,0,AR,3cea23da,initials,N Sindhu,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,
+Aryan Juyal,LSG,0.3,2025,sold,0,BAT,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,
+Kumar Kushagra,GT,0.65,2025,sold,0,BAT,57ca01b3,exact,Kumar Kushagra,-7.4,-2.47,3.0,0.0,1.0,0.0,0.0,0.0,0.0,1,-3.9,
+Robin Minz,MI,0.65,2025,sold,0,BAT,bafd0398,initials,R Minz,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,-15.7
+Anuj Rawat,GT,0.3,2025,sold,0,BAT,c8f5f961,exact,Anuj Rawat,-20.3,-4.06,5.0,-16.8,4.0,4.9,1.0,4.9,0.0,1,-6.1,
+Luvnith Sisodia,KKR,0.3,2025,sold,0,BAT,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,
+Vishnu Vinod,PBKS,0.95,2025,sold,0,BAT,0494fa6e,exact,Vishnu Vinod,0.0,0.0,0.0,-6.4,2.0,1.3,1.0,1.3,1.0,0,-1.0,
+Vaibhav Arora,KKR,1.8,2025,sold,0,BOWL,7c3b3b78,surname,VG Arora,33.099999999999994,3.31,10.0,0.39999999999999997,3.0,0.0,0.0,0.0,0.0,1,2.5,13.399999999999999
+Rasikh Salam,RCB,6.0,2025,sold,0,BOWL,b8527c3d,exact,Rasikh Salam,-43.7,-5.46,8.0,0.0,3.0,0.0,0.0,0.0,0.0,1,-6.5,-21.7
+Akash Madhwal,RR,1.2,2025,sold,0,BOWL,4bd09374,exact,Akash Madhwal,-43.1,-8.62,5.0,69.6,2.0,0.0,0.0,0.0,0.0,1,2.3,-42.4
+Mohit Sharma,DC,2.2,2025,sold,0,BOWL,759ac88f,register,MM Sharma,-65.19999999999999,-5.93,11.0,161.1,10.0,0.0,0.0,0.0,0.0,1,11.4,-83.6
+Simarjeet Singh,SRH,1.5,2025,sold,0,BOWL,30df8c66,exact,Simarjeet Singh,3.5,0.88,4.0,0.0,2.0,0.0,0.0,0.0,0.0,1,-3.4,-63.3
+Yash Thakur,PBKS,1.6,2025,sold,0,BOWL,4b31f3a3,exact,Yash Thakur,-63.6,-6.36,10.0,26.2,2.0,0.0,0.0,0.0,0.0,1,-5.8,-26.2
+Vijaykumar Vyshak,PBKS,1.8,2025,sold,0,BOWL,54e52590,exact,Vijaykumar Vyshak,-18.5,-4.62,4.0,-25.1,2.0,0.0,0.0,0.0,0.0,1,-7.2,-34.6
+Shreyas Gopal,CSK,0.3,2025,sold,0,BOWL,7a8bd078,register,S Gopal,4.8,1.6,3.0,0.0,9.0,-14.9,1.0,-14.9,0.0,1,-2.4,
+Mayank Markande,KKR,0.3,2025,sold,0,BOWL,a9fd84fb,register,M Markande,-45.4,-6.49,7.0,34.199999999999996,6.0,-3.3,3.0,-1.1,0.0,1,-2.1,
+Suyash Sharma,RCB,2.6,2025,sold,0,BOWL,9440ef41,exact,Suyash Sharma,-27.1,-13.55,2.0,0.8,2.0,8.5,1.0,8.6,0.0,1,-1.6,-49.0
+Karn Sharma,MI,0.5,2025,sold,0,BOWL,119678fd,register,KV Sharma,-35.0,-3.89,9.0,-6.4,11.0,0.0,0.0,0.0,0.0,1,-4.9,35.0
+Kumar Kartikeya,RR,0.3,2025,sold,0,BOWL,f6d8a7ab,initials,K Kartikeya,0.0,0.0,0.0,-35.8,2.0,0.0,0.0,0.0,1.0,0,-4.5,-12.2
+Manav Suthar,GT,0.3,2025,sold,0,BOWL,025c4400,surname,MJ Suthar,-15.1,-15.1,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1,0.6,
+Faf du Plessis,DC,2.0,2025,sold,1,BAT,3355b542,register,F du Plessis,40.0,2.67,15.0,76.2,12.0,158.3,31.0,5.1,0.0,1,31.4,-41.7
+Glenn Phillips,GT,2.0,2025,sold,1,BAT,9a46c4e5,register,GD Phillips,0.0,0.0,0.0,12.7,2.0,27.9,12.0,2.3,1.0,0,4.1,
+Rovman Powell,KKR,1.5,2025,sold,1,BAT,650d5e49,initials,R Powell,-9.9,-1.41,7.0,-2.0000000000000004,3.0,0.7,47.0,0.0,0.0,1,-1.5,-3.6
+Ajinkya Rahane,KKR,1.5,2025,sold,0,BAT,29e95537,register,AM Rahane,-42.8,-3.57,12.0,67.4,16.0,0.0,0.0,0.0,0.0,1,4.3,-0.2
+Sam Curran,CSK,2.4,2025,sold,1,AR,e94915e6,register,SM Curran,-45.7,-3.52,13.0,-123.6,5.0,-190.0,29.0,-6.6,0.0,1,-35.9,-58.599999999999994
+Marco Jansen,PBKS,7.0,2025,sold,1,AR,81c36ee9,register,M Jansen,-56.9,-18.97,3.0,-31.5,4.0,61.1,27.0,2.3,0.0,1,-0.4,6.300000000000004
+Krunal Pandya,RCB,5.75,2025,sold,0,AR,5b8c830e,surname,KH Pandya,-25.1,-2.09,12.0,-13.899999999999999,9.0,-11.3,2.0,-5.6,0.0,1,-4.8,60.099999999999994
+Nitish Rana,RR,4.2,2025,sold,0,AR,fb2d1dda,register,N Rana,-7.0,-3.5,2.0,14.8,9.0,-10.2,1.0,-10.2,0.0,1,-0.4,12.6
+Washington Sundar,GT,3.2,2025,sold,0,AR,f19ccfad,exact,Washington Sundar,-33.300000000000004,-16.65,2.0,-44.2,8.0,76.1,9.0,8.4,0.0,1,1.2,-10.5
+Donovan Ferreira,DC,0.75,2025,sold,1,BAT,f0af99a7,register,D Ferreira,-10.1,-5.05,2.0,0.0,1.0,61.6,21.0,2.9,0.0,1,2.8,-4.1
+Josh Inglis,PBKS,2.6,2025,sold,1,BAT,989889ff,register,JP Inglis,0.0,0.0,0.0,0.0,0.0,163.0,32.0,5.1,1.0,0,15.1,20.7
+Ryan Rickelton,MI,1.0,2025,sold,1,BAT,e66732f8,register,RD Rickelton,0.0,0.0,0.0,0.0,0.0,198.8,24.0,8.3,1.0,0,17.7,3.2
+Deepak Chahar,MI,9.25,2025,sold,0,BOWL,23eeb873,surname,DL Chahar,3.6,0.45,8.0,38.9,8.0,-11.2,1.0,-11.2,0.0,1,4.0,11.799999999999999
+Gerald Coetzee,GT,2.4,2025,sold,1,BOWL,3204c99f,register,G Coetzee,-17.599999999999998,-1.76,10.0,0.0,1.0,-16.9,4.0,-4.2,0.0,1,-4.7,-37.1
+Akash Deep,LSG,8.0,2025,sold,0,BOWL,0a67aec0,exact,Akash Deep,-24.5,-24.5,1.0,-14.9,3.0,0.0,0.0,0.0,0.0,1,2.5,-67.9
+Tushar Deshpande,RR,6.5,2025,sold,0,BOWL,46a9bea1,surname,TU Deshpande,60.699999999999996,4.67,13.0,-12.299999999999999,4.0,-11.5,2.0,-5.8,0.0,1,5.7,-48.5
+Lockie Ferguson,PBKS,2.0,2025,sold,1,BOWL,2f9d0389,register,LH Ferguson,-14.5,-2.07,7.0,-41.2,7.0,162.8,15.0,10.8,0.0,1,6.5,21.6
+Bhuvneshwar Kumar,RCB,10.75,2025,sold,0,BOWL,2e81a32d,register,B Kumar,-69.0,-4.31,16.0,12.799999999999997,14.0,26.1,1.0,26.1,0.0,1,-5.4,9.800000000000004
+Mukesh Kumar,DC,8.0,2025,sold,0,BOWL,2cffab74,exact,Mukesh Kumar,20.4,2.04,10.0,-79.6,2.0,-11.1,9.0,-1.2,0.0,1,-9.1,-25.1
+AM Ghazanfar,MI,4.8,2025,sold,1,BOWL,9ca68676,exact,AM Ghazanfar,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,
+Swastik Chikara,RCB,0.3,2025,sold,0,BAT,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,
+Shubham Dubey,RR,0.8,2025,sold,0,BAT,6b2ff18f,register,SB Dubey,4.3,1.43,3.0,0.0,1.0,0.0,0.0,0.0,0.0,1,-4.0,-0.9
+Shaik Rasheed,CSK,0.3,2025,sold,0,BAT,cbf58a86,surname,SK Rasheed,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,-24.2
+Himmat Singh,LSG,0.3,2025,sold,0,BAT,ebcfef83,exact,Himmat Singh,0.0,0.0,0.0,0.0,0.0,1.6,1.0,1.6,1.0,0,-0.6,
+Anshul Kamboj,CSK,3.4,2025,sold,0,AR,fcc21ace,initials,A Kamboj,-32.1,-10.7,3.0,0.0,1.0,0.0,0.0,0.0,0.0,1,-3.8,53.4
+Arshad Khan,GT,1.3,2025,sold,0,AR,12314277,exact,Arshad Khan (2),-41.199999999999996,-10.3,4.0,-60.6,2.0,0.0,0.0,0.0,0.0,1,-12.2,-20.299999999999997
+Darshan Nalkande,DC,0.3,2025,sold,0,AR,cd8d2859,surname,DG Nalkande,12.4,4.13,3.0,-12.0,3.0,0.0,0.0,0.0,0.0,1,-5.1,
+Anukul Roy,KKR,0.4,2025,sold,0,AR,e4cdf230,register,AS Roy,-24.9,-8.3,3.0,3.8,4.0,0.0,0.0,0.0,0.0,1,-2.9,8.100000000000001
+Swapnil Singh,RCB,0.5,2025,sold,0,AR,983f2f61,exact,Swapnil Singh,25.3,3.61,7.0,-11.3,4.0,0.0,0.0,0.0,0.0,1,-1.1,
+Vansh Bedi,CSK,0.55,2025,sold,0,BAT,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,
+Kunal Singh Rathore,RR,0.3,2025,sold,0,BAT,e3851766,initials,KS Rathore,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,-7.6
+Gurnoor Brar,GT,1.3,2025,sold,0,BOWL,99258814,exact,Gurnoor Brar,0.0,0.0,0.0,-24.0,1.0,0.0,0.0,0.0,1.0,0,-3.2,
+Mukesh Choudhary,CSK,0.3,2025,sold,0,BOWL,765a4731,exact,Mukesh Choudhary,-20.3,-20.3,1.0,0.0,2.0,0.0,0.0,0.0,0.0,1,2.6,-20.5
+Arjun Tendulkar,MI,0.3,2025,sold,0,BOWL,44aac2f0,exact,Arjun Tendulkar,-6.6,-6.6,1.0,-3.8000000000000003,2.0,0.0,0.0,0.0,0.0,1,-2.6,
+Zeeshan Ansari,SRH,0.4,2025,sold,0,BOWL,36619795,exact,Zeeshan Ansari,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,-61.1
+Manimaran Siddharth,LSG,0.75,2025,sold,0,BOWL,cf0ccafa,initials,M Siddharth,-1.3,-0.43,3.0,0.0,1.0,0.0,0.0,0.0,0.0,1,-4.0,-1.4
+Digvesh Singh,LSG,0.3,2025,sold,0,BOWL,13fc5c6d,manual,DS Rathi,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,43.8
+Manish Pandey,KKR,0.75,2025,sold,0,BAT,93b4fc78,register,MK Pandey,-3.3,-3.3,1.0,-40.9,17.0,0.0,0.0,0.0,0.0,1,-5.5,-6.7
+Sherfane Rutherford,GT,2.6,2025,sold,1,BAT,d014d5ac,register,SE Rutherford,0.0,0.0,0.0,0.0,2.0,41.3,38.0,1.1,1.0,0,5.0,-0.1
+Shahbaz Ahmed,LSG,2.4,2025,sold,0,AR,f9e6e7ef,exact,Shahbaz Ahmed,-75.9,-5.06,15.0,-59.699999999999996,5.0,0.0,0.0,0.0,0.0,1,-16.5,-42.800000000000004
+Moeen Ali,KKR,2.0,2025,sold,1,AR,bb351c23,register,MM Ali,-18.900000000000002,-3.78,5.0,36.7,7.0,111.9,38.0,2.9,0.0,1,12.3,13.7
+Tim David,RCB,3.0,2025,sold,1,AR,f1f99156,register,TH David,-10.2,-0.93,11.0,5.8,4.0,67.6,45.0,1.5,0.0,1,6.5,21.6
+Deepak Hooda,CSK,1.7,2025,sold,0,AR,73ad96ed,surname,DJ Hooda,-11.2,-1.24,9.0,-42.6,10.0,0.0,0.0,0.0,0.0,1,-6.7,-42.400000000000006
+Will Jacks,MI,5.25,2025,sold,1,AR,9caf69a1,register,WG Jacks,16.8,2.1,8.0,0.0,1.0,113.8,25.0,4.6,0.0,1,10.3,8.2
+Azmatullah Omarzai,PBKS,2.4,2025,sold,1,AR,8f6dd463,exact,Azmatullah Omarzai,-12.3,-1.76,7.0,0.0,1.0,0.0,0.0,0.0,0.0,1,-3.8,-29.5
+Sai Kishore,GT,2.0,2025,sold,0,AR,c7a995d3,fuzzy,R Sai Kishore,28.8,5.76,5.0,0.0,2.0,0.0,0.0,0.0,0.0,1,-1.3,51.0
+Romario Shepherd,RCB,1.5,2025,sold,1,AR,c5aef772,initials,R Shepherd,-53.2,-10.64,5.0,-1.3,3.0,-116.7,34.0,-3.4,0.0,1,-15.4,25.400000000000002
+Spencer Johnson,KKR,2.8,2025,sold,1,BOWL,83c3e8e3,surname,SH Johnson,-13.7,-2.74,5.0,0.0,1.0,159.7,28.0,5.7,0.0,1,10.9,-50.099999999999994
+Umran Malik,KKR,0.75,2025,sold,0,BOWL,81c08fa3,exact,Umran Malik,-9.0,-9.0,1.0,-47.4,4.0,0.0,0.0,0.0,0.0,1,-6.6,
+Ishant Sharma,GT,0.75,2025,sold,0,BOWL,5bb1a1c4,register,I Sharma,1.200000000000001,0.13,9.0,44.9,14.0,0.0,0.0,0.0,0.0,1,5.7,-44.2
+Nuwan Thushara,RCB,1.6,2025,sold,1,BOWL,ee1b6c27,initials,N Thushara,-5.1,-0.73,7.0,0.0,1.0,68.2,12.0,5.7,0.0,1,3.0,11.4
+Jaydev Unadkat,SRH,1.0,2025,sold,0,BOWL,1e66c162,register,JD Unadkat,-65.8,-5.98,11.0,-46.4,15.0,0.0,0.0,0.0,0.0,1,-12.3,93.7
+Sachin Baby,SRH,0.3,2025,sold,0,BAT,dc9dd038,exact,Sachin Baby,0.0,0.0,0.0,0.0,4.0,0.0,0.0,0.0,1.0,0,0.1,
+Harnoor Singh,PBKS,0.3,2025,sold,0,BAT,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,
+C Andre Siddarth,CSK,0.3,2025,sold,0,BAT,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,
+Yudhvir Singh,RR,0.35,2025,sold,0,AR,4885bbe6,exact,Yudhvir Singh,-17.3,-8.65,2.0,6.8999999999999995,2.0,0.0,0.0,0.0,0.0,1,-1.7,-17.0
+Rajvardhan Hangargekar,LSG,0.3,2025,sold,0,AR,c3c92b42,register,RS Hangargekar,0.0,0.0,0.0,4.7,1.0,0.0,0.0,0.0,1.0,0,0.2,
+Arshin Kulkarni,LSG,0.3,2025,sold,0,AR,2d140b79,surname,AA Kulkarni,-2.9,-1.45,2.0,0.0,1.0,0.0,0.0,0.0,0.0,1,-4.0,
+Ashwani Kumar,MI,0.3,2025,sold,0,BOWL,d45c29b1,exact,Ashwani Kumar,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,9.6
+Akash Singh,LSG,0.3,2025,sold,0,BOWL,b483905d,exact,Akash Singh,0.0,0.0,0.0,-22.1,2.0,0.0,0.0,0.0,1.0,0,-2.8,17.0
+Gurjapneet Singh,CSK,2.2,2025,sold,0,BOWL,cc61ee8f,exact,Gurjapneet Singh,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,
+Matthew Breetzke,LSG,0.75,2025,sold,1,BAT,35f173a0,register,MP Breetzke,0.0,0.0,0.0,0.0,0.0,88.5,33.0,2.7,1.0,0,8.6,-4.2
+Mitchell Santner,MI,2.0,2025,sold,1,AR,e4a0deae,register,MJ Santner,1.0999999999999996,0.37,3.0,13.2,5.0,16.5,14.0,1.2,0.0,1,0.2,22.6
+Jayant Yadav,GT,0.75,2025,sold,0,AR,81049310,register,J Yadav,0.0,0.0,0.0,-2.1,7.0,0.0,0.0,0.0,1.0,0,0.4,
+Fazalhaq Farooqi,RR,2.0,2025,sold,1,BOWL,e9c7f0d0,exact,Fazalhaq Farooqi,0.0,0.0,0.0,-4.5,2.0,81.6,13.0,6.3,1.0,0,6.6,-97.10000000000001
+Kwena Maphaka,RR,1.5,2025,sold,1,BOWL,107c26fb,register,KT Maphaka,-39.5,-19.75,2.0,0.0,1.0,-47.3,3.0,-15.8,0.0,1,-3.3,-5.800000000000001
+Kuldeep Sen,PBKS,0.8,2025,sold,0,BOWL,2e78f685,register,KR Sen,13.3,4.43,3.0,-10.6,3.0,0.0,0.0,0.0,0.0,1,-5.0,
+Reece Topley,MI,0.75,2025,sold,1,BOWL,8db7f47f,surname,RJW Topley,-37.9,-9.48,4.0,8.4,2.0,-21.9,26.0,-0.8,0.0,1,-4.8,-19.5
+Lizaad Williams,MI,0.75,2025,sold,1,BOWL,a1d95bd8,surname,LB Williams,-25.0,-12.5,2.0,0.0,1.0,-36.6,14.0,-2.6,0.0,1,-4.5,
+Priyansh Arya,PBKS,3.8,2025,sold,0,AR,b5797845,exact,Priyansh Arya,0.0,0.0,0.0,0.0,0.0,5.2,1.0,5.2,1.0,0,-0.6,97.8
+Manoj Bhandage,RCB,0.3,2025,sold,0,AR,e96801ea,register,MS Bhandage,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,-4.8
+Praveen Dubey,PBKS,0.3,2025,sold,0,AR,ed5a5510,initials,P Dubey,0.0,0.0,0.0,-4.2,2.0,0.0,0.0,0.0,1.0,0,-0.7,2.6
+Ajay Mandal,DC,0.3,2025,sold,0,AR,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,
+Vipraj Nigam,DC,0.5,2025,sold,0,AR,5ffc0565,initials,V Nigam,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,21.3
+Krishnan Shrijith,MI,0.3,2025,sold,0,BAT,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,
+Mohit Rathee,RCB,0.3,2025,sold,0,BOWL,9a5f2863,exact,Mohit Rathee,0.0,0.0,0.0,-20.0,1.0,0.0,0.0,0.0,1.0,0,-2.8,
+Jacob Bethell,RCB,2.6,2025,sold,1,AR,3c55c703,surname,JG Bethell,0.0,0.0,0.0,0.0,0.0,75.9,17.0,4.5,1.0,0,6.6,8.6
+Brydon Carse,SRH,1.0,2025,sold,1,AR,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,
+Aaron Hardie,PBKS,1.25,2025,sold,1,AR,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,
+Kamindu Mendis,SRH,0.75,2025,sold,1,AR,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,
+Dushmantha Chameera,DC,0.75,2025,sold,1,BOWL,327b58d3,register,PVD Chameera,-27.9,-27.9,1.0,0.0,2.0,29.0,10.0,2.9,0.0,1,8.1,-61.3
+Nathan Ellis,CSK,2.0,2025,sold,1,BOWL,9eb1455b,register,NT Ellis,12.0,12.0,1.0,3.8000000000000007,4.0,-67.6,19.0,-3.6,0.0,1,-12.9,-2.7
+Shamar Joseph,LSG,0.75,2025,sold,1,BOWL,97290faf,initials,S Joseph,-21.6,-21.6,1.0,0.0,1.0,-40.8,16.0,-2.6,0.0,1,0.1,
+Aniket Verma,SRH,0.3,2025,sold,0,BAT,a3b0600d,exact,Aniket Verma,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,17.9
+Raj Bawa,MI,0.3,2025,sold,0,AR,ba6b2f91,surname,RA Bawa,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0,-0.4,1.1
+Musheer Khan,PBKS,0.3,2025,sold,0,AR,d621b427,exact,Musheer Khan,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,-8.7
+Manvanth Kumar,DC,0.3,2025,sold,0,AR,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,
+Suryansh Shedge,PBKS,0.3,2025,sold,0,AR,970ddd24,exact,Suryansh Shedge,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,-32.1
+Kulwant Khejroliya,GT,0.3,2025,sold,0,BOWL,fa2f1dde,register,K Khejroliya,0.0,0.0,0.0,-18.0,3.0,0.0,0.0,0.0,1.0,0,-2.2,-0.1
+Prince Yadav,LSG,0.3,2025,sold,0,BOWL,80b2fb19,exact,Prince Yadav,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,-61.599999999999994
+Jamie Overton,CSK,1.5,2025,sold,1,AR,59559bc2,initials,J Overton,0.0,0.0,0.0,0.0,0.0,18.1,26.0,0.7,1.0,0,2.1,-39.1
+Xavier Bartlett,PBKS,0.8,2025,sold,1,BOWL,3b53243a,register,XC Bartlett,0.0,0.0,0.0,0.0,0.0,49.6,23.0,2.2,1.0,0,4.7,-17.6
+Lungi Ngidi,RCB,1.0,2025,sold,1,BOWL,f834dcfc,register,L Ngidi,0.0,0.0,0.0,0.0,3.0,-81.8,14.0,-5.8,1.0,0,-6.3,7.9
+Kamlesh Nagarkoti,CSK,0.3,2025,sold,0,AR,b4f5c2d9,register,KL Nagarkoti,0.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,1.0,0,-0.0,
+Abhinandan Singh,RCB,0.3,2025,sold,0,BOWL,82c10dac,exact,Abhinandan Singh,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,
+Karim Janat,GT,0.75,2025,sold,1,AR,62175638,exact,Karim Janat,0.0,0.0,0.0,0.0,0.0,-10.0,2.0,-5.0,1.0,0,-0.9,-23.7
+Pyla Avinash,PBKS,0.3,2025,sold,0,BAT,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,
+Ramakrishna Ghosh,CSK,0.3,2025,sold,0,AR,dee07622,surname,RS Ghosh,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,
+Satyanarayana Raju,MI,0.3,2025,sold,0,BOWL,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,
+Bevon Jacobs,MI,0.3,2025,sold,1,BAT,,unmatched,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,
+Ashok Sharma,RR,0.3,2025,sold,0,BOWL,50c09020,exact,Ashok Sharma,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,
+Vaibhav Suryavanshi,RR,1.1,2025,sold,0,BAT,470f446b,initials,V Suryavanshi,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,70.9
+Eshan Malinga,SRH,1.2,2025,sold,1,BOWL,5750bcb4,initials,E Malinga,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,60.9
+Tripurana Vijay,DC,0.3,2025,sold,0,AR,51ec3919,initials,T Vijay,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,
+Madhav Tiwari,DC,0.4,2025,sold,0,AR,fb5f69e4,initials,M Tiwari,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,-11.0
+Vignesh Puthur,MI,0.3,2025,sold,0,AR,1e030637,initials,V Puthur,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0,-0.6,26.0
+Jofra Archer,RR,12.5,2025,sold,1,BOWL,5574750c,register,JC Archer,0.0,0.0,0.0,-53.7,4.0,39.5,12.0,3.3,1.0,0,-2.5,-33.2
